@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>语桥 · 多语种来信接待台</title>
+<style>
+:root{color-scheme:light;--ink:#152e2a;--teal:#006751;--muted:#506762;--border:#cedbd6;--light:#eef5f1}
+*{box-sizing:border-box}body{margin:0;background:#f4f7f5;color:var(--ink);font:16px/1.6 "Inter","Microsoft YaHei",sans-serif}
+header{border-bottom:1px solid var(--border);background:white}nav,.wrap{max-width:1180px;padding:0 4%;margin:auto}
+nav{min-height:70px;display:flex;align-items:center;gap:14px}.brand{font-weight:800;font-size:22px;letter-spacing:.1em}.mark{width:35px;height:35px;border-radius:10px;background:var(--teal);display:inline-flex;align-items:center;justify-content:center;gap:3px}
+.mark i{display:block;width:3px;background:#e5fcba;border-radius:4px;height:11px}.mark i:nth-child(2){height:21px}.mark i:last-child{height:15px}
+.navtag{border-left:1px solid var(--border);padding-left:14px;color:var(--muted);font-size:14px}button,input,textarea{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #238b76;outline-offset:3px}button:disabled{cursor:wait;opacity:.66}
+.help{margin-left:auto;border:0;background:none;color:var(--teal);font-weight:600}.wrap{padding-bottom:32px}.intro{display:flex;align-items:end;justify-content:space-between;gap:20px;margin:42px 0 27px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,4vw,50px);line-height:1.25;letter-spacing:-.055em}h2{font-size:21px;letter-spacing:-.04em}h3{font-size:15px}p{color:var(--muted)}.intro p{margin-top:8px}
+.status{display:inline-flex;align-items:center;gap:7px;font-size:13px;white-space:nowrap;color:var(--teal)}.status:before{content:"";width:8px;height:8px;background:#37a67c;border-radius:50%}
+.grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:22px;align-items:start}
+.card{background:white;border:1px solid var(--border);border-radius:18px;overflow:hidden;box-shadow:0 4px 22px #173b2a05}.pad{padding:25px}
+.cap{display:flex;justify-content:space-between;align-items:center;gap:12px}.meta{color:var(--muted);font-size:13px}.inputbox{display:block;margin:17px 0 8px}
+textarea{display:block;width:100%;height:136px;padding:14px 16px;border:1px solid #aabdb5;border-radius:10px;resize:vertical;color:var(--ink);background:#fcfdfc}
+.samples{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--muted)}.chip{font-size:13px;color:#31594d;border:1px solid var(--border);background:#fff;padding:2px 9px;border-radius:20px}.chip:hover,.help:hover{background:var(--light)}
+fieldset{padding:0;border:0;margin:23px 0 12px}legend{font-weight:700;margin-bottom:7px;font-size:15px}.switch{display:flex;padding:4px;background:#edf2ee;border-radius:10px}
+.switch label{position:relative;flex:1;text-align:center;padding:7px 3px;border-radius:7px;font-size:14px;cursor:pointer}.switch label:has(input:checked){background:white;color:var(--teal);font-weight:700;box-shadow:0 1px 4px #203d221c}.switch label:focus-within{outline:2px solid var(--teal)}.switch input{position:absolute;opacity:0;width:1px}
+details{border-bottom:1px solid var(--border);margin:6px 0 17px;padding:4px 0 12px;font-size:14px;color:var(--muted)}summary{cursor:pointer}details .slider{display:flex;align-items:center;gap:12px;margin:12px 0 4px}.slider input{flex:1;accent-color:var(--teal)}.submit{border:0;border-radius:9px;background:var(--teal);color:white;font-weight:700;padding:11px 24px}.submit:hover{background:#004c3d}.buttons{display:flex;justify-content:space-between;align-items:center}.err{color:#922d24;font-size:14px;margin-top:8px}
+.resultHead{padding:22px 24px;background:#143c34;color:#fff;display:flex;justify-content:space-between;gap:12px;align-items:center}.resultHead span{font-size:13px;color:#c4decf}.answer{padding:22px 24px;background:#f0f7ee;border-bottom:1px solid var(--border);overflow-wrap:anywhere}.answer strong{font-size:23px}.answer p{margin-top:4px}.trace{padding:22px 24px}.trace h3{margin-bottom:12px}.step{position:relative;margin-left:6px;padding:0 0 16px 19px;border-left:1px solid #bed4c9}.step:last-child{border-color:transparent;padding-bottom:0}.step:before{position:absolute;left:-5px;top:8px;content:"";width:9px;height:9px;background:#338a70;border:2px solid white;border-radius:50%}.step strong{font-size:15px}.step p{font-size:14px;overflow-wrap:anywhere}.step code{display:block;color:#697c74;font-size:12px;overflow-wrap:anywhere}
+.foot{font-size:13px;color:var(--muted);border-top:1px solid var(--border);margin-top:27px;padding-top:12px}dialog{border:1px solid var(--border);border-radius:16px;color:var(--ink);max-width:min(440px,92vw);padding:24px}dialog::backdrop{background:#10292166}dialog p{margin:12px 0}output{font-family:monospace} @media(max-width:760px){.grid{grid-template-columns:1fr}.intro{margin:25px 0 18px;display:block}.intro .status{margin-top:9px}.pad,.trace,.resultHead,.answer{padding:20px}.navtag{font-size:12px}nav{min-height:57px}}
+</style>
+</head>
+<body>
+<header><nav><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand">语桥</span><span class="navtag">多语种客服工作台</span><button class="help" id="help">使用说明</button></nav></header>
+<main class="wrap">
+<div class="intro"><div><h1>来信接待台</h1><p>识别来信语种，查询接待席位，逐步核对 Agent 的工具调用。</p></div><span class="status">本地推理服务</span></div>
+<div class="grid">
+<form class="card pad" id="form"><div class="cap"><h2><label for="letter">来信原文</label></h2><span class="meta"><span id="count">0</span> / 600</span></div>
+<div class="inputbox"><textarea id="letter" maxlength="600" required placeholder="在这里粘贴一封来信，或选择下面的样例。"></textarea></div>
+<div class="samples">试用样例 <button class="chip" type="button" data-example="ขอบคุณที่รอ">泰语来信</button><button class="chip" type="button" data-example="이게 가짜같진 않은데.">韩语来信</button><button class="chip" type="button" data-example="123...">纯数字</button></div>
+<fieldset><legend>处理目标</legend><div class="switch"><label><input type="radio" name="goal" value="route" checked>识别并查询席位</label><label><input type="radio" name="goal" value="identify">仅识别语种</label></div></fieldset>
+<details><summary>调整识别阈值</summary><div class="slider"><label for="threshold">最低分数</label><input id="threshold" type="range" min="0" max="1" step="0.01" value="0.65"><output id="thresholdNum" for="threshold">0.65</output></div><p>提高阈值会让更多低分来信进入补充原文环节。</p></details>
+<div class="buttons"><button class="submit" id="send" type="submit">开始处理</button><span class="meta">原文仅在本机处理</span></div><div class="err" id="error" role="alert"></div></form>
+<section class="card" aria-live="polite" aria-busy="false" id="result"><div class="resultHead"><h2>接待结果</h2><span id="elapsed">等待提交</span></div>
+<div class="answer"><strong id="answerTitle">等待来信</strong><p id="answerText">提交后，这里会给出识别或分配建议。</p></div>
+<div class="trace"><h3>执行轨迹</h3><div id="steps"><p>每次调用的参数、返回值与数据来源将在这里显示。</p></div></div></section>
+</div><div class="foot">第 09 周 · Agent 与工具　 /　语种识别复用第 03 周模型　 /　席位来自本地模拟排班</div></main>
+<dialog id="guide"><h2>怎样读这个结果</h2><p>先点击“泰语来信”，用两个处理目标各运行一次。留意哪次真的查询了席位。</p><p>识别工具最多读取归一化后的前 40 个字符。模型分数不能代替人工核验；排班为空也可能表示识别正确但没有席位。</p><button class="submit" id="close">知道了</button></dialog>
+<script>
+const byId=id=>document.getElementById(id);
+const letter=byId('letter'), form=byId('form');
+const actions={identify_language:'识别来信语种',lookup_desk:'查询接待席位',finish:'结束处理',ask_for_context:'请求补充原文'};
+letter.oninput=()=>byId('count').textContent=letter.value.length;
+document.querySelectorAll('[data-example]').forEach(b=>b.onclick=()=>{letter.value=b.dataset.example;letter.oninput();letter.focus()});
+byId('threshold').oninput=e=>byId('thresholdNum').value=Number(e.target.value).toFixed(2);
+byId('help').onclick=()=>byId('guide').showModal();byId('close').onclick=()=>byId('guide').close();
+function addStep(s){
+ const el=document.createElement('div');el.className='step';
+ function line(tag,text){const item=document.createElement(tag);item.textContent=text;el.append(item)}
+ line('strong',actions[s.action]);line('code',s.action);
+ if(s.args)line('p','输入 · '+(s.args.text??s.args.label));
+ const r=s.result;if(r){let msg=r.note||r.desk||'排班中暂无对应席位';
+ if(r.status==='ok')msg=r.language+' · 分数 '+r.score.toFixed(4)+' · '+(r.accepted?'达到阈值':'低于阈值')+' · 读取 '+r.used_chars+' 个字符';
+ line('p','返回 · '+msg);if(r.source)line('code',r.source)}
+ byId('steps').append(el);
+}
+form.onsubmit=async event=>{
+ event.preventDefault();if(!letter.value.trim()){letter.setCustomValidity('请输入来信原文');letter.reportValidity();letter.setCustomValidity('');return}
+ const body={text:letter.value,goal:new FormData(form).get('goal'),threshold:Number(byId('threshold').value)};
+ const controls=[...form.querySelectorAll('button,input,textarea')];controls.forEach(x=>x.disabled=true);
+ byId('result').setAttribute('aria-busy','true');byId('error').textContent='';byId('elapsed').textContent='处理中';byId('answerTitle').textContent='正在处理来信';byId('answerText').textContent='正在本机选择动作并执行工具。';byId('steps').replaceChildren();
+ try{const resp=await fetch('/api/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+ const out=await resp.json();if(!resp.ok)throw new Error(out.error||'服务暂不可用');
+ byId('elapsed').textContent=out.elapsed_ms+' ms';byId('answerTitle').textContent=out.title;byId('answerText').textContent=out.answer;out.trace.forEach(addStep);
+ }catch(err){byId('error').textContent=err.message;byId('elapsed').textContent='执行失败';byId('answerTitle').textContent='本次未得出结果';byId('answerText').textContent='检查本地服务后可再次提交。'}
+ finally{controls.forEach(x=>x.disabled=false);byId('result').setAttribute('aria-busy','false')}
+};
+</script></body></html>
