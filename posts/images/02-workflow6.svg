@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 620" width="1240" height="620" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="620" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">有监督学习的完整工作流程</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">这 6 步在后面每一个项目里都会重复一遍；其中「标注数据」往往是最贵、最耗时的一步</text>
+<rect x="60" y="176" width="168" height="242" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<rect x="60" y="176" width="168" height="5" rx="2.5" fill="#2563EB"/>
+<text x="80" y="216" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="15" font-weight="800" fill="#2563EB">01</text>
+<text x="80" y="260" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="800" fill="#0F172A">收集数据</text>
+<text y="292" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="80" dy="0">尽量多、质量高</tspan></text>
+<line x1="80" y1="316" x2="208" y2="316" stroke="#E2E8F0" stroke-width="1.2"/>
+<circle cx="84" cy="340" r="3" fill="#2563EB"/>
+<text x="96" y="345" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">数据来源</text>
+<circle cx="84" cy="364" r="3" fill="#2563EB"/>
+<text x="96" y="369" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">清洗去噪</text>
+<circle cx="84" cy="388" r="3" fill="#2563EB"/>
+<text x="96" y="393" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">划分训练/测试</text>
+<line x1="231" y1="297" x2="251" y2="297" stroke="#2563EB" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="254" y="176" width="168" height="242" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+<rect x="254" y="176" width="168" height="5" rx="2.5" fill="#0D9488"/>
+<text x="274" y="216" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="15" font-weight="800" fill="#0D9488">02</text>
+<text x="274" y="260" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="800" fill="#0F172A">标注数据</text>
+<text y="292" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="274" dy="0">人工添加标签</tspan></text>
+<line x1="274" y1="316" x2="402" y2="316" stroke="#E2E8F0" stroke-width="1.2"/>
+<circle cx="278" cy="340" r="3" fill="#0D9488"/>
+<text x="290" y="345" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">标注规范</text>
+<circle cx="278" cy="364" r="3" fill="#0D9488"/>
+<text x="290" y="369" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">一致性检查</text>
+<circle cx="278" cy="388" r="3" fill="#0D9488"/>
+<text x="290" y="393" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">最贵的环节</text>
+<line x1="425" y1="297" x2="445" y2="297" stroke="#0D9488" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="448" y="176" width="168" height="242" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8"/>
+<rect x="448" y="176" width="168" height="5" rx="2.5" fill="#7C3AED"/>
+<text x="468" y="216" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="15" font-weight="800" fill="#7C3AED">03</text>
+<text x="468" y="260" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="800" fill="#0F172A">选择模型</text>
+<text y="292" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="468" dy="0">线性 / 树 / 神经网络</tspan></text>
+<line x1="468" y1="316" x2="596" y2="316" stroke="#E2E8F0" stroke-width="1.2"/>
+<circle cx="472" cy="340" r="3" fill="#7C3AED"/>
+<text x="484" y="345" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">按任务选型</text>
+<circle cx="472" cy="364" r="3" fill="#7C3AED"/>
+<text x="484" y="369" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">从简单开始</text>
+<circle cx="472" cy="388" r="3" fill="#7C3AED"/>
+<text x="484" y="393" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">再上深度</text>
+<line x1="619" y1="297" x2="639" y2="297" stroke="#7C3AED" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="642" y="176" width="168" height="242" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.8"/>
+<rect x="642" y="176" width="168" height="5" rx="2.5" fill="#F59E0B"/>
+<text x="662" y="216" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="15" font-weight="800" fill="#F59E0B">04</text>
+<text x="662" y="260" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="800" fill="#0F172A">训练模型</text>
+<text y="292" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="662" dy="0">反复迭代优化</tspan></text>
+<line x1="662" y1="316" x2="790" y2="316" stroke="#E2E8F0" stroke-width="1.2"/>
+<circle cx="666" cy="340" r="3" fill="#F59E0B"/>
+<text x="678" y="345" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">损失函数</text>
+<circle cx="666" cy="364" r="3" fill="#F59E0B"/>
+<text x="678" y="369" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">梯度下降</text>
+<circle cx="666" cy="388" r="3" fill="#F59E0B"/>
+<text x="678" y="393" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">调参</text>
+<line x1="813" y1="297" x2="833" y2="297" stroke="#F59E0B" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="836" y="176" width="168" height="242" rx="14" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.8"/>
+<rect x="836" y="176" width="168" height="5" rx="2.5" fill="#E11D48"/>
+<text x="856" y="216" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="15" font-weight="800" fill="#E11D48">05</text>
+<text x="856" y="260" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="800" fill="#0F172A">评估效果</text>
+<text y="292" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="856" dy="0">在测试集上打分</tspan></text>
+<line x1="856" y1="316" x2="984" y2="316" stroke="#E2E8F0" stroke-width="1.2"/>
+<circle cx="860" cy="340" r="3" fill="#E11D48"/>
+<text x="872" y="345" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">准确率/召回</text>
+<circle cx="860" cy="364" r="3" fill="#E11D48"/>
+<text x="872" y="369" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">交叉验证</text>
+<circle cx="860" cy="388" r="3" fill="#E11D48"/>
+<text x="872" y="393" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">防过拟合</text>
+<line x1="1007" y1="297" x2="1027" y2="297" stroke="#E11D48" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="1030" y="176" width="168" height="242" rx="14" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.8"/>
+<rect x="1030" y="176" width="168" height="5" rx="2.5" fill="#16A34A"/>
+<text x="1050" y="216" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="15" font-weight="800" fill="#16A34A">06</text>
+<text x="1050" y="260" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="800" fill="#0F172A">部署使用</text>
+<text y="292" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="1050" dy="0">上线服务用户</tspan></text>
+<line x1="1050" y1="316" x2="1178" y2="316" stroke="#E2E8F0" stroke-width="1.2"/>
+<circle cx="1054" cy="340" r="3" fill="#16A34A"/>
+<text x="1066" y="345" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">API 服务</text>
+<circle cx="1054" cy="364" r="3" fill="#16A34A"/>
+<text x="1066" y="369" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">监控</text>
+<circle cx="1054" cy="388" r="3" fill="#16A34A"/>
+<text x="1066" y="393" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">收集反馈</text>
+<rect x="60" y="442" width="1120" height="76" rx="12" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.5"/>
+<text x="620" y="476" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="800" fill="#E11D48" text-anchor="middle">数据质量决定模型上限 —— 数据是核心，模型只是工具</text>
+<text x="620" y="504" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="500" fill="#475569" text-anchor="middle">课上还点了一句现实：标注数据往往是整条流程里最贵、最耗时的环节</text>
+<rect x="60" y="534" width="1120" height="58" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="620" y="570" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#1D4ED8" text-anchor="middle">有监督学习是「地基」：深度学习只是把这里的「模型」换成了多层神经网络</text>
+</svg>

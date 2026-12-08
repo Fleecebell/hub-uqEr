@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 660" width="1240" height="660" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="660" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">特征与标签：判断是否批准贷款</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">特征 = 用来描述数据的属性；标签 = 我们想预测的目标值</text>
+<text x="60" y="150" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#2563EB">特征（输入）</text>
+<rect x="60" y="172" width="320" height="62" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="84" y="198" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#94A3B8">年龄</text>
+<text x="84" y="220" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#0F172A">35 岁</text>
+<rect x="60" y="246" width="320" height="62" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="84" y="272" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#94A3B8">月收入</text>
+<text x="84" y="294" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#0F172A">12,000 元</text>
+<rect x="60" y="320" width="320" height="62" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="84" y="346" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#94A3B8">工作年限</text>
+<text x="84" y="368" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#0F172A">5 年</text>
+<rect x="60" y="394" width="320" height="62" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="84" y="420" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#94A3B8">是否有房</text>
+<text x="84" y="442" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#0F172A">是</text>
+<rect x="60" y="480" width="320" height="66" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="84" y="508" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#1D4ED8">一个样本 = 一组特征值向量</text>
+<text x="84" y="532" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="15" font-weight="700" fill="#1D4ED8">[35, 12000, 5, 1]</text>
+<rect x="470" y="240" width="250" height="120" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.2"/>
+<text x="595" y="288" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="22" font-weight="800" fill="#0F172A" text-anchor="middle">模型</text>
+<text x="595" y="318" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="14" font-weight="600" fill="#1D4ED8" text-anchor="middle">f(x; w, b)</text>
+<line x1="392" y1="300" x2="462" y2="300" stroke="#2563EB" stroke-width="2" marker-end="url(#ah)"/>
+<text x="800" y="150" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0D9488">标签（输出）</text>
+<rect x="800" y="172" width="380" height="62" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/>
+<text x="824" y="198" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#94A3B8">是否批准贷款</text>
+<text x="824" y="220" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#0F172A">是 / 否</text>
+<line x1="732" y1="300" x2="792" y2="300" stroke="#0D9488" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="800" y="268" width="380" height="200" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4"/>
+<text x="824" y="304" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#E11D48">缺了标签会怎样</text>
+<text y="340" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="500" fill="#475569"><tspan x="824" dy="0">没有标签，就退化成无监督学习：</tspan><tspan x="824" dy="22.9">机器只能自己找结构，</tspan><tspan x="824" dy="22.9">没法知道「预测得对不对」。</tspan><tspan x="824" dy="22.9"></tspan><tspan x="824" dy="22.9">所以「特征 + 标签」齐了，</tspan><tspan x="824" dy="22.9">才谈得上开始训练。</tspan></text>
+<rect x="60" y="580" width="1120" height="60" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="620" y="617" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#B45309" text-anchor="middle">特征选得好不好，直接决定模型上限 —— 这句话后面每个项目都会再遇到一次</text>
+</svg>

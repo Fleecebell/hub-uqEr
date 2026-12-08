@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 660" width="1240" height="660" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="660" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="660" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">NLP 技术演进：从词袋到大模型</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">五个台阶，越往上越贵也越通用；2017 的 Transformer 是最关键的转折点</text>
+<rect x="70" y="380" width="200" height="150" rx="12" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.8"/>
+<text x="88" y="412" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="500" fill="#94A3B8">1990s–2005</text>
+<text x="88" y="446" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="800" fill="#94A3B8">规则 / 统计</text>
+<text y="474" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569"><tspan x="88" dy="0">词袋模型</tspan><tspan x="88" dy="19.4">TF-IDF · HMM</tspan></text>
+<circle cx="170.0" cy="546" r="5" fill="#94A3B8"/>
+<rect x="310" y="335" width="200" height="195" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+<text x="328" y="367" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="500" fill="#94A3B8">2013–2016</text>
+<text x="328" y="401" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="800" fill="#0D9488">词向量</text>
+<text y="429" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569"><tspan x="328" dy="0">Word2Vec</tspan><tspan x="328" dy="19.4">GloVe · FastText</tspan></text>
+<line x1="276" y1="365" x2="302" y2="365" stroke="#0D9488" stroke-width="1.5" marker-end="url(#ah)"/>
+<circle cx="410.0" cy="546" r="5" fill="#0D9488"/>
+<rect x="550" y="290" width="200" height="240" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="568" y="322" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="500" fill="#94A3B8">2014–2018</text>
+<text x="568" y="356" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="800" fill="#2563EB">序列模型</text>
+<text y="384" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569"><tspan x="568" dy="0">LSTM / GRU</tspan><tspan x="568" dy="19.4">Seq2Seq · Attention</tspan></text>
+<line x1="516" y1="320" x2="542" y2="320" stroke="#2563EB" stroke-width="1.5" marker-end="url(#ah)"/>
+<circle cx="650.0" cy="546" r="5" fill="#2563EB"/>
+<rect x="790" y="245" width="200" height="285" rx="12" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8"/>
+<text x="808" y="277" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="500" fill="#94A3B8">2018–2020</text>
+<text x="808" y="311" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="800" fill="#7C3AED">预训练</text>
+<text y="339" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569"><tspan x="808" dy="0">BERT · GPT-2</tspan><tspan x="808" dy="19.4">预训练 + 微调</tspan></text>
+<line x1="756" y1="275" x2="782" y2="275" stroke="#7C3AED" stroke-width="1.5" marker-end="url(#ah)"/>
+<circle cx="890.0" cy="546" r="5" fill="#7C3AED"/>
+<rect x="1030" y="200" width="200" height="330" rx="12" fill="#FFFFFF" stroke="#DB2777" stroke-width="1.8"/>
+<text x="1048" y="232" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="500" fill="#94A3B8">2020 至今</text>
+<text x="1048" y="266" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="800" fill="#DB2777">大模型</text>
+<text y="294" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569"><tspan x="1048" dy="0">GPT-3/4 · Claude</tspan><tspan x="1048" dy="19.4">LLaMA · DeepSeek</tspan></text>
+<line x1="996" y1="230" x2="1022" y2="230" stroke="#DB2777" stroke-width="1.5" marker-end="url(#ah)"/>
+<circle cx="1130.0" cy="546" r="5" fill="#DB2777"/>
+<rect x="790" y="150" width="440" height="46" rx="10" fill="#FFF7ED" stroke="#F59E0B" stroke-width="1.8"/>
+<text x="806" y="180" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="800" fill="#B45309">Transformer 2017 · 关键转折：并行训练 + 注意力机制</text>
+<text x="60" y="610" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600" fill="#0F172A">RNN / LSTM 在长程依赖上一直吃力：走得太远，前面的信息就淡了；</text>
+<text x="60" y="636" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600" fill="#0F172A">Attention 可以直接建立远距离关联，也让训练第一次可以大规模并行。</text>
+</svg>

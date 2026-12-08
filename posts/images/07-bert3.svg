@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 740" width="1240" height="740" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="740" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">BERT 为什么不能生成：三处不匹配</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">不是能力不够，是架构和训练目标都在为「理解」服务</text>
+<rect x="60" y="148" width="360" height="240" rx="14" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.6"/>
+<text x="80" y="180" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#E11D48">① 预训练目标不匹配</text>
+<text y="212" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569"><tspan x="80" dy="0">MLM 是完形填空：给双向上下文，填中间的洞。</tspan><tspan x="80" dy="19.2">生成是续写：给前文，猜下一个词。两个任务的训练信号完全不同。</tspan></text>
+<rect x="80" y="336" width="320" height="34" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="96" y="358" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#E11D48">对策：换成 next-token 预测</text>
+<rect x="440" y="148" width="360" height="240" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.6"/>
+<text x="460" y="180" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#7C3AED">② 注意力是双向的</text>
+<text y="212" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569"><tspan x="460" dy="0">每个位置都能看见它后面的词。</tspan><tspan x="460" dy="19.2">生成时第 t 步不该看到 t+1 之后 —— 等于提前看答案。</tspan></text>
+<rect x="460" y="336" width="320" height="34" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="476" y="358" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#7C3AED">对策：加一张 causal mask</text>
+<rect x="820" y="148" width="360" height="240" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.6"/>
+<text x="840" y="180" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#F59E0B">③ 输出长度由输入决定</text>
+<text y="212" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569"><tspan x="840" dy="0">预测位置数 = 输入里 [MASK] 的个数。</tspan><tspan x="840" dy="19.2">真正的生成要模型自己决定写多长、何时停（EOS）。</tspan></text>
+<rect x="840" y="336" width="320" height="34" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="856" y="358" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#F59E0B">对策：生成循环 + 学会 EOS</text>
+<text x="60" y="432" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">改造清单：只动三处，结构一个不改</text>
+<text x="74" y="482" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#0F172A">换目标</text>
+<rect x="160" y="456" width="210" height="44" rx="8" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<text x="265" y="483" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#B91C1C" text-anchor="middle">MLM 完形填空</text>
+<line x1="380" y1="478" x2="430" y2="478" stroke="#94A3B8" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="440" y="456" width="230" height="44" rx="8" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1"/>
+<text x="555" y="483" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#047857" text-anchor="middle">next-token 预测</text>
+<text x="690" y="483" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="400" fill="#475569">第 t 个位置只预测第 t+1 个 token</text>
+<text x="74" y="544" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#0F172A">换 mask</text>
+<rect x="160" y="518" width="210" height="44" rx="8" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<text x="265" y="545" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#B91C1C" text-anchor="middle">全可见（双向）</text>
+<line x1="380" y1="540" x2="430" y2="540" stroke="#94A3B8" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="440" y="518" width="230" height="44" rx="8" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1"/>
+<text x="555" y="545" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#047857" text-anchor="middle">下三角（只看过去）</text>
+<text x="690" y="545" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="400" fill="#475569">把未来位置的注意力分数置 -∞</text>
+<text x="74" y="606" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#0F172A">换用法</text>
+<rect x="160" y="580" width="210" height="44" rx="8" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<text x="265" y="607" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#B91C1C" text-anchor="middle">一次前向出结果</text>
+<line x1="380" y1="602" x2="430" y2="602" stroke="#94A3B8" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="440" y="580" width="230" height="44" rx="8" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1"/>
+<text x="555" y="607" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#047857" text-anchor="middle">生成循环</text>
+<text x="690" y="607" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="400" fill="#475569">每出一个 token，序列长一位，拼回输入再前向</text>
+<rect x="60" y="650" width="1120" height="56" rx="8" fill="#EEF4FF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="84" y="682" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#1D4ED8">不变的：层数、隐藏维度、注意力头数、全部参数 —— 生成模型 = 理解模型 + 一个下三角。</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 620" width="1240" height="620" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="620" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="620" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">语言天生是歧义的：「乒乓球拍卖完了」</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">同一串字，两种切分，两种意思——人靠上下文瞬间选定，模型要靠规模与预训练</text>
+<rect x="60" y="150" width="520" height="176" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+<text x="88" y="190" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#0D9488">读法 A</text>
+<text x="170" y="190" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13.5" font-weight="500" fill="#94A3B8">乒乓球 / 拍卖 / 完了</text>
+<rect x="88" y="212" width="110" height="54" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/>
+<text x="143.0" y="247" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="700" fill="#0D9488" text-anchor="middle">乒乓球</text>
+<rect x="212" y="212" width="88" height="54" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/>
+<text x="256.0" y="247" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="700" fill="#0D9488" text-anchor="middle">拍卖</text>
+<rect x="314" y="212" width="88" height="54" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/>
+<text x="358.0" y="247" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="700" fill="#0D9488" text-anchor="middle">完了</text>
+<text x="88" y="298" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="400" fill="#475569">乒乓球拍卖的环节结束了</text>
+<rect x="60" y="342" width="520" height="176" rx="14" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.8"/>
+<text x="88" y="382" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#E11D48">读法 B</text>
+<text x="170" y="382" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13.5" font-weight="500" fill="#94A3B8">乒乓球拍 / 卖完了</text>
+<rect x="88" y="404" width="132" height="54" rx="10" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.6"/>
+<text x="154.0" y="439" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="700" fill="#E11D48" text-anchor="middle">乒乓球拍</text>
+<rect x="234" y="404" width="110" height="54" rx="10" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.6"/>
+<text x="289.0" y="439" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="700" fill="#E11D48" text-anchor="middle">卖完了</text>
+<text x="88" y="490" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="400" fill="#475569">球拍卖光了</text>
+<rect x="620" y="150" width="560" height="368" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="648" y="190" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="700" fill="#0F172A">同类歧义，日常随处可见</text>
+<text x="648" y="236" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#2563EB">词汇歧义</text>
+<text x="648" y="262" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15.5" font-weight="600" fill="#0F172A">「他挂了」</text>
+<text x="648" y="286" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">挂了电话，还是去世了？</text>
+<text x="648" y="336" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15.5" font-weight="600" fill="#0F172A">「苹果最近很火」</text>
+<text x="648" y="360" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">Apple 公司，还是水果？</text>
+<text x="648" y="410" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#2563EB">句法歧义</text>
+<text x="648" y="436" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15.5" font-weight="600" fill="#0F172A">「咬死了猎人的狗」</text>
+<text x="648" y="460" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">【咬死了猎人】的狗 / 咬死了【猎人的狗】</text>
+<line x1="648" y1="462" x2="1152" y2="462" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="648" y="492" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#F59E0B">常识这件事写不完——这正是专家系统失败的原因。</text>
+<text x="60" y="570" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="600" fill="#0F172A">要让模型也做到「一眼选定」，需要的是规模和预训练，而不是再多补几条规则</text>
+</svg>

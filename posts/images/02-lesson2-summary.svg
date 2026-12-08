@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="640" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">第二课要点回顾</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">机器学习不是让机器「思考」，而是从数据里自动找出规律，并把规律用在没见过的数据上</text>
+<rect x="60" y="150" width="540" height="130" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+<rect x="60" y="150" width="6" height="130" rx="3" fill="#2563EB"/>
+<text x="88" y="190" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16.5" font-weight="800" fill="#2563EB">机器学习是什么</text>
+<text y="222" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#0F172A"><tspan x="88" dy="0">从数据里自动找规律，再用规律处理新数据</tspan></text>
+<text x="88" y="254" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">不再由人写死规则</text>
+<rect x="640" y="150" width="540" height="130" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/>
+<rect x="640" y="150" width="6" height="130" rx="3" fill="#0D9488"/>
+<text x="668" y="190" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16.5" font-weight="800" fill="#0D9488">三大要素</text>
+<text y="222" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#0F172A"><tspan x="668" dy="0">数据、模型、算法（训练方法）</tspan></text>
+<text x="668" y="254" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">数据是核心，模型是工具</text>
+<rect x="60" y="302" width="540" height="130" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.6"/>
+<rect x="60" y="302" width="6" height="130" rx="3" fill="#7C3AED"/>
+<text x="88" y="342" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16.5" font-weight="800" fill="#7C3AED">四种范式</text>
+<text y="374" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#0F172A"><tspan x="88" dy="0">监督 / 无监督 / 半监督 / 强化学习</tspan></text>
+<text x="88" y="406" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">区别只有一个：标签从哪来</text>
+<rect x="640" y="302" width="540" height="130" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.6"/>
+<rect x="640" y="302" width="6" height="130" rx="3" fill="#F59E0B"/>
+<text x="668" y="342" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16.5" font-weight="800" fill="#F59E0B">三类基础任务</text>
+<text y="374" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#0F172A"><tspan x="668" dy="0">回归、分类、（聚类与排序）</tspan></text>
+<text x="668" y="406" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">输出是数值还是类别</text>
+<rect x="60" y="454" width="540" height="130" rx="14" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.6"/>
+<rect x="60" y="454" width="6" height="130" rx="3" fill="#E11D48"/>
+<text x="88" y="494" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16.5" font-weight="800" fill="#E11D48">经典模型</text>
+<text y="526" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#0F172A"><tspan x="88" dy="0">线性回归、逻辑回归、决策树、随机森林、KNN、SVM、朴素贝叶斯</tspan></text>
+<text x="88" y="558" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">先会用，再谈原理</text>
+<rect x="640" y="454" width="540" height="130" rx="14" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.6"/>
+<rect x="640" y="454" width="6" height="130" rx="3" fill="#16A34A"/>
+<text x="668" y="494" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16.5" font-weight="800" fill="#16A34A">评估</text>
+<text y="526" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#0F172A"><tspan x="668" dy="0">混淆矩阵 + 准确率 / 精确率 / 召回率 / F1</tspan></text>
+<text x="668" y="558" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">样本不平衡时别只看准确率</text>
+<rect x="60" y="608" width="1120" height="24" rx="14" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+</svg>

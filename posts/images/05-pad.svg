@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 660" width="1240" height="660" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="660" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">补齐成矩形：PAD 是怎么来的</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">一个 batch 里句子长短不一，而送进模型的张量必须是矩形</text>
+<rect x="96" y="170" width="56" height="50" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="124.0" y="202" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">我</text>
+<rect x="158" y="170" width="56" height="50" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="186.0" y="202" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">爱</text>
+<rect x="220" y="170" width="56" height="50" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="248.0" y="202" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">北</text>
+<rect x="282" y="170" width="56" height="50" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="310.0" y="202" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">京</text>
+<rect x="344" y="170" width="56" height="50" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="372.0" y="202" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">天</text>
+<rect x="406" y="170" width="56" height="50" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="434.0" y="202" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">安</text>
+<rect x="468" y="170" width="56" height="50" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="496.0" y="202" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">门</text>
+<rect x="530" y="170" width="56" height="50" rx="8" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
+<text x="558.0" y="202" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#94A3B8" text-anchor="middle">0</text>
+<text x="80" y="202" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#94A3B8" text-anchor="end">句 1</text>
+<rect x="96" y="230" width="56" height="50" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="124.0" y="262" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">这</text>
+<rect x="158" y="230" width="56" height="50" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="186.0" y="262" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">家</text>
+<rect x="220" y="230" width="56" height="50" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="248.0" y="262" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">店</text>
+<rect x="282" y="230" width="56" height="50" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="310.0" y="262" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">不</text>
+<rect x="344" y="230" width="56" height="50" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="372.0" y="262" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">错</text>
+<rect x="406" y="230" width="56" height="50" rx="8" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
+<text x="434.0" y="262" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#94A3B8" text-anchor="middle">0</text>
+<rect x="468" y="230" width="56" height="50" rx="8" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
+<text x="496.0" y="262" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#94A3B8" text-anchor="middle">0</text>
+<rect x="530" y="230" width="56" height="50" rx="8" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
+<text x="558.0" y="262" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#94A3B8" text-anchor="middle">0</text>
+<text x="80" y="262" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#94A3B8" text-anchor="end">句 2</text>
+<rect x="96" y="290" width="56" height="50" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="124.0" y="322" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">好</text>
+<rect x="158" y="290" width="56" height="50" rx="8" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
+<text x="186.0" y="322" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#94A3B8" text-anchor="middle">0</text>
+<rect x="220" y="290" width="56" height="50" rx="8" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
+<text x="248.0" y="322" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#94A3B8" text-anchor="middle">0</text>
+<rect x="282" y="290" width="56" height="50" rx="8" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
+<text x="310.0" y="322" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#94A3B8" text-anchor="middle">0</text>
+<rect x="344" y="290" width="56" height="50" rx="8" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
+<text x="372.0" y="322" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#94A3B8" text-anchor="middle">0</text>
+<rect x="406" y="290" width="56" height="50" rx="8" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
+<text x="434.0" y="322" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#94A3B8" text-anchor="middle">0</text>
+<rect x="468" y="290" width="56" height="50" rx="8" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
+<text x="496.0" y="322" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#94A3B8" text-anchor="middle">0</text>
+<rect x="530" y="290" width="56" height="50" rx="8" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
+<text x="558.0" y="322" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#94A3B8" text-anchor="middle">0</text>
+<text x="80" y="322" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#94A3B8" text-anchor="end">句 3</text>
+<text x="96" y="158" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">maxlen = 8（真实脚本里是 40）</text>
+<text x="96" y="336" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">补 1 位          补 3 位          补 7 位</text>
+<rect x="660" y="160" width="520" height="200" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="688" y="196" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0F172A">三行代码撑起这张图</text>
+<text y="226" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="500" fill="#475569"><tspan x="688" dy="0">nn.Embedding(vocab, 64, padding_idx=0)</tspan><tspan x="688" dy="20.1">  → 0 号行恒为零，梯度不更新</tspan><tspan x="688" dy="20.1">mask = (x != 0).unsqueeze(-1)</tspan><tspan x="688" dy="20.1">h = h.masked_fill(~mask, -1e9)</tspan><tspan x="688" dy="20.1">pooled = h.max(dim=1)[0]   # 池化前先遮住 PAD</tspan></text>
+<rect x="660" y="384" width="520" height="130" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.2"/>
+<text x="688" y="418" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#B45309">为什么池化前要 mask</text>
+<text x="688" y="448" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">PAD 位喂进去的是全 0 向量，RNN 照样往前走，</text>
+<text x="688" y="472" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">池化时就会把「读过一串 0」的状态也算进最大值。</text>
+<text x="688" y="496" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">遮成 −1e9 之后取 max，补齐位就彻底出局。</text>
+<text x="60" y="566" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="400" fill="#475569">字符级下 UNK 几乎不出现（本课数据训练集 UNK 占比 0.0%），PAD 才是天天要处理的那个。</text>
+<text x="60" y="604" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">字符表：0 号 &lt;PAD&gt;、1 号 &lt;UNK&gt;，其余按出现次数从高到低编号——这份数据一共 2393 个字符，前 555 个覆盖 95% 的出现次数。</text>
+</svg>

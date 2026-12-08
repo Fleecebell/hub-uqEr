@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 720" width="1240" height="720" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="720" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">生成循环：一步只出一个 token</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">模型不写字，只给每个候选打分；选哪个、何时停，由外面的解码策略决定</text>
+<rect x="60" y="170" width="258" height="128" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="80" y="200" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#2563EB">输入</text>
+<text x="80" y="232" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#0F172A">「今天天气」</text>
+<text y="258" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="500" fill="#475569"><tspan x="80" dy="0">prompt 拼好的前文</tspan></text>
+<line x1="322" y1="234" x2="342" y2="234" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="348" y="170" width="258" height="128" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+<text x="368" y="200" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#0D9488">前向</text>
+<text x="368" y="232" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#0F172A">算出 vocab 维分布</text>
+<text y="258" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="500" fill="#475569"><tspan x="368" dy="0">每一步一个 15 万维向量</tspan></text>
+<line x1="610" y1="234" x2="630" y2="234" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="636" y="170" width="258" height="128" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8"/>
+<text x="656" y="200" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#7C3AED">选词</text>
+<text x="656" y="232" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#0F172A">按策略选 1 个：「真」</text>
+<text y="258" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="500" fill="#475569"><tspan x="656" dy="0">argmax 或按概率抽</tspan></text>
+<line x1="898" y1="234" x2="918" y2="234" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="924" y="170" width="258" height="128" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.8"/>
+<text x="944" y="200" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#F59E0B">拼回</text>
+<text x="944" y="232" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#0F172A">「今天天气真」</text>
+<text y="258" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="500" fill="#475569"><tspan x="944" dy="0">接在末尾，再问一次</tspan></text>
+<path d="M 1108 300 L 1108 352 L 189 352 L 189 302" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#ah)"/>
+<text x="648" y="376" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8" text-anchor="middle">一轮不够就再来一轮，直到生成 &lt;EOS&gt; 或达到 max_new_tokens</text>
+<rect x="60" y="420" width="360" height="96" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.4"/>
+<text x="80" y="450" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#7C3AED">① 选哪个 token</text>
+<text x="80" y="480" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">贪心 / 采样 —— 下一节细说</text>
+<rect x="438" y="420" width="360" height="96" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="458" y="450" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#F59E0B">② 什么时候停</text>
+<text x="458" y="480" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">生成 EOS，或撞到 max_tokens</text>
+<rect x="816" y="420" width="360" height="96" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<text x="836" y="450" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#0D9488">③ 怎么控风格</text>
+<text x="836" y="480" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">温度、top-p、prompt 约束</text>
+<rect x="60" y="546" width="1120" height="62" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.2"/>
+<text x="84" y="574" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#0D9488">Qwen3 的词表约 15 万维 —— 每一步的输出就是这个长度的打分向量，模型只在里面挑一个。</text>
+<text x="84" y="596" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">「生成」没有魔法：语言模型给前文打分，循环是在它外面套的。</text>
+<text x="60" y="664" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">训练时一次前向算完整条序列；推理时没有标签，只能一个 token 一个 token 地往外吐。</text>
+</svg>

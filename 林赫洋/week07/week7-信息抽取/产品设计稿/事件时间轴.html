@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>八斗投研 · 公司事件时间轴</title>
+<style>
+  /* ============ 设计基调 ============
+     与 week6《投研_研究工作台》同一套视觉语言：深色侧边栏 + 浅灰底 + 白卡片，
+     蓝/青/绿/紫/琥珀为强调色；数字统一 Consolas。
+     本页是 week7「信息抽取」的主线产品第 3 块：同一家公司的事件按时间轴归并。 */
+  :root{
+    --ink:#0f172a; --text:#334155; --sub:#64748b; --muted:#94a3b8;
+    --line:#e4eaf2; --line2:#eef2f7;
+    --bg:#eef2f7; --card:#ffffff;
+    --blue:#2563eb; --cyan:#0891b2; --green:#059669; --amber:#d97706;
+    --violet:#7c3aed; --red:#dc2626;
+    --nav:#0f1a2e; --nav2:#16233c;
+    --shadow:0 1px 2px rgba(15,23,42,.05), 0 10px 26px rgba(15,23,42,.07);
+    --sans:"Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,sans-serif;
+    --mono:Consolas,"Cascadia Mono",ui-monospace,monospace;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0}
+  body{
+    font-family:var(--sans); font-size:13.5px; color:var(--text);
+    background:var(--bg); overflow:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  .app{display:grid;grid-template-columns:200px 1fr;height:100vh}
+
+  /* ================= 左侧导航 ================= */
+  .sidebar{
+    background:linear-gradient(175deg,var(--nav),var(--nav2));
+    color:#cbd5e1; display:flex; flex-direction:column; padding:18px 12px 14px;
+  }
+  .brand{display:flex;align-items:center;gap:10px;padding:0 6px 18px}
+  .logo{
+    width:34px;height:34px;border-radius:9px;flex:none;
+    background:linear-gradient(140deg,#22d3ee,#2563eb);
+    color:#fff;font-weight:700;font-size:18px;
+    display:grid;place-items:center;
+    box-shadow:0 4px 12px rgba(37,99,235,.45);
+  }
+  .bname{font-size:14.5px;font-weight:700;color:#f1f5f9;letter-spacing:.3px}
+  .bsub{font-size:10.5px;color:#7c8ca6;font-family:var(--mono);margin-top:2px}
+  .navlabel{font-size:11px;color:#5c708c;padding:0 10px 8px;letter-spacing:1px}
+  nav{display:flex;flex-direction:column;gap:3px}
+  .nav{
+    display:flex;align-items:center;gap:9px;
+    padding:9px 10px;border-radius:8px;border:0;cursor:pointer;
+    background:transparent;color:#a9b8cd;font:inherit;font-size:13px;text-align:left;
+  }
+  .nav .ic{width:16px;text-align:center;font-size:12px;opacity:.85;flex:none}
+  .nav .badge{
+    margin-left:auto;font-family:var(--mono);font-size:10px;
+    padding:1px 5px;border-radius:5px;background:rgba(34,211,238,.18);color:#67e8f9;
+  }
+  .nav.on{background:rgba(37,99,235,.20);color:#fff;box-shadow:inset 2px 0 0 #22d3ee}
+  .sidefoot{margin-top:auto;padding:12px 10px 4px;border-top:1px solid rgba(255,255,255,.08)}
+  .sf-title{font-size:11.5px;color:#8fa2bb}
+  .dots{display:flex;gap:4px;margin:8px 0 7px}
+  .dot{width:100%;height:4px;border-radius:3px;background:#22d3ee;opacity:.55}
+  .dot.wk{background:#fbbf24;opacity:1}
+  .sf-note{font-size:10.5px;color:#5c708c;font-family:var(--mono)}
+
+  /* ================= 主区 ================= */
+  .main{display:grid;grid-template-rows:52px 1fr 28px;min-width:0;background:var(--bg);overflow:hidden}
+  .topbar{
+    display:flex;align-items:center;gap:12px;padding:0 18px;
+    background:#fff;border-bottom:1px solid var(--line);
+  }
+  .search{
+    display:flex;align-items:center;gap:8px;width:330px;
+    padding:6px 11px;border:1px solid var(--line);border-radius:8px;
+    color:var(--muted);font-size:12.5px;background:#f8fafc;
+  }
+  .search svg{flex:none}
+  .kbd{margin-left:auto;font-family:var(--mono);font-size:10.5px;color:#b0bccd;border:1px solid var(--line);border-radius:4px;padding:0 4px}
+  .tb-right{margin-left:auto;display:flex;align-items:center;gap:8px}
+  .pill{
+    font-size:11px;padding:4px 9px;border-radius:999px;
+    border:1px solid var(--line);color:var(--sub);background:#fff;
+    display:flex;align-items:center;gap:5px;white-space:nowrap;
+  }
+  .pill .led{width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px rgba(5,150,105,.14)}
+  .pill.mono{font-family:var(--mono);font-size:10.5px;color:#0e7490;border-color:#bae6fd;background:#f0f9ff}
+  .avatar{
+    width:28px;height:28px;border-radius:50%;background:#e0e7ff;color:#4338ca;
+    display:grid;place-items:center;font-size:12px;font-weight:700;
+  }
+
+  /* ================= 视图区 ================= */
+  .views{position:relative;min-height:0;overflow:hidden}
+  .view{position:absolute;inset:0;padding:13px 16px 14px;display:flex;flex-direction:column;min-height:0}
+  .btn{
+    font:inherit;font-size:12px;padding:6px 11px;border-radius:7px;cursor:pointer;
+    border:1px solid var(--line);background:#fff;color:var(--text);
+  }
+  .btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+
+  /* ---------- 公司头卡 ---------- */
+  .company{
+    display:flex;align-items:center;gap:14px;padding:11px 16px;flex:none;
+    background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);
+  }
+  .clogo{
+    width:42px;height:42px;border-radius:10px;flex:none;display:grid;place-items:center;
+    background:linear-gradient(140deg,#22d3ee,#2563eb);color:#fff;font-size:19px;font-weight:700;
+    box-shadow:0 5px 14px rgba(37,99,235,.30);
+  }
+  .cname{font-size:18px;font-weight:700;color:var(--ink);letter-spacing:.2px;display:flex;align-items:center;gap:8px}
+  .ccode{font-family:var(--mono);font-size:11px;color:var(--sub);font-weight:400;background:#f1f5f9;border-radius:5px;padding:1px 6px}
+  .cmeta{font-size:11px;color:var(--sub);margin-top:3px;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+  .cmeta .tagx{font-size:10.5px;padding:1px 6px;border-radius:5px;background:#f8fafc;border:1px solid var(--line);color:var(--sub)}
+  .cstat{display:flex;gap:16px;margin-left:12px;padding-left:16px;border-left:1px solid var(--line)}
+  .cst{text-align:left}
+  .cst .k{font-size:10.5px;color:var(--muted)}
+  .cst .v{font-family:var(--mono);font-size:16px;font-weight:700;color:var(--ink);letter-spacing:-.3px}
+  .cst .v small{font-family:var(--sans);font-size:10.5px;font-weight:400;color:var(--muted);margin-left:2px}
+  .company .sp{margin-left:auto;display:flex;align-items:center;gap:8px;flex:none}
+  .rangepill{
+    display:flex;align-items:center;gap:6px;font-size:11px;color:var(--sub);
+    border:1px solid var(--line);border-radius:7px;padding:5px 9px;background:#f8fafc;
+  }
+  .rangepill .v{font-family:var(--mono);font-size:10.5px;color:var(--ink)}
+
+  /* ---------- 主体网格 ---------- */
+  .axisgrid{display:grid;grid-template-columns:minmax(0,1fr) 470px;gap:14px;flex:1;min-height:0;margin-top:12px}
+  .axiscol{display:flex;flex-direction:column;min-height:0}
+  .axhead{display:flex;align-items:center;gap:8px;padding:0 2px 9px;flex:none}
+  .axhead .t{font-size:13px;font-weight:700;color:var(--ink)}
+  .axhead .cnt{font-family:var(--mono);font-size:10.5px;color:var(--muted);background:#eef2f7;padding:1px 6px;border-radius:5px}
+  .axhead .fchips{display:flex;gap:5px;margin-left:10px}
+  .fchip{font:inherit;font-size:10.5px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--sub);cursor:pointer}
+  .fchip.on{background:#eff6ff;border-color:#bfdbfe;color:#1d4ed8;font-weight:600}
+  .axhead .sp{margin-left:auto;font-size:10.5px;color:var(--muted);font-family:var(--mono)}
+
+  .timeline{flex:1;min-height:0;display:flex;flex-direction:column;gap:0;overflow:hidden;position:relative}
+  .tgroup{display:grid;grid-template-columns:92px 20px minmax(0,1fr);gap:10px;position:relative;padding-bottom:10px}
+  .tgroup:last-child{padding-bottom:0}
+  .tg-date{text-align:right;padding-top:10px}
+  .tg-date .d{font-family:var(--mono);font-size:12.5px;font-weight:700;color:var(--ink);letter-spacing:-.2px}
+  .tg-date .w{font-size:10px;color:var(--muted);margin-top:2px}
+  .tg-date .n{font-size:10px;color:var(--amber);margin-top:3px;font-weight:600}
+  .tg-rail{position:relative;display:flex;justify-content:center}
+  .tg-rail::before{
+    content:"";position:absolute;top:0;bottom:-10px;width:2px;background:#dbe4f0;
+  }
+  .tgroup:last-child .tg-rail::before{bottom:auto;height:22px}
+  .tg-rail .dotx{
+    position:relative;z-index:1;margin-top:7px;width:11px;height:11px;border-radius:50%;
+    background:#fff;border:3px solid var(--blue);box-shadow:0 0 0 3px rgba(37,99,235,.12);
+  }
+  .tgroup.amber .tg-rail .dotx{border-color:var(--amber);box-shadow:0 0 0 3px rgba(217,119,6,.12)}
+  .tgroup.violet .tg-rail .dotx{border-color:var(--violet);box-shadow:0 0 0 3px rgba(124,58,237,.12)}
+  .tg-cards{display:flex;flex-direction:column;gap:7px;min-width:0}
+
+  .evcard{
+    background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px 9px;
+    box-shadow:0 1px 2px rgba(15,23,42,.04);position:relative;min-width:0;
+  }
+  .evcard.sel{border-color:#bfd4ef;background:linear-gradient(180deg,#f8fbff,#fff);box-shadow:0 2px 10px rgba(37,99,235,.10)}
+  .evcard.sel::before{content:"";position:absolute;left:0;top:9px;bottom:9px;width:3px;border-radius:0 3px 3px 0;background:var(--blue)}
+  .evtop{display:flex;align-items:center;gap:7px;min-width:0}
+  .tag{
+    display:inline-flex;align-items:center;gap:4px;font-size:10px;
+    padding:1px 6px;border-radius:5px;white-space:nowrap;flex:none;
+  }
+  .tag.pl{background:#faf5ff;color:#6d28d9;border:1px solid #ede9fe}
+  .tag.up{background:#ecfeff;color:#0e7490;border:1px solid #cffafe}
+  .tag.by{background:#eff6ff;color:#1d4ed8;border:1px solid #dbeafe}
+  .tag.ex{background:#fffbeb;color:#b45309;border:1px solid #fde68a}
+  .evtitle{font-size:12.5px;font-weight:600;color:var(--ink);line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+  .evtop .cf{margin-left:auto;display:flex;align-items:center;gap:5px;flex:none}
+  .track{width:34px;height:4px;border-radius:3px;background:#eef2f7;overflow:hidden}
+  .track i{display:block;height:100%;border-radius:3px;background:var(--green)}
+  .track i.mid{background:var(--amber)}
+  .track i.low{background:#cbd5e1}
+  .cf .num{font-family:var(--mono);font-size:10px;color:var(--muted)}
+  .evkv{display:flex;align-items:center;gap:6px;margin-top:7px;flex-wrap:nowrap;overflow:hidden}
+  .evsnip{
+    margin-top:5px;padding-left:6px;border-left:2px solid #e4eaf2;
+    font-size:10px;line-height:1.45;color:#94a3b8;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .kvx{
+    display:inline-flex;align-items:baseline;gap:4px;font-size:10.5px;color:var(--sub);
+    background:#f8fafc;border:1px solid var(--line2);border-radius:5px;padding:1px 6px;white-space:nowrap;flex:none;
+  }
+  .kvx b{font-family:var(--mono);font-size:11px;color:var(--ink);font-weight:700}
+  .kvx.g b{color:var(--green)}
+  .kvx.b b{color:var(--blue)}
+  .kvx.a b{color:var(--amber)}
+  .evfoot{display:flex;align-items:center;gap:7px;margin-top:7px;font-size:10px;color:var(--muted)}
+  .evfoot .s{font-family:var(--mono)}
+  .evfoot .sp{margin-left:auto;color:var(--blue);font-size:10px;white-space:nowrap}
+  .evcard.sel .evfoot{color:var(--sub)}
+
+  /* ---------- 时间轴底部：密度 / 口径 ---------- */
+  .axsum{display:grid;grid-template-columns:1fr 1fr;gap:10px;flex:none;margin-top:10px}
+  .sumbox{background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px 12px 8px;box-shadow:var(--shadow)}
+  .sumhd{display:flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;color:var(--ink);margin-bottom:7px}
+  .sumhd .cnt{font-family:var(--mono);font-size:9.5px;font-weight:400;color:var(--muted);background:#eef2f7;padding:0 5px;border-radius:4px}
+  .sumhd .sp{margin-left:auto;font-size:9.5px;font-weight:400;color:var(--muted);font-family:var(--mono)}
+  .qb{display:flex;align-items:center;gap:8px;font-size:10.5px;color:var(--sub);margin-bottom:5px}
+  .qb:last-child{margin-bottom:0}
+  .qb .n{width:62px;flex:none}
+  .qb .tr{flex:1;height:9px;border-radius:5px;background:#f1f5f9;overflow:hidden}
+  .qb .tr i{display:block;height:100%;border-radius:5px}
+  .qb .v{width:26px;text-align:right;font-family:var(--mono);font-size:10.5px;color:var(--ink);font-weight:600}
+  .axlist{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:3px}
+  .axlist li{position:relative;padding-left:10px;font-size:10px;line-height:1.6;color:var(--text)}
+  .axlist li::before{content:"";position:absolute;left:0;top:6px;width:4px;height:4px;border-radius:50%;background:#cbd5e1}
+  .axlist b{color:var(--ink);font-weight:600}
+
+  /* ---------- 右侧：字段 / 引用 / 口径 ---------- */
+  .sidecol{display:flex;flex-direction:column;gap:10px;min-height:0;min-width:0}
+  .xcard{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:11px 13px}
+  .selnow{display:flex;align-items:center;gap:7px;font-size:10.5px;color:var(--muted);margin-bottom:7px;font-family:var(--mono)}
+  .selnow .dotl{width:5px;height:5px;border-radius:50%;background:var(--blue)}
+  .selnow b{color:var(--sub);font-weight:600;font-family:var(--sans)}
+  .ftt{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:700;color:var(--ink);margin-bottom:7px}
+  .ftt .sub{font-size:10.5px;font-weight:400;color:var(--muted);font-family:var(--mono)}
+  table.fields{width:100%;border-collapse:collapse;font-size:11px;table-layout:fixed}
+  table.fields th{text-align:left;font-size:10px;color:var(--sub);font-weight:600;padding:4px 7px;background:#f8fafc;border-bottom:1px solid var(--line)}
+  table.fields th:first-child{border-radius:6px 0 0 0}
+  table.fields th:last-child{border-radius:0 6px 0 0}
+  table.fields td{padding:4px 7px;border-bottom:1px solid var(--line2);vertical-align:top;line-height:1.45}
+  table.fields tr:last-child td{border-bottom:0}
+  table.fields .frole{color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  table.fields .fval{color:var(--ink);font-weight:500}
+  table.fields .fval .mono{font-family:var(--mono);font-size:11px}
+  table.fields .fk{color:var(--muted);font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+  .quote{
+    margin-top:2px;padding:9px 11px;border-radius:8px;background:#f8fafc;border:1px solid var(--line2);
+    font-size:11.5px;line-height:1.9;color:var(--text);
+  }
+  mark{background:transparent;padding:0 1px;border-radius:2px}
+  mark.trg{background:#fde68a;border-bottom:2px solid #d97706;color:#78350f;font-weight:600}
+  mark.arg{background:#dbeafe;color:#1e40af}
+  .qlg{display:flex;gap:10px;font-size:10px;color:var(--muted);margin-top:6px;align-items:center}
+  .qlg .lg{display:inline-flex;align-items:center;gap:4px}
+  .qlg .lg i{display:inline-block;width:14px;height:8px;border-radius:2px}
+  .qlg .trg{background:#fde68a;border-bottom:2px solid #d97706}
+  .qlg .arg{background:#dbeafe}
+  .qlg .sp{margin-left:auto;font-family:var(--mono);color:var(--muted)}
+
+  .caliber{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:5px}
+  .caliber li{display:flex;gap:7px;font-size:10.5px;line-height:1.55;color:var(--text)}
+  .caliber li .no{
+    flex:none;width:15px;height:15px;border-radius:4px;background:#eef2f7;color:var(--sub);
+    font-family:var(--mono);font-size:9px;display:grid;place-items:center;margin-top:1px;font-weight:700;
+  }
+  .caliber b{color:var(--ink);font-weight:600}
+  .srcnote{
+    margin-top:8px;padding-top:7px;border-top:1px dashed var(--line);
+    font-size:10px;color:var(--muted);display:flex;gap:8px;align-items:center;
+  }
+  .srcnote .mono{font-family:var(--mono)}
+
+  /* ================= 状态栏 ================= */
+  .statusbar{
+    display:flex;align-items:center;gap:12px;padding:0 16px;
+    background:#fff;border-top:1px solid var(--line);
+    font-size:10.5px;color:var(--muted);font-family:var(--mono);
+  }
+  .statusbar .ok{color:var(--green);font-weight:700}
+  .statusbar .sep{width:1px;height:12px;background:var(--line)}
+  .statusbar .sp{margin-left:auto;display:flex;gap:12px}
+  .statusbar .m{color:var(--sub)}
+  .statusbar .m b{color:var(--ink)}
+
+  ::-webkit-scrollbar{width:0;height:0}
+</style>
+</head>
+<body>
+<div class="app">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">八</div>
+      <div>
+        <div class="bname">八斗投研</div>
+        <div class="bsub">badou_research</div>
+      </div>
+    </div>
+    <div class="navlabel">工作台</div>
+    <nav>
+      <button class="nav"><span class="ic">▤</span>早报面板</button>
+      <button class="nav"><span class="ic">⌗</span>事件抽取</button>
+      <button class="nav on"><span class="ic">⌁</span>事件时间轴<span class="badge">w7</span></button>
+      <button class="nav"><span class="ic">◈</span>实体对齐</button>
+      <button class="nav"><span class="ic">▦</span>关系图谱</button>
+      <button class="nav"><span class="ic">◎</span>关注与监控</button>
+    </nav>
+    <div class="sidefoot">
+      <div class="sf-title">抽取模块 · 就绪</div>
+      <div class="dots">
+        <span class="dot" title="week6 数据接入与分流"></span><span class="dot wk" title="week7 信息抽取"></span>
+        <span class="dot" title="week8 去重与相似"></span><span class="dot" title="week9 工具层与 Agent"></span>
+        <span class="dot" title="week10 知识库与 RAG"></span><span class="dot" title="week11 事件图谱"></span>
+        <span class="dot" title="week12 记忆与上下文"></span><span class="dot" title="week13 Skill 与自进化"></span>
+        <span class="dot" title="week14 数据质量与应用落地"></span>
+      </div>
+      <div class="sf-note">事件 1493 · 论元 7658</div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="search">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        搜索公司 / 股票代码 / 事件类型
+        <span class="kbd">Ctrl K</span>
+      </div>
+      <div class="tb-right">
+        <span class="pill"><span class="led"></span>抽取服务正常</span>
+        <span class="pill mono">事件 1,493</span>
+        <span class="pill">2020-10-13 周二</span>
+        <div class="avatar">王</div>
+      </div>
+    </div>
+
+    <div class="views">
+      <section class="view">
+
+        <div class="company">
+          <div class="clogo">博</div>
+          <div style="min-width:0">
+            <div class="cname">博汇纸业<span class="ccode">600966.SH</span></div>
+            <div class="cmeta">
+              <span>山东 · 造纸</span><span>·</span>
+              <span class="tagx">控股股东 山东博汇集团</span>
+              <span class="tagx">间接控股股东 金光纸业</span>
+            </div>
+          </div>
+          <div class="cstat">
+            <div class="cst"><div class="k">事件</div><div class="v">6<small>个</small></div></div>
+            <div class="cst"><div class="k">公告</div><div class="v">3<small>篇</small></div></div>
+            <div class="cst"><div class="k">待复核</div><div class="v" style="color:var(--amber)">1<small>个</small></div></div>
+          </div>
+          <div class="sp">
+            <span class="rangepill"><span>时间</span><span class="v">2019-09-05 → 2020-10-13</span><span style="color:var(--muted);font-size:9px">▾</span></span>
+            <button class="btn">导出时间轴</button>
+            <button class="btn primary">切换公司</button>
+          </div>
+        </div>
+
+        <div class="axisgrid">
+          <section class="axiscol">
+            <div class="axhead">
+              <span class="t">事件时间轴</span>
+              <span class="cnt">6 个节点 · 3 个日期</span>
+              <span class="fchips">
+                <button class="fchip on">全部</button>
+                <button class="fchip">质押</button>
+                <button class="fchip">解除质押</button>
+                <button class="fchip">高管变动</button>
+              </span>
+              <span class="sp">按事件时间排序 · 同日多事件合并显示</span>
+            </div>
+
+            <div class="timeline">
+<div class="tgroup ">
+                <div class="tg-date"><div class="d">2019-09-05</div><div class="w">周四</div></div>
+                <div class="tg-rail"><span class="dotx"></span></div>
+                <div class="tg-cards">
+                  <div class="evcard">
+                    <div class="evtop"><span class="tag up">解除质押</span><span class="evtitle">控股股东解除质押 8,640 万股</span>
+                      <span class="cf"><span class="track"><i class="" style="width:96%"></i></span><span class="num">0.96</span></span></div>
+                    <div class="evkv"><span class="kvx ">数量<b>8,640 万股</b></span><span class="kvx b">占总股本<b>6.46%</b></span><span class="kvx ">累计质押<b>2.88 亿股</b></span></div>
+                    <div class="evsnip">博汇集团将原质押给交通银行等三家银行的 8640 万股解除质押，占公司总股本的 6.46%。</div>
+                    <div class="evfoot"><span class="s">公告 2019-09-25 · 质押解除日 2019-09-05</span></div>
+                  </div>
+                </div>
+              </div>
+<div class="tgroup ">
+                <div class="tg-date"><div class="d">2020-07-14</div><div class="w">周二</div><div class="n">4 个事件</div></div>
+                <div class="tg-rail"><span class="dotx"></span></div>
+                <div class="tg-cards">
+                  <div class="evcard sel">
+                    <div class="evtop"><span class="tag up">解除质押</span><span class="evtitle">解除部分股份质押并再次质押</span>
+                      <span class="cf"><span class="track"><i class="" style="width:95%"></i></span><span class="num">0.95</span></span></div>
+                    <div class="evkv"><span class="kvx b">累计质押<b>3.08 亿股</b></span><span class="kvx ">占持股<b>79.90%</b></span><span class="kvx b">占总股本<b>23.04%</b></span></div>
+                    <div class="evsnip">本次解除质押及再质押后，博汇集团累计质押数量为 308,000,000 股。</div>
+                    <div class="evfoot"><span class="s">公告 2020-07-14 · 累计口径</span><span class="sp">查看字段 ›</span></div>
+                  </div>
+<div class="evcard">
+                    <div class="evtop"><span class="tag pl">质押</span><span class="evtitle">控股股东再质押，质押物为无限售流通股</span>
+                      <span class="cf"><span class="track"><i class="" style="width:93%"></i></span><span class="num">0.93</span></span></div>
+                    <div class="evkv"><span class="kvx ">剩余未质押<b>77,496,958 股</b></span><span class="kvx ">质押物<b>无限售流通股</b></span></div>
+                    <div class="evsnip">剩余未质押股份数量为 77,496,958 股，均为无限售流通股。</div>
+                    <div class="evfoot"><span class="s">公告 2020-07-14 · 同一触发句</span></div>
+                  </div>
+<div class="evcard">
+                    <div class="evtop"><span class="tag up">解除质押 · 到期</span><span class="evtitle">未来半年到期质押 5,450 万股</span>
+                      <span class="cf"><span class="track"><i class="" style="width:90%"></i></span><span class="num">0.90</span></span></div>
+                    <div class="evkv"><span class="kvx ">占持股<b>14.14%</b></span><span class="kvx b">占总股本<b>4.08%</b></span><span class="kvx a">融资余额<b>15,771.70 万元</b></span></div>
+                    <div class="evsnip">未来半年到期的质押股份数量为 54,500,000 股，占其持股 14.14%。</div>
+                    <div class="evfoot"><span class="s">公告 2020-07-14 · 到期预警字段</span></div>
+                  </div>
+<div class="evcard">
+                    <div class="evtop"><span class="tag up">解除质押 · 到期</span><span class="evtitle">未来一年内到期质押 7,350 万股</span>
+                      <span class="cf"><span class="track"><i class="low" style="width:68%"></i></span><span class="num">0.68</span></span></div>
+                    <div class="evkv"><span class="kvx ">占持股<b>19.07%</b></span><span class="kvx b">占总股本<b>5.50%</b></span><span class="kvx a">融资余额<b>26,769 万元</b></span></div>
+                    <div class="evsnip">未来一年内到期（不含半年内）的质押股份数量为 73,500,000 股。</div>
+                    <div class="evfoot"><span class="s">待复核 · 原文数字写作 73.500.000</span><span class="sp" style="color:var(--amber)">needs_review ›</span></div>
+                  </div>
+                </div>
+              </div>
+<div class="tgroup violet">
+                <div class="tg-date"><div class="d">2020-10-13</div><div class="w">周二</div></div>
+                <div class="tg-rail"><span class="dotx"></span></div>
+                <div class="tg-cards">
+                  <div class="evcard">
+                    <div class="evtop"><span class="tag ex">高管变动</span><span class="evtitle">董事会、监事会拟提前换届</span>
+                      <span class="cf"><span class="track"><i class="" style="width:94%"></i></span><span class="num">0.94</span></span></div>
+                    <div class="evkv"><span class="kvx ">提名董事<b>7 名（4+3）</b></span><span class="kvx ">任期<b>3 年</b></span><span class="kvx a">新股东<b>金光纸业</b></span></div>
+                    <div class="evsnip">公司董事会、监事会拟提前进行换届，间接控股股东已变更为金光纸业。</div>
+                    <div class="evfoot"><span class="s">公告 2020-10-13 · 间接控股股东已变更</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="axsum">
+              <div class="sumbox">
+                <div class="sumhd">季度事件密度<span class="cnt">6 个事件</span><span class="sp">按事件时间归属</span></div>
+                <div class="qb"><span class="n">2019 Q3</span><span class="tr"><i style="width:25%;background:linear-gradient(90deg,#0891b2,#22d3ee)"></i></span><span class="v">1</span></div>
+                <div class="qb"><span class="n">2020 Q3</span><span class="tr"><i style="width:100%;background:linear-gradient(90deg,#2563eb,#60a5fa)"></i></span><span class="v">4</span></div>
+                <div class="qb"><span class="n">2020 Q4</span><span class="tr"><i style="width:25%;background:linear-gradient(90deg,#7c3aed,#a78bfa)"></i></span><span class="v">1</span></div>
+              </div>
+              <div class="sumbox">
+                <div class="sumhd">待复核提示<span class="sp">1 个节点</span></div>
+                <ul class="axlist">
+                  <li>2020-07-14「未来一年内到期」原文写作 <b>73.500.000</b></li>
+                  <li>千分位分隔符异常，已按 <b>73,500,000</b> 归一化</li>
+                  <li><b>needs_review</b> 未复核前不进入统计口径</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section class="sidecol">
+            <div class="xcard">
+              <div class="selnow"><span class="dotl"></span>当前节点 <b>2020-07-14 · 解除质押及再质押</b><span style="margin-left:auto">事件 #2 / 6</span></div>
+              <div class="ftt">事件字段表<span class="sub">原文 6 处论元 · 3 处比例</span></div>
+              <table class="fields">
+                <colgroup><col style="width:26%"><col style="width:50%"><col style="width:24%"></colgroup>
+                <thead><tr><th>字段</th><th>取值</th><th>口径</th></tr></thead>
+                <tbody>
+<tr><td class="frole">事件类型</td><td class="fval">解除质押 / 质押 <span style="color:var(--muted)">（同句共现）</span></td><td class="fk">2 个事件</td></tr>
+<tr><td class="frole">质押方</td><td class="fval">山东博汇集团有限公司</td><td class="fk">控股股东</td></tr>
+<tr><td class="frole">质押物所属公司</td><td class="fval">山东博汇纸业股份有限公司</td><td class="fk">上市公司</td></tr>
+<tr><td class="frole">质押物</td><td class="fval">无限售流通股</td><td class="fk">流通性质</td></tr>
+<tr><td class="frole">质押股票/股份数量</td><td class="fval"><span class="mono">308,000,000</span> 股</td><td class="fk">累计口径</td></tr>
+<tr><td class="frole">质押物占持股比</td><td class="fval"><span class="mono">79.90%</span></td><td class="fk">分母=持股</td></tr>
+<tr><td class="frole">质押物占总股比</td><td class="fval"><span class="mono">23.04%</span></td><td class="fk">分母=总股本</td></tr>
+<tr><td class="frole">事件时间</td><td class="fval">截止本公告日</td><td class="fk">相对时点</td></tr>
+<tr><td class="frole">披露时间</td><td class="fval"><span class="mono">2020-07-14</span></td><td class="fk">公告日</td></tr>
+<tr><td class="frole">数据来源</td><td class="fval">公告原文 3 篇</td><td class="fk">无外部补录</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="xcard">
+              <div class="ftt">原文引用<span class="sub">text[115:266]</span></div>
+              <div class="quote">截止本公告日，博汇集团持有公司股份数量为<mark class="arg">385,496,958</mark>股，占公司总股本的<mark class="arg">28.84%</mark>。本次<mark class="trg">解除质押及再质押</mark>后，博汇集团累计质押数量为<mark class="arg">308,000,000</mark>股，占其持有公司股份数的<mark class="arg">79.90%</mark>，占公司总股本的<mark class="arg">23.04%</mark>，剩余未质押股份数量为<mark class="arg">77,496,958</mark>股，均为无限售流通股。</div>
+              <div class="qlg">
+                <span class="lg"><i class="trg"></i>触发词</span>
+                <span class="lg"><i class="arg"></i>论元</span>
+                <span class="sp">7 个 span · 均按 start/end 切片</span>
+              </div>
+            </div>
+
+            <div class="xcard">
+              <div class="ftt">口径说明<span class="sub">入库前统一</span></div>
+              <ul class="caliber">
+                <li><span class="no">1</span><div><b>金额单位</b>：原文「15,771.70 万元」「26,769 万元」保持原口径存储，不折算为元，另存 currency 字段。</div>
+                <li><span class="no">2</span><div><b>比例口径</b>：「占持股比 79.90%」分母为质押方持股数；「占总股比 23.04%」分母为公司总股本，两者不可混用。</div>
+                <li><span class="no">3</span><div><b>股数口径</b>：308,000,000 股为整数股；「8640 万股」按 1 万股 = 10,000 股折算后再排序与汇总。</div>
+                <li><span class="no">4</span><div><b>时点口径</b>：「截止本公告日」是披露时点的累计快照，不是当日新增；事件时间与披露时间分列。</div>
+                <li><span class="no">5</span><div><b>到期口径</b>：「未来半年 / 一年内到期」为风险预警字段，不并入累计质押股数。</div>
+              </ul>
+              <div class="srcnote"><span>事件表字段 12 个 · 论元槽位 60 个</span><span class="sp" style="margin-left:auto">来源 公告原文 3 篇</span></div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </div>
+
+    <div class="statusbar">
+      <span class="ok">● 时间轴已对齐</span>
+      <span class="sep"></span>
+      <span>语料 985 篇 · 事件 1,493 个 · 论元 7,658 个</span>
+      <span class="sep"></span>
+      <span>offset 口径 UTF-16，切片与 start/end 一一对应</span>
+      <span class="sp">
+        <span class="m">最近同步 <b>2020-10-13 20:04</b></span>
+        <span class="m">待复核 <b>1</b> 个</span>
+      </span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 620" width="1240" height="620" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="620" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">传统编程 vs 机器学习</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">同样是「数据」，一边配上规则，一边配上答案 —— 输出正好反过来</text>
+<rect x="60" y="150" width="520" height="330" rx="14" fill="#FFFFFF" stroke="#64748B" stroke-width="1.8"/>
+<rect x="60" y="150" width="520" height="6" rx="3" fill="#64748B"/>
+<text x="86" y="194" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="800" fill="#64748B">传统编程</text>
+<rect x="90" y="224" width="150" height="76" rx="12" fill="#FFFFFF" stroke="#475569" stroke-width="1.6"/>
+<text x="165.0" y="254" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle">数据</text>
+<text x="165.0" y="278" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="500" fill="#94A3B8" text-anchor="middle">输入样本</text>
+<text x="165.0" y="348" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">① 数据</text>
+<rect x="245" y="224" width="150" height="76" rx="12" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.6"/>
+<text x="320.0" y="254" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle">规则（人工编写）</text>
+<text x="320.0" y="278" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="500" fill="#94A3B8" text-anchor="middle">程序员写全</text>
+<text x="320.0" y="348" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#E11D48" text-anchor="middle">② 规则</text>
+<rect x="400" y="224" width="150" height="76" rx="12" fill="#FFFFFF" stroke="#475569" stroke-width="1.6"/>
+<text x="475.0" y="254" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle">结果</text>
+<text x="475.0" y="278" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="500" fill="#94A3B8" text-anchor="middle">照着规则算</text>
+<text x="475.0" y="348" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">③ 结果</text>
+<line x1="242" y1="262" x2="242" y2="262" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="397" y1="262" x2="397" y2="262" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="86" y="348" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#94A3B8">① 输入</text>
+<text x="241" y="348" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#94A3B8">② 处理</text>
+<text x="396" y="348" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#94A3B8">③ 输出</text>
+<line x1="86" y1="374" x2="554" y2="374" stroke="#E2E8F0" stroke-width="1.2"/>
+<text y="408" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="600" fill="#64748B"><tspan x="86" dy="0">程序员写出了所有规则。</tspan><tspan x="86" dy="21.6">规则改一条，就要改代码、重新上线。</tspan></text>
+<rect x="660" y="150" width="520" height="330" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<rect x="660" y="150" width="520" height="6" rx="3" fill="#2563EB"/>
+<text x="686" y="194" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="800" fill="#2563EB">机器学习</text>
+<rect x="690" y="224" width="150" height="76" rx="12" fill="#FFFFFF" stroke="#475569" stroke-width="1.6"/>
+<text x="765.0" y="254" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle">数据</text>
+<text x="765.0" y="278" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="500" fill="#94A3B8" text-anchor="middle">输入样本</text>
+<text x="765.0" y="348" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">① 数据</text>
+<rect x="845" y="224" width="150" height="76" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/>
+<text x="920.0" y="254" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle">答案（标注数据）</text>
+<text x="920.0" y="278" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="500" fill="#94A3B8" text-anchor="middle">每条的正确答案</text>
+<text x="920.0" y="348" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#0D9488" text-anchor="middle">② 答案</text>
+<rect x="1000" y="224" width="150" height="76" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="1075.0" y="254" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle">规则（模型）</text>
+<text x="1075.0" y="278" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="500" fill="#94A3B8" text-anchor="middle">机器自动找出</text>
+<text x="1075.0" y="348" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#2563EB" text-anchor="middle">③ 规则</text>
+<line x1="842" y1="262" x2="842" y2="262" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="997" y1="262" x2="997" y2="262" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="686" y="348" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#94A3B8">① 输入</text>
+<text x="841" y="348" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#94A3B8">② 处理</text>
+<text x="996" y="348" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#94A3B8">③ 输出</text>
+<line x1="686" y1="374" x2="1154" y2="374" stroke="#E2E8F0" stroke-width="1.2"/>
+<text y="408" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="600" fill="#2563EB"><tspan x="686" dy="0">机器自动找出规律，规律存在参数里。</tspan><tspan x="686" dy="21.6">再给它新数据，它照着规律给答案。</tspan></text>
+<rect x="60" y="512" width="1120" height="70" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="620" y="556" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" text-anchor="middle">传统编程：数据 + 规则 → 结果　｜　机器学习：数据 + 答案 → 规则（模型）</text>
+</svg>

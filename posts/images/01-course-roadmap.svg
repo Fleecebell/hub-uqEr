@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 830" width="1240" height="830" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="830" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="830" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">17 周课程路线图：主要技术点</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">按「基础 → 原理 → 任务实战 → 工程化 → Agent → 前沿」分组，同一色系表示同一阶段</text>
+<text x="60" y="166" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#2563EB">基础与全貌</text>
+<rect x="300" y="142" width="151" height="34" rx="17" fill="#2563EB" opacity="0.10"/>
+<rect x="300" y="142" width="151" height="34" rx="17" fill="none" stroke="#2563EB" stroke-width="1.2"/>
+<text x="375.5" y="164" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#2563EB" text-anchor="middle">AI 行业全景</text>
+<rect x="465" y="142" width="271" height="34" rx="17" fill="#2563EB" opacity="0.10"/>
+<rect x="465" y="142" width="271" height="34" rx="17" fill="none" stroke="#2563EB" stroke-width="1.2"/>
+<text x="600.5" y="164" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#2563EB" text-anchor="middle">AI / ML / DL 关系</text>
+<rect x="750" y="142" width="136" height="34" rx="17" fill="#2563EB" opacity="0.10"/>
+<rect x="750" y="142" width="136" height="34" rx="17" fill="none" stroke="#2563EB" stroke-width="1.2"/>
+<text x="818.0" y="164" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#2563EB" text-anchor="middle">机器学习范式</text>
+<text x="60" y="216" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#2563EB">深度学习原理</text>
+<rect x="300" y="192" width="181" height="34" rx="17" fill="#2563EB" opacity="0.10"/>
+<rect x="300" y="192" width="181" height="34" rx="17" fill="none" stroke="#2563EB" stroke-width="1.2"/>
+<text x="390.5" y="214" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#2563EB" text-anchor="middle">前向 / 反向传播</text>
+<rect x="495" y="192" width="241" height="34" rx="17" fill="#2563EB" opacity="0.10"/>
+<rect x="495" y="192" width="241" height="34" rx="17" fill="none" stroke="#2563EB" stroke-width="1.2"/>
+<text x="615.5" y="214" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#2563EB" text-anchor="middle">Softmax + 交叉熵</text>
+<rect x="750" y="192" width="256" height="34" rx="17" fill="#2563EB" opacity="0.10"/>
+<rect x="750" y="192" width="256" height="34" rx="17" fill="none" stroke="#2563EB" stroke-width="1.2"/>
+<text x="878.0" y="214" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#2563EB" text-anchor="middle">Embedding · 池化</text>
+<rect x="300" y="230" width="181" height="34" rx="17" fill="#2563EB" opacity="0.10"/>
+<rect x="300" y="230" width="181" height="34" rx="17" fill="none" stroke="#2563EB" stroke-width="1.2"/>
+<text x="390.5" y="252" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#2563EB" text-anchor="middle">归一化 · 优化器</text>
+<text x="60" y="304" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0D9488">语言模型与 Transformer</text>
+<rect x="300" y="280" width="286" height="34" rx="17" fill="#0D9488" opacity="0.10"/>
+<rect x="300" y="280" width="286" height="34" rx="17" fill="none" stroke="#0D9488" stroke-width="1.2"/>
+<text x="443.0" y="302" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#0D9488" text-anchor="middle">RNN / LSTM · 困惑度</text>
+<rect x="600" y="280" width="271" height="34" rx="17" fill="#0D9488" opacity="0.10"/>
+<rect x="600" y="280" width="271" height="34" rx="17" fill="none" stroke="#0D9488" stroke-width="1.2"/>
+<text x="735.5" y="302" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#0D9488" text-anchor="middle">Tokenizer / BPE</text>
+<rect x="885" y="280" width="256" height="34" rx="17" fill="#0D9488" opacity="0.10"/>
+<rect x="885" y="280" width="256" height="34" rx="17" fill="none" stroke="#0D9488" stroke-width="1.2"/>
+<text x="1013.0" y="302" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#0D9488" text-anchor="middle">Self-Attention</text>
+<rect x="300" y="318" width="166" height="34" rx="17" fill="#0D9488" opacity="0.10"/>
+<rect x="300" y="318" width="166" height="34" rx="17" fill="none" stroke="#0D9488" stroke-width="1.2"/>
+<text x="383.0" y="340" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#0D9488" text-anchor="middle">BERT 预训练</text>
+<text x="60" y="392" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0D9488">LLM 初探与任务实战</text>
+<rect x="300" y="368" width="211" height="34" rx="17" fill="#0D9488" opacity="0.10"/>
+<rect x="300" y="368" width="211" height="34" rx="17" fill="none" stroke="#0D9488" stroke-width="1.2"/>
+<text x="405.5" y="390" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#0D9488" text-anchor="middle">OpenAI 兼容接口</text>
+<rect x="525" y="368" width="271" height="34" rx="17" fill="#0D9488" opacity="0.10"/>
+<rect x="525" y="368" width="271" height="34" rx="17" fill="none" stroke="#0D9488" stroke-width="1.2"/>
+<text x="660.5" y="390" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#0D9488" text-anchor="middle">流式 · 断路器 · 故障转移</text>
+<rect x="810" y="368" width="211" height="34" rx="17" fill="#0D9488" opacity="0.10"/>
+<rect x="810" y="368" width="211" height="34" rx="17" fill="none" stroke="#0D9488" stroke-width="1.2"/>
+<text x="915.5" y="390" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#0D9488" text-anchor="middle">文本分类 / 序列标注</text>
+<rect x="300" y="406" width="241" height="34" rx="17" fill="#0D9488" opacity="0.10"/>
+<rect x="300" y="406" width="241" height="34" rx="17" fill="none" stroke="#0D9488" stroke-width="1.2"/>
+<text x="420.5" y="428" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#0D9488" text-anchor="middle">CRF + Viterbi</text>
+<rect x="555" y="406" width="196" height="34" rx="17" fill="#0D9488" opacity="0.10"/>
+<rect x="555" y="406" width="196" height="34" rx="17" fill="none" stroke="#0D9488" stroke-width="1.2"/>
+<text x="653.0" y="428" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#0D9488" text-anchor="middle">文本匹配与召回-精排</text>
+<text x="60" y="480" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#7C3AED">LLM 工程化</text>
+<rect x="300" y="456" width="271" height="34" rx="17" fill="#7C3AED" opacity="0.10"/>
+<rect x="300" y="456" width="271" height="34" rx="17" fill="none" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="435.5" y="478" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#7C3AED" text-anchor="middle">KV Cache · vLLM</text>
+<rect x="585" y="456" width="181" height="34" rx="17" fill="#7C3AED" opacity="0.10"/>
+<rect x="585" y="456" width="181" height="34" rx="17" fill="none" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="675.5" y="478" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#7C3AED" text-anchor="middle">约束解码 · 量化</text>
+<rect x="780" y="456" width="241" height="34" rx="17" fill="#7C3AED" opacity="0.10"/>
+<rect x="780" y="456" width="241" height="34" rx="17" fill="none" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="900.5" y="478" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#7C3AED" text-anchor="middle">RAG：分块 / 混合检索</text>
+<rect x="300" y="494" width="181" height="34" rx="17" fill="#7C3AED" opacity="0.10"/>
+<rect x="300" y="494" width="181" height="34" rx="17" fill="none" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="390.5" y="516" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#7C3AED" text-anchor="middle">重排 · 幻觉控制</text>
+<text x="60" y="568" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#7C3AED">Agent 与 Skills</text>
+<rect x="300" y="544" width="331" height="34" rx="17" fill="#7C3AED" opacity="0.10"/>
+<rect x="300" y="544" width="331" height="34" rx="17" fill="none" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="465.5" y="566" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#7C3AED" text-anchor="middle">工具调用：FC / MCP / CLI</text>
+<rect x="645" y="544" width="166" height="34" rx="17" fill="#7C3AED" opacity="0.10"/>
+<rect x="645" y="544" width="166" height="34" rx="17" fill="none" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="728.0" y="566" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#7C3AED" text-anchor="middle">ReAct 循环</text>
+<rect x="825" y="544" width="256" height="34" rx="17" fill="#7C3AED" opacity="0.10"/>
+<rect x="825" y="544" width="256" height="34" rx="17" fill="none" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="953.0" y="566" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#7C3AED" text-anchor="middle">四层记忆 · Harness</text>
+<rect x="300" y="582" width="106" height="34" rx="17" fill="#7C3AED" opacity="0.10"/>
+<rect x="300" y="582" width="106" height="34" rx="17" fill="none" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="353.0" y="604" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#7C3AED" text-anchor="middle">自主调度</text>
+<text x="60" y="656" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#DB2777">前沿与对齐</text>
+<rect x="300" y="632" width="256" height="34" rx="17" fill="#DB2777" opacity="0.10"/>
+<rect x="300" y="632" width="256" height="34" rx="17" fill="none" stroke="#DB2777" stroke-width="1.2"/>
+<text x="428.0" y="654" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#DB2777" text-anchor="middle">自进化 · GraphRAG</text>
+<rect x="570" y="632" width="181" height="34" rx="17" fill="#DB2777" opacity="0.10"/>
+<rect x="570" y="632" width="181" height="34" rx="17" fill="none" stroke="#DB2777" stroke-width="1.2"/>
+<text x="660.5" y="654" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#DB2777" text-anchor="middle">MoE / MLA</text>
+<rect x="765" y="632" width="211" height="34" rx="17" fill="#DB2777" opacity="0.10"/>
+<rect x="765" y="632" width="211" height="34" rx="17" fill="none" stroke="#DB2777" stroke-width="1.2"/>
+<text x="870.5" y="654" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#DB2777" text-anchor="middle">RLHF / GRPO</text>
+<rect x="60" y="690" width="1120" height="112" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="88" y="730" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#1D4ED8">三条贯穿全课的对比主线</text>
+<text x="88" y="766" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="600" fill="#475569">判别式 vs 生成式　　·　　检索 vs 生成　　·　　单轮工具调用 vs 多轮自进化 Agent</text>
+</svg>

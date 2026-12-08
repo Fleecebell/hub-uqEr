@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 560" width="1240" height="560" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="560" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">课堂练习：预测用户会不会点广告</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">同一个业务问题，先判断它是回归还是分类，再谈用什么模型</text>
+<rect x="60" y="150" width="540" height="330" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="88" y="190" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#2563EB">题目</text>
+<text y="224" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="500" fill="#475569"><tspan x="88" dy="0">你在一家电商公司做推荐，需要预测：</tspan><tspan x="88" dy="22.9">「这个用户看到这条广告，会不会点？」</tspan><tspan x="88" dy="22.9"></tspan><tspan x="88" dy="22.9">可选的数据：</tspan><tspan x="88" dy="22.9">性别、年龄段、城市、设备类型、</tspan><tspan x="88" dy="22.9">历史点击率、浏览时长、当前时段。</tspan></text>
+<rect x="88" y="396" width="484" height="60" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="330" y="424" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#1D4ED8" text-anchor="middle">先问一句：输出是什么？</text>
+<text x="330" y="446" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="middle">「点 / 不点」是两个类别 → 分类问题</text>
+<rect x="640" y="150" width="540" height="330" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+<text x="668" y="190" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#0D9488">课上给的思路</text>
+<circle cx="680" cy="229" r="4" fill="#0D9488"/>
+<text x="696" y="234" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="800" fill="#0D9488">第 1 步</text>
+<text y="258" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="696" dy="0">把它当成二分类问题：正类是「点击」，负类是「未点击」</tspan></text>
+<circle cx="680" cy="291" r="4" fill="#0D9488"/>
+<text x="696" y="296" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="800" fill="#0D9488">第 2 步</text>
+<text y="320" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="696" dy="0">特征就是上面那些字段，标签来自历史行为</tspan></text>
+<circle cx="680" cy="353" r="4" fill="#0D9488"/>
+<text x="696" y="358" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="800" fill="#0D9488">第 3 步</text>
+<text y="382" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="696" dy="0">模型输出一个 0~1 的概率，再按阈值决定推不推</tspan></text>
+<circle cx="680" cy="415" r="4" fill="#0D9488"/>
+<text x="696" y="420" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="800" fill="#0D9488">第 4 步</text>
+<text y="444" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="696" dy="0">按业务取舍看指标：宁可少推也别烦用户 → 看精确率</tspan></text>
+<rect x="60" y="500" width="1120" height="46" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="620" y="530" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="700" fill="#B45309" text-anchor="middle">小练习的意义在于：拿到需求先分清「要多少」还是「是哪一类」，这决定了你后面所有选择</text>
+</svg>

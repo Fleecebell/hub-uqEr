@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 680" width="1240" height="680" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="680" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">三个指标，分别在回答什么问题</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">同一个模型换一个指标看，结论可能完全反过来</text>
+<rect x="110" y="245.0" width="88" height="215.0" rx="10" fill="#2563EB" opacity="0.85"/>
+<text x="154.0" y="227.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="800" fill="#2563EB" text-anchor="middle">86%</text>
+<text x="154.0" y="490" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#0F172A" text-anchor="middle">精确率 Precision</text>
+<text x="154.0" y="514" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#2563EB" text-anchor="middle">误报多不多</text>
+<rect x="60" y="524" width="356" height="68" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="238" y="554" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="middle">预测为正的样本里，真正为正的比例</text>
+<line x1="154.0" y1="500" x2="238" y2="524" stroke="#94A3B8" stroke-width="1" stroke-dasharray="6 5" marker-end="url(#ah)"/>
+<rect x="282" y="230.0" width="88" height="230.0" rx="10" fill="#0D9488" opacity="0.85"/>
+<text x="326.0" y="212.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="800" fill="#0D9488" text-anchor="middle">92%</text>
+<text x="326.0" y="490" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#0F172A" text-anchor="middle">召回率 Recall</text>
+<text x="326.0" y="514" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#0D9488" text-anchor="middle">漏报多不多</text>
+<rect x="440" y="524" width="356" height="68" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="618" y="554" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="middle">真正的正样本里，被找到的比例</text>
+<line x1="326.0" y1="500" x2="618" y2="524" stroke="#94A3B8" stroke-width="1" stroke-dasharray="6 5" marker-end="url(#ah)"/>
+<rect x="454" y="237.5" width="88" height="222.5" rx="10" fill="#7C3AED" opacity="0.85"/>
+<text x="498.0" y="219.5" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="800" fill="#7C3AED" text-anchor="middle">89%</text>
+<text x="498.0" y="490" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#0F172A" text-anchor="middle">F1 分数</text>
+<text x="498.0" y="514" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#7C3AED" text-anchor="middle">两边平不平衡</text>
+<rect x="820" y="524" width="356" height="68" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="998" y="554" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="middle">精确率与召回率的调和平均</text>
+<line x1="498.0" y1="500" x2="998" y2="524" stroke="#94A3B8" stroke-width="1" stroke-dasharray="6 5" marker-end="url(#ah)"/>
+<line x1="80" y1="460" x2="628" y2="460" stroke="#E2E8F0" stroke-width="1.6"/>
+<rect x="660" y="200" width="520" height="240" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.8"/>
+<text x="688" y="240" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#B45309">经典陷阱：准确率 99% 也可能没用</text>
+<text y="276" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="500" fill="#475569"><tspan x="688" dy="0">假如 100 个样本里只有 1 个是正类，</tspan><tspan x="688" dy="22.3">模型把所有样本都预测成负类：</tspan><tspan x="688" dy="22.3"></tspan><tspan x="688" dy="22.3">准确率 = 99%</tspan><tspan x="688" dy="22.3">召回率 = 0</tspan><tspan x="688" dy="22.3">F1 = 0</tspan></text>
+<rect x="688" y="380" width="464" height="44" rx="8" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.2"/>
+<text x="920" y="408" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#B45309" text-anchor="middle">样本不平衡时，先看 F1 和混淆矩阵</text>
+<text x="620" y="636" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="500" fill="#94A3B8" text-anchor="middle">哪个指标重要，取决于你更怕哪一种错 —— 没有放之四海皆准的单一指标</text>
+</svg>

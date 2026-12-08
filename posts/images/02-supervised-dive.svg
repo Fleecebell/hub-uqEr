@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 560" width="1240" height="560" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="560" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">有监督学习：一句话说清</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">喂给模型的是「带标签的数据」—— 标签是人工标注的正确答案，这是它名字的由来</text>
+<rect x="60" y="132" width="700" height="300" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<rect x="84" y="156" width="652" height="252" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="110" y="188" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0F172A">带标签的训练数据</text>
+<text x="116" y="222" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#475569">特征 A</text>
+<text x="212" y="222" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#475569">特征 B</text>
+<text x="308" y="222" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#475569">特征 C</text>
+<text x="434" y="222" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="800" fill="#0D9488">标签</text>
+<text x="540" y="222" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#94A3B8">含义</text>
+<rect x="420" y="226" width="76" height="142" rx="8" fill="#0D9488" opacity="0.10"/>
+<rect x="106" y="228" width="580" height="32" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="116" y="252" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13" font-weight="500" fill="#475569">0.42</text>
+<text x="212" y="252" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13" font-weight="500" fill="#475569">3.1</text>
+<text x="308" y="252" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13" font-weight="500" fill="#475569">1.7</text>
+<text x="434" y="252" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="800" fill="#0D9488">否</text>
+<text x="540" y="252" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">负</text>
+<rect x="106" y="266" width="580" height="32" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="116" y="290" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13" font-weight="500" fill="#475569">0.88</text>
+<text x="212" y="290" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13" font-weight="500" fill="#475569">6.4</text>
+<text x="308" y="290" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13" font-weight="500" fill="#475569">2.9</text>
+<text x="434" y="290" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="800" fill="#0D9488">是</text>
+<text x="540" y="290" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">正</text>
+<rect x="106" y="304" width="580" height="32" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="116" y="328" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13" font-weight="500" fill="#475569">0.15</text>
+<text x="212" y="328" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13" font-weight="500" fill="#475569">2.2</text>
+<text x="308" y="328" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13" font-weight="500" fill="#475569">0.8</text>
+<text x="434" y="328" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="800" fill="#0D9488">否</text>
+<text x="540" y="328" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">负</text>
+<rect x="106" y="342" width="580" height="32" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="116" y="366" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13" font-weight="500" fill="#475569">0.73</text>
+<text x="212" y="366" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13" font-weight="500" fill="#475569">8.1</text>
+<text x="308" y="366" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13" font-weight="500" fill="#475569">4.4</text>
+<text x="434" y="366" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="800" fill="#0D9488">是</text>
+<text x="540" y="366" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">正</text>
+<rect x="792" y="132" width="388" height="300" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+<text x="816" y="172" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0F172A">模型看到的样本长这样</text>
+<text y="208" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="500" fill="#475569"><tspan x="816" dy="0">（特征 A, 特征 B, 特征 C）→ 标签</tspan><tspan x="816" dy="20.9"></tspan><tspan x="816" dy="20.9">模型要找的是：</tspan><tspan x="816" dy="20.9">从特征到标签的那个映射。</tspan></text>
+<rect x="816" y="300" width="336" height="104" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.4"/>
+<text x="984" y="336" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#0D9488" text-anchor="middle">关键判断</text>
+<text x="984" y="366" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="500" fill="#475569" text-anchor="middle">有监督学习需要人工标注数据</text>
+<text x="984" y="390" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="500" fill="#475569" text-anchor="middle">成本高，但效果最可控</text>
+<rect x="60" y="452" width="1120" height="62" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="620" y="492" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#1D4ED8" text-anchor="middle">简单说：你给模型一批「题目 + 标准答案」，它学会之后，自己去做新题</text>
+</svg>

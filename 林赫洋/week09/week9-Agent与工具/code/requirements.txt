@@ -1,0 +1,9 @@
+openai>=1.40.0
+requests>=2.31.0
+fastapi>=0.110.0
+uvicorn>=0.29.0
+mcp>=1.2.0
+pydantic>=2.6.0
+# 以下仅用于自动截图与年报下载，非 Agent 运行必需
+playwright>=1.40.0
+pymupdf>=1.24.0

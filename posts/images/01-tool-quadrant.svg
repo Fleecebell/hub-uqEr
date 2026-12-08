@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 720" width="1300" height="720" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1300" height="720" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1300" height="720" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">四类 AI 编程工具：先分类，再选型</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">四类不互斥；成熟做法是「CLI 干重活 + IDE 干细活」</text>
+<line x1="150" y1="410" x2="1260" y2="410" stroke="#CBD5E1" stroke-width="2"/>
+<line x1="705" y1="150" x2="705" y2="658" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="292" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#2563EB">写</text>
+<text x="40" y="312" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#2563EB">代</text>
+<text x="40" y="332" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#2563EB">码</text>
+<text x="40" y="494" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#DB2777">办</text>
+<text x="40" y="514" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#DB2777">公</text>
+<text x="40" y="534" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#DB2777">交</text>
+<text x="40" y="554" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#DB2777">付</text>
+<text x="692" y="428" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="600" fill="#94A3B8" text-anchor="end">单文件 / 单次任务</text>
+<text x="718" y="428" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="600" fill="#94A3B8">整个仓库 / 全组织 →</text>
+<rect x="160" y="176" width="505" height="218" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="184" y="218" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#2563EB">IDE 集成</text>
+<text y="248" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="184" dy="0">Trae · Cursor · Copilot · Windsurf</tspan></text>
+<text x="184" y="280" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">上下文：打开的文件 + 代码索引</text>
+<text x="184" y="304" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">产出：行内补全 + 多文件 diff</text>
+<text x="184" y="328" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#2563EB">适合：日常编码 / 细粒度调试</text>
+<rect x="745" y="176" width="505" height="218" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8"/>
+<text x="769" y="218" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#7C3AED">终端 CLI Agent</text>
+<text y="248" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="769" dy="0">Claude Code · Codex CLI · dsh</tspan><tspan x="769" dy="18.8">Kimi Code CLI · opencode</tspan></text>
+<text x="769" y="298" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">上下文：整个仓库 + shell</text>
+<text x="769" y="322" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">产出：批量改动 + 测试结果</text>
+<text x="769" y="346" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#7C3AED">适合：重构、修 bug、跑测试、提 PR</text>
+<rect x="160" y="428" width="505" height="214" rx="14" fill="#FFFFFF" stroke="#DB2777" stroke-width="1.8"/>
+<text x="184" y="470" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#DB2777">Agent 办公台</text>
+<text y="500" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="184" dy="0">WorkBuddy · CodeBuddy · Kimi Work</tspan></text>
+<text x="184" y="532" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">上下文：本地文件 + 文档 + 多模态输入</text>
+<text x="184" y="556" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">产出：文档 / 表格 / PPT / 图片</text>
+<text x="184" y="580" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#DB2777">适合：非纯代码任务，多 Agent 并行</text>
+<rect x="745" y="428" width="505" height="214" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+<text x="769" y="470" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#0D9488">云端 / Web Agent</text>
+<text y="500" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="769" dy="0">Codex 云端 · Copilot coding agent</tspan><tspan x="769" dy="18.8">Cursor Cloud</tspan></text>
+<text x="769" y="550" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">上下文：你授权的仓库</text>
+<text x="769" y="574" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">产出：异步跑完直接提 PR</text>
+<text x="769" y="598" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#0D9488">适合：丢一个 issue，过一会儿收结果</text>
+<rect x="60" y="666" width="1180" height="40" rx="10" fill="#FEF2F2" stroke="#E11D48" stroke-width="1.4"/>
+<text x="84" y="692" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#9F1239">提醒：WorkBuddy 属于「Agent 办公台」，不要与 Claude Code / Cursor 同栏对比；同栏的是 CodeBuddy（编程）与 Kimi Work（办公）</text>
+</svg>

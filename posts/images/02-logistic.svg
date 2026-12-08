@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 700" width="1240" height="700" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="700" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">逻辑回归：名字带「回归」，做的是分类</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">输出是 0 到 1 之间的概率，按阈值找一条决策边界 —— 这就是「判别式」模型的工作方式</text>
+<rect x="60" y="156" width="520" height="320" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4"/>
+<text x="88" y="192" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0F172A">① sigmoid：把任意实数压到 (0,1)</text>
+<line x1="130" y1="408" x2="540" y2="408" stroke="#E2E8F0" stroke-width="1.4"/>
+<line x1="130" y1="408" x2="130" y2="188" stroke="#E2E8F0" stroke-width="1.4"/>
+<line x1="130" y1="308.0" x2="520" y2="308.0" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="5 5"/>
+<text x="524" y="313.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#F59E0B">0.5</text>
+<text x="118" y="212" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#94A3B8" text-anchor="end">1.0</text>
+<text x="118" y="412" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#94A3B8" text-anchor="end">0.0</text>
+<text x="325.0" y="434" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="500" fill="#94A3B8" text-anchor="middle">z = w·x + b</text>
+<path d="M 130.0 407.5 L 136.5 407.4 L 143.0 407.3 L 149.5 407.1 L 156.0 406.9 L 162.5 406.7 L 169.0 406.4 L 175.5 406.0 L 182.0 405.6 L 188.5 405.0 L 195.0 404.4 L 201.5 403.6 L 208.0 402.7 L 214.5 401.5 L 221.0 400.2 L 227.5 398.5 L 234.0 396.5 L 240.5 394.2 L 247.0 391.4 L 253.5 388.0 L 260.0 384.2 L 266.5 379.6 L 273.0 374.4 L 279.5 368.4 L 286.0 361.7 L 292.5 354.2 L 299.0 346.0 L 305.5 337.1 L 312.0 327.7 L 318.5 318.0 L 325.0 308.0 L 331.5 298.0 L 338.0 288.3 L 344.5 278.9 L 351.0 270.0 L 357.5 261.8 L 364.0 254.3 L 370.5 247.6 L 377.0 241.6 L 383.5 236.4 L 390.0 231.8 L 396.5 228.0 L 403.0 224.6 L 409.5 221.8 L 416.0 219.5 L 422.5 217.5 L 429.0 215.8 L 435.5 214.5 L 442.0 213.3 L 448.5 212.4 L 455.0 211.6 L 461.5 211.0 L 468.0 210.4 L 474.5 210.0 L 481.0 209.6 L 487.5 209.3 L 494.0 209.1 L 500.5 208.9 L 507.0 208.7 L 513.5 208.6 L 520.0 208.5" fill="none" stroke="#2563EB" stroke-width="3"/>
+<line x1="325.0" y1="308.0" x2="325.0" y2="408" stroke="#F59E0B" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="319.0" y="392" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#F59E0B" text-anchor="end">阈值 = 0.5</text>
+<rect x="620" y="156" width="560" height="320" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4"/>
+<text x="648" y="192" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0F172A">② 决策边界：线在哪侧，就属于哪一类</text>
+<rect x="668" y="198" width="464" height="172" rx="10" fill="#F1F5F9" stroke="#F1F5F9" stroke-width="0"/>
+<line x1="668" y1="348" x2="1132" y2="214" stroke="#2563EB" stroke-width="3"/>
+<circle cx="700" cy="250" r="6" fill="#0D9488"/>
+<circle cx="740" cy="300" r="6" fill="#0D9488"/>
+<circle cx="800" cy="268" r="6" fill="#0D9488"/>
+<circle cx="860" cy="330" r="6" fill="#0D9488"/>
+<circle cx="910" cy="290" r="6" fill="#0D9488"/>
+<circle cx="770" cy="340" r="6" fill="#0D9488"/>
+<circle cx="700" cy="340" r="6" fill="#E11D48"/>
+<circle cx="760" cy="230" r="6" fill="#E11D48"/>
+<circle cx="830" cy="214" r="6" fill="#E11D48"/>
+<circle cx="890" cy="210" r="6" fill="#E11D48"/>
+<circle cx="960" cy="236" r="6" fill="#E11D48"/>
+<circle cx="1010" cy="300" r="6" fill="#E11D48"/>
+<circle cx="1060" cy="240" r="6" fill="#E11D48"/>
+<text x="1108" y="236" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#0D9488" text-anchor="end">正类（批准）</text>
+<text x="1108" y="358" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#E11D48" text-anchor="end">负类（拒绝）</text>
+<rect x="60" y="512" width="1120" height="76" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="620" y="544" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#1D4ED8" text-anchor="middle">线性回归预测「多少」，逻辑回归预测「是哪一类」</text>
+<text x="620" y="572" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="500" fill="#475569" text-anchor="middle">阈值可调：卡得松或紧，会改变精确率与召回率 —— 后者是后面所有文本分类任务的原型</text>
+</svg>

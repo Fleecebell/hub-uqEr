@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 720" width="1240" height="720" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="720" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">KV Cache：为什么推理是一步一步的</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">训练时一次算完；推理时每步只补 1 个新 token 的 K/V，历史从缓存读</text>
+<rect x="60" y="148" width="540" height="320" rx="14" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.4"/>
+<text x="84" y="178" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#E11D48">没有 cache</text>
+<rect x="110" y="200" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="150" y="200" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="190" y="200" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="230" y="200" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="270" y="200" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="110" y="240" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="150" y="240" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="190" y="240" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="230" y="240" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="270" y="240" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="110" y="280" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="150" y="280" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="190" y="280" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="230" y="280" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="270" y="280" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="110" y="320" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="150" y="320" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="190" y="320" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="230" y="320" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="270" y="320" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="110" y="360" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="150" y="360" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="190" y="360" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="230" y="360" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="270" y="360" width="37" height="37" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<text x="110" y="440" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">QKᵀ：5 × 5，每一步整块重算</text>
+<text x="84" y="372" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">Q 是 (t, emb)</text>
+<text x="84" y="396" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">QKᵀ 是 (t, t)</text>
+<text x="84" y="420" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="600" fill="#E11D48">第 t 步要把前 t−1 步的 K/V 再算一遍</text>
+<rect x="640" y="148" width="540" height="320" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<text x="664" y="178" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0D9488">有 cache</text>
+<rect x="700" y="244" width="45" height="44" rx="4" fill="#EDE9FE" stroke="#C4B5FD" stroke-width="1.4"/>
+<rect x="748" y="244" width="45" height="44" rx="4" fill="#EDE9FE" stroke="#C4B5FD" stroke-width="1.4"/>
+<rect x="796" y="244" width="45" height="44" rx="4" fill="#EDE9FE" stroke="#C4B5FD" stroke-width="1.4"/>
+<rect x="844" y="244" width="45" height="44" rx="4" fill="#EDE9FE" stroke="#C4B5FD" stroke-width="1.4"/>
+<rect x="892" y="244" width="45" height="44" rx="4" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="700" y="232" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#7C3AED">前 t−1 列：直接读缓存</text>
+<text x="882" y="316" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#2563EB" text-anchor="middle">新列</text>
+<text x="664" y="372" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">Q 只有 (1, emb)</text>
+<text x="664" y="396" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">QKᵀ 是 (1, t)</text>
+<text x="664" y="420" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="600" fill="#0D9488">只算新 token 那一行</text>
+<rect x="60" y="492" width="1120" height="70" rx="10" fill="#FFF7ED" stroke="#F59E0B" stroke-width="1.2"/>
+<text x="84" y="522" font-family="'Cascadia Mono','Consolas',monospace" font-size="13.5" font-weight="700" fill="#B45309">缓存的代价：显存 = 2 × 层数 × KV头数 × d_head × 序列长度 × batch</text>
+<text x="84" y="548" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">序列一长、batch 一大，KV Cache 就会成为显存的主要占用者 —— 这是后面 vLLM / GQA 要解决的问题。</text>
+<text x="60" y="616" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#0F172A">训练时读整条序列、所有位置并行出结果；推理时没有标签，只能一个一个生成 —— 所以才有这一步一补的 cache。</text>
+<text x="60" y="650" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">注意：cache 只省 K/V 的重算，不省 Q 的那一次前向；每步仍然要跑完整网络，只是变短了。</text>
+</svg>

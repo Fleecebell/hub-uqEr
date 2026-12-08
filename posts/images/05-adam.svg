@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 800" width="1240" height="800" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="800" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">Adam：给每个参数配一个自己的学习率</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">SGD 的四个局限，正好对应 Adam 里的三个新东西：一阶矩、二阶矩、偏差修正</text>
+<rect x="56" y="140" width="400" height="330" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="84" y="178" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#E11D48">SGD 的局限</text>
+<text x="84" y="206" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="600" fill="#475569">θ ← θ − η · ∇L(θ)</text>
+<text x="84" y="246" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#E11D48">✗</text>
+<text x="104" y="246" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">学习率难调</text>
+<text x="104" y="268" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">过大震荡，过小收敛慢</text>
+<text x="84" y="300" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#E11D48">✗</text>
+<text x="104" y="300" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">各参数同等对待</text>
+<text x="104" y="322" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">不同特征梯度尺度差异大</text>
+<text x="84" y="354" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#E11D48">✗</text>
+<text x="104" y="354" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">鞍点/平坦区停滞</text>
+<text x="104" y="376" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">梯度接近零时无法前进</text>
+<text x="84" y="408" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#E11D48">✗</text>
+<text x="104" y="408" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">无动量</text>
+<text x="104" y="430" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">每步独立，方向可能抖动</text>
+<text x="510" y="160" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#0F172A">Adam 每一步</text>
+<circle cx="524" cy="186" r="15" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
+<text x="524" y="191" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="800" fill="#94A3B8" text-anchor="middle">1</text>
+<text x="552" y="184" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="700" fill="#0F172A">计算梯度</text>
+<text x="552" y="206" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#94A3B8">g_t = ∇L(θ_t−1)</text>
+<circle cx="524" cy="248" r="15" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+<text x="524" y="253" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="800" fill="#0D9488" text-anchor="middle">2</text>
+<text x="552" y="246" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="700" fill="#0F172A">更新一阶矩（动量）</text>
+<text x="552" y="268" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#0D9488">m_t = β1·m_t−1 + (1−β1)·g_t</text>
+<circle cx="524" cy="310" r="15" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+<text x="524" y="315" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="800" fill="#7C3AED" text-anchor="middle">3</text>
+<text x="552" y="308" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="700" fill="#0F172A">更新二阶矩（梯度平方）</text>
+<text x="552" y="330" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#7C3AED">v_t = β2·v_t−1 + (1−β2)·g_t²</text>
+<circle cx="524" cy="372" r="15" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2"/>
+<text x="524" y="377" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="800" fill="#F59E0B" text-anchor="middle">4</text>
+<text x="552" y="370" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="700" fill="#0F172A">偏差修正</text>
+<text x="552" y="392" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#F59E0B">m̂_t = m_t/(1−β1^t)   v̂_t = v_t/(1−β2^t)</text>
+<circle cx="524" cy="434" r="15" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+<text x="524" y="439" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="800" fill="#2563EB" text-anchor="middle">5</text>
+<text x="552" y="432" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="700" fill="#0F172A">参数更新</text>
+<text x="552" y="454" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#2563EB">θ_t = θ_t−1 − η·m̂_t/(√v̂_t + ε)</text>
+<rect x="56" y="496" width="1128" height="152" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="84" y="528" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0F172A">二阶矩做了什么：梯度大的参数，步长自动变小</text>
+<text x="84" y="558" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13" font-weight="700" fill="#2563EB">有效步长 = η / (√v̂_t + ε)</text>
+<text x="320" y="598" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#94A3B8" text-anchor="middle">参数</text>
+<text x="500" y="598" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#94A3B8" text-anchor="middle">梯度</text>
+<text x="650" y="598" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#94A3B8" text-anchor="middle">√v̂_t</text>
+<text x="820" y="598" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#94A3B8" text-anchor="middle">有效步长</text>
+<text x="320" y="624" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#0D9488" text-anchor="middle">θ_freq（高频特征）</text>
+<text x="500" y="624" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#475569" text-anchor="middle">大</text>
+<text x="650" y="624" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#475569" text-anchor="middle">大</text>
+<text x="820" y="624" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#0D9488" text-anchor="middle">小（精细）</text>
+<text x="320" y="646" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#F59E0B" text-anchor="middle">θ_rare（稀疏特征）</text>
+<text x="500" y="646" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#475569" text-anchor="middle">小</text>
+<text x="650" y="646" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#475569" text-anchor="middle">小</text>
+<text x="820" y="646" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#F59E0B" text-anchor="middle">大（快速）</text>
+<text x="60" y="682" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="400" fill="#475569">直觉：动量像一颗滚下山的球——方向一致就加速，方向来回震荡就被阻尼掉。</text>
+<text x="60" y="712" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="500" fill="#94A3B8">PyTorch：torch.optim.Adam(params, lr=1e-3, betas=(0.9, 0.999), eps=1e-8, weight_decay=1e-4)</text>
+<text x="60" y="746" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">lr 是唯一必须认真调的参数；weight_decay 就是 L2 正则；amsgrad 默认 False</text>
+</svg>

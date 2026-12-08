@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>八斗投研 · 公告事件流</title>
+<style>
+  /* ============ 设计基调 ============
+     与 week6《投研_研究工作台》同一套视觉语言：深色侧边栏 + 浅灰底 + 白卡片，
+     蓝/青/绿/紫/琥珀为强调色；数字统一 Consolas。
+     本页是 week7「信息抽取」的主线产品第 2 块：公告 → 结构化事件。 */
+  :root{
+    --ink:#0f172a; --text:#334155; --sub:#64748b; --muted:#94a3b8;
+    --line:#e4eaf2; --line2:#eef2f7;
+    --bg:#eef2f7; --card:#ffffff;
+    --blue:#2563eb; --cyan:#0891b2; --green:#059669; --amber:#d97706;
+    --violet:#7c3aed; --red:#dc2626;
+    --nav:#0f1a2e; --nav2:#16233c;
+    --shadow:0 1px 2px rgba(15,23,42,.05), 0 10px 26px rgba(15,23,42,.07);
+    --sans:"Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,sans-serif;
+    --mono:Consolas,"Cascadia Mono",ui-monospace,monospace;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0}
+  body{
+    font-family:var(--sans); font-size:13.5px; color:var(--text);
+    background:var(--bg); overflow:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  .app{display:grid;grid-template-columns:200px 1fr;height:100vh}
+
+  /* ================= 左侧导航 ================= */
+  .sidebar{
+    background:linear-gradient(175deg,var(--nav),var(--nav2));
+    color:#cbd5e1; display:flex; flex-direction:column; padding:18px 12px 14px;
+  }
+  .brand{display:flex;align-items:center;gap:10px;padding:0 6px 18px}
+  .logo{
+    width:34px;height:34px;border-radius:9px;flex:none;
+    background:linear-gradient(140deg,#22d3ee,#2563eb);
+    color:#fff;font-weight:700;font-size:18px;
+    display:grid;place-items:center;
+    box-shadow:0 4px 12px rgba(37,99,235,.45);
+  }
+  .bname{font-size:14.5px;font-weight:700;color:#f1f5f9;letter-spacing:.3px}
+  .bsub{font-size:10.5px;color:#7c8ca6;font-family:var(--mono);margin-top:2px}
+  .navlabel{font-size:11px;color:#5c708c;padding:0 10px 8px;letter-spacing:1px}
+  nav{display:flex;flex-direction:column;gap:3px}
+  .nav{
+    display:flex;align-items:center;gap:9px;
+    padding:9px 10px;border-radius:8px;border:0;cursor:pointer;
+    background:transparent;color:#a9b8cd;font:inherit;font-size:13px;text-align:left;
+  }
+  .nav .ic{width:16px;text-align:center;font-size:12px;opacity:.85;flex:none}
+  .nav .badge{
+    margin-left:auto;font-family:var(--mono);font-size:10px;
+    padding:1px 5px;border-radius:5px;background:rgba(34,211,238,.18);color:#67e8f9;
+  }
+  .nav.on{background:rgba(37,99,235,.20);color:#fff;box-shadow:inset 2px 0 0 #22d3ee}
+  .sidefoot{margin-top:auto;padding:12px 10px 4px;border-top:1px solid rgba(255,255,255,.08)}
+  .sf-title{font-size:11.5px;color:#8fa2bb}
+  .dots{display:flex;gap:4px;margin:8px 0 7px}
+  .dot{width:100%;height:4px;border-radius:3px;background:#22d3ee;opacity:.55}
+  .dot.wk{background:#fbbf24;opacity:1}
+  .sf-note{font-size:10.5px;color:#5c708c;font-family:var(--mono)}
+
+  /* ================= 主区 ================= */
+  .main{display:grid;grid-template-rows:52px 46px 1fr 44px 28px;min-width:0;background:var(--bg);overflow:hidden}
+  .topbar{
+    display:flex;align-items:center;gap:12px;padding:0 18px;
+    background:#fff;border-bottom:1px solid var(--line);
+  }
+  .search{
+    display:flex;align-items:center;gap:8px;width:330px;
+    padding:6px 11px;border:1px solid var(--line);border-radius:8px;
+    color:var(--muted);font-size:12.5px;background:#f8fafc;
+  }
+  .search svg{flex:none}
+  .kbd{margin-left:auto;font-family:var(--mono);font-size:10.5px;color:#b0bccd;border:1px solid var(--line);border-radius:4px;padding:0 4px}
+  .tb-right{margin-left:auto;display:flex;align-items:center;gap:8px}
+  .pill{
+    font-size:11px;padding:4px 9px;border-radius:999px;
+    border:1px solid var(--line);color:var(--sub);background:#fff;
+    display:flex;align-items:center;gap:5px;white-space:nowrap;
+  }
+  .pill .led{width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px rgba(5,150,105,.14)}
+  .pill.mono{font-family:var(--mono);font-size:10.5px;color:#0e7490;border-color:#bae6fd;background:#f0f9ff}
+  .avatar{
+    width:28px;height:28px;border-radius:50%;background:#e0e7ff;color:#4338ca;
+    display:grid;place-items:center;font-size:12px;font-weight:700;
+  }
+
+  /* ================= 筛选条 ================= */
+  .filterbar{
+    display:flex;align-items:center;gap:6px;padding:0 18px;
+    background:#fff;border-bottom:1px solid var(--line);
+  }
+  .flab{font-size:11.5px;color:var(--sub);font-weight:600;margin-right:2px;white-space:nowrap}
+  .chip{
+    font:inherit;font-size:12px;padding:4px 10px;border-radius:999px;cursor:pointer;
+    border:1px solid var(--line);background:#fff;color:var(--sub);white-space:nowrap;
+  }
+  .chip .n{font-family:var(--mono);font-size:10.5px;opacity:.75;margin-left:4px}
+  .chip.on{background:#eff6ff;border-color:#bfdbfe;color:#1d4ed8;font-weight:600}
+  .chip.on .n{opacity:.9}
+  .fdiv{width:1px;height:18px;background:var(--line);margin:0 7px;flex:none}
+  .selpill{
+    display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--text);
+    border:1px solid var(--line);border-radius:7px;padding:4px 9px;background:#f8fafc;white-space:nowrap;
+  }
+  .selpill .lb{color:var(--muted);font-size:10.5px}
+  .selpill .v{font-family:var(--mono);font-size:11px;color:var(--ink)}
+  .selpill .car{color:var(--muted);font-size:9px}
+  .filterbar .sp{margin-left:auto;display:flex;align-items:center;gap:9px;font-size:11.5px;color:var(--muted);white-space:nowrap}
+  .filterbar .sp b{color:var(--ink);font-family:var(--mono);font-weight:600}
+  .lnk{font-size:11.5px;color:var(--blue);cursor:pointer}
+
+  /* ================= 视图区 ================= */
+  .views{position:relative;min-height:0;overflow:hidden}
+  .view{position:absolute;inset:0;padding:14px 16px 14px;display:flex;flex-direction:column;min-height:0}
+  .vhead{display:flex;align-items:center;gap:12px;height:36px;margin-bottom:6px;flex:none}
+  .vtitle{font-size:19px;font-weight:700;color:var(--ink);letter-spacing:.2px}
+  .vsub{font-size:11.5px;color:var(--sub);padding-top:3px}
+  .vhead .sp{margin-left:auto;display:flex;gap:8px;align-items:center}
+  .btn{
+    font:inherit;font-size:12px;padding:6px 11px;border-radius:7px;cursor:pointer;
+    border:1px solid var(--line);background:#fff;color:var(--text);
+  }
+  .btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+
+  .feedgrid{display:grid;grid-template-columns:438px minmax(0,1fr);gap:12px;flex:1;min-height:0}
+
+  /* ---------- 左：公告流 ---------- */
+  .listcol{display:flex;flex-direction:column;min-height:0}
+  .lhead{display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;color:var(--ink);padding:0 2px 8px;flex:none}
+  .lhead .cnt{font-family:var(--mono);font-size:10.5px;font-weight:400;color:var(--muted);background:#eef2f7;padding:1px 6px;border-radius:5px}
+  .lhead .sp{margin-left:auto;font-size:11px;font-weight:400;color:var(--muted);font-family:var(--mono)}
+  .alist{display:flex;flex-direction:column;gap:7px;flex:1;min-height:0;overflow:hidden}
+  .ann{
+    background:#fff;border:1px solid var(--line);border-radius:11px;padding:10px 12px 7px;
+    position:relative;flex:none;box-shadow:0 1px 2px rgba(15,23,42,.04);
+  }
+  .ann .bar{position:absolute;left:0;top:12px;bottom:12px;width:3px;border-radius:0 3px 3px 0;background:transparent}
+  .ann.on{background:linear-gradient(180deg,#f8fbff,#fff);border-color:#bfd4ef;box-shadow:0 2px 10px rgba(37,99,235,.10)}
+  .ann.on .bar{background:var(--blue)}
+  .ann-top{display:flex;align-items:center;gap:7px;margin-bottom:5px}
+  .ann-top .tm{font-family:var(--mono);font-size:10.5px;color:var(--muted)}
+  .ann-top .src{font-size:10.5px;color:var(--sub);border-left:1px solid var(--line);padding-left:7px}
+  .ann-top .sp{margin-left:auto}
+  .q{
+    font-size:10.5px;padding:1px 7px;border-radius:999px;font-weight:600;white-space:nowrap;
+  }
+  .q.done{background:#ecfdf5;color:#047857;border:1px solid #a7f3d0}
+  .q.review{background:#fffbeb;color:#b45309;border:1px solid #fde68a}
+  .ann-title{font-size:13px;font-weight:600;color:var(--ink);line-height:1.5;margin-bottom:4px;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .ann-snip{font-size:10.5px;color:#9aa8bb;line-height:1.5;margin-bottom:6px;
+    display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+  .ann-foot{display:flex;align-items:center;gap:5px;flex-wrap:nowrap;overflow:hidden}
+  .tag{
+    display:inline-flex;align-items:center;gap:4px;font-size:10.5px;
+    padding:1px 6px;border-radius:5px;white-space:nowrap;flex:none;
+  }
+  .tag.pl{background:#faf5ff;color:#6d28d9;border:1px solid #ede9fe}
+  .tag.up{background:#ecfeff;color:#0e7490;border:1px solid #cffafe}
+  .tag.by{background:#eff6ff;color:#1d4ed8;border:1px solid #dbeafe}
+  .tag.win{background:#ecfdf5;color:#047857;border:1px solid #d1fae5}
+  .tag.ex{ background:#fffbeb;color:#b45309;border:1px solid #fde68a}
+  .tag.cut{background:#fef2f2;color:#b91c1c;border:1px solid #fee2e2}
+  .ann-foot .mt{margin-left:auto;font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap;flex:none}
+  .conf{display:flex;align-items:center;gap:5px;flex:none;margin-left:auto}
+  .track{width:34px;height:4px;border-radius:3px;background:#eef2f7;overflow:hidden;flex:none}
+  .track i{display:block;height:100%;border-radius:3px;background:var(--green)}
+  .track i.mid{background:var(--amber)}
+  .conf .num{font-family:var(--mono);font-size:10px;color:var(--sub)}
+
+  /* ---------- 右：抽取结果 ---------- */
+  .detailcol{display:flex;flex-direction:column;gap:10px;min-width:0;min-height:0}
+  .xcard{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);min-width:0}
+  .xcard.extract{flex:1;min-height:0;display:flex;flex-direction:column;padding:12px 14px 10px;overflow:hidden}
+  .dhead{display:flex;align-items:flex-start;gap:12px;flex:none}
+  .dhead .t{font-size:15px;font-weight:700;color:var(--ink);line-height:1.45}
+  .dhead .m{margin-top:3px;font-size:11px;color:var(--muted);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .dhead .m .k{font-family:var(--mono);color:var(--sub)}
+  .dhead .sp{margin-left:auto;display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex:none}
+  .dhead .sp .row{display:flex;gap:6px}
+  .stat-pill{font-size:10.5px;padding:2px 7px;border-radius:6px;white-space:nowrap;background:#f1f5f9;color:var(--sub);font-family:var(--mono)}
+  .stat-pill.g{background:#ecfdf5;color:#047857;font-family:var(--sans);font-weight:600}
+  .stat-pill.a{background:#fffbeb;color:#b45309;font-family:var(--sans);font-weight:600}
+
+  .etabs{display:flex;gap:6px;margin:10px 0 0;flex:none}
+  .etab{
+    font:inherit;font-size:11.5px;padding:5px 10px;border-radius:8px;cursor:pointer;
+    border:1px solid var(--line);background:#fff;color:var(--sub);display:flex;align-items:center;gap:6px;
+  }
+  .etab .num{font-family:var(--mono);font-size:10px;color:var(--muted)}
+  .etab.on{background:#eff6ff;border-color:#bfdbfe;color:#1d4ed8;font-weight:600}
+  .etab.on .num{color:#60a5fa}
+  .etab .warn{width:5px;height:5px;border-radius:50%;background:var(--amber)}
+
+  .evnow{flex:1;min-height:0;display:flex;flex-direction:column;margin-top:9px;overflow:hidden}
+  .evhd{display:flex;align-items:center;gap:8px;padding:7px 9px;background:#f8fbff;border:1px solid #e2edfb;border-radius:8px;flex:none}
+  .evhd .lab{font-size:10.5px;color:var(--muted)}
+  .evhd code{font-family:var(--mono);font-size:11px;color:#0e7490;background:#e0f2fe;border:1px solid #bae6fd;border-radius:4px;padding:0 5px}
+  .evhd .span{font-family:var(--mono);font-size:10.5px;color:var(--sub)}
+  .evhd .sp{margin-left:auto;display:flex;align-items:center;gap:7px}
+  .evhd .c{font-family:var(--mono);font-size:11px;color:var(--green);font-weight:700}
+
+  table.args{width:100%;border-collapse:collapse;font-size:11.5px;margin-top:8px;table-layout:fixed}
+  table.args th{
+    text-align:left;font-weight:600;font-size:10.5px;color:var(--sub);
+    padding:5px 8px;background:#f8fafc;border-bottom:1px solid var(--line);white-space:nowrap;
+  }
+  table.args th:first-child{border-radius:7px 0 0 0}
+  table.args th:last-child{border-radius:0 7px 0 0}
+  table.args td{padding:5px 8px;border-bottom:1px solid var(--line2);vertical-align:middle}
+  table.args tr:last-child td{border-bottom:0}
+  table.args .role{color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  table.args .val{color:var(--ink);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  table.args .span{font-family:var(--mono);font-size:10.5px;color:var(--muted);white-space:nowrap}
+  table.args td.confcell{display:flex;align-items:center;gap:6px}
+  table.args td.confcell .track{width:46px}
+  table.args td.confcell .num{font-family:var(--mono);font-size:10.5px;color:var(--sub)}
+  table.args tr.hl td{background:#fbfdff}
+
+  .evsum{margin-top:8px;flex:none;border:1px solid var(--line2);border-radius:8px;overflow:hidden}
+  .evsum-hd{display:flex;align-items:center;gap:6px;padding:5px 9px;background:#f8fafc;font-size:10.5px;color:var(--sub);border-bottom:1px solid var(--line2)}
+  .evsum-hd b{color:var(--ink);font-weight:700;font-size:11px}
+  .evsum-hd .cnt{font-family:var(--mono);font-size:9.5px;background:#eef2f7;border-radius:4px;padding:0 4px}
+  .evsum-hd .sp{margin-left:auto;font-family:var(--mono);color:var(--muted)}
+  table.evtbl{width:100%;border-collapse:collapse;font-size:10.5px;table-layout:fixed}
+  table.evtbl td{padding:4px 9px;border-bottom:1px solid var(--line2);vertical-align:middle}
+  table.evtbl tr:last-child td{border-bottom:0}
+  table.evtbl tr.cur td{background:#f8fbff}
+  table.evtbl .en{font-family:var(--mono);color:var(--muted);white-space:nowrap}
+  table.evtbl .ek{color:var(--ink);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  table.evtbl .es{font-family:var(--mono);color:var(--muted);white-space:nowrap}
+  table.evtbl .ea{color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .est{font-size:9.5px;padding:1px 6px;border-radius:4px;font-weight:600;white-space:nowrap}
+  .est.ok{background:#ecfdf5;color:#047857;border:1px solid #a7f3d0}
+  .est.rev{background:#fffbeb;color:#b45309;border:1px solid #fde68a}
+  .review{
+    display:flex;align-items:flex-start;gap:8px;margin-top:8px;padding:7px 10px;border-radius:8px;
+    background:#fffbeb;border:1px solid #fde68a;font-size:11px;line-height:1.55;color:#92400e;flex:none;
+  }
+  .review .ic{flex:none;width:16px;height:16px;border-radius:4px;background:#f59e0b;color:#fff;font-size:10px;font-weight:700;display:grid;place-items:center;margin-top:1px}
+  .review b{color:#b45309}
+  .review code{font-family:var(--mono);font-size:10px;background:#fef3c7;border-radius:3px;padding:0 3px;color:#92400e}
+  .evfootrow{
+    display:flex;align-items:center;gap:16px;margin-top:auto;padding-top:8px;flex:none;
+    border-top:1px solid var(--line2);font-size:10.5px;color:var(--muted);
+  }
+  .evfootrow .fl{display:flex;align-items:center;gap:4px;white-space:nowrap}
+  .evfootrow b{font-family:var(--mono);font-size:11px;color:var(--ink);font-weight:700}
+  .evfootrow .sp{margin-left:auto;font-family:var(--mono);white-space:nowrap}
+
+  /* ---------- 原文出处 ---------- */
+  .xcard.src{flex:none;padding:11px 14px 10px}
+  .srchd{display:flex;align-items:center;gap:8px;flex:none}
+  .srchd .t{font-size:12.5px;font-weight:700;color:var(--ink)}
+  .srchd .srcp{font-size:10.5px;color:var(--sub);background:#f1f5f9;padding:1px 6px;border-radius:5px;font-family:var(--mono)}
+  .srchd .sp{margin-left:auto;display:flex;align-items:center;gap:9px;font-size:10.5px;color:var(--muted)}
+  .lg{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+  .lg i{display:inline-block;width:16px;height:8px;border-radius:2px}
+  .lg .trg{background:#fde68a;border-bottom:2px solid #d97706}
+  .lg .arg{background:#dbeafe}
+  .lg .rev{background:#fef3c7;border:1px dashed #d97706}
+  .quote{
+    margin-top:8px;padding:9px 12px;border-radius:8px;background:#f8fafc;border:1px solid var(--line2);
+    font-size:12px;line-height:1.95;color:var(--text);
+  }
+  .quote .sent{display:block}
+  mark{color:inherit;background:transparent;padding:0 1px;border-radius:2px}
+  mark.trg{background:#fde68a;border-bottom:2px solid #d97706;color:#78350f;font-weight:600}
+  mark.arg{background:#dbeafe;color:#1e40af;border-radius:2px}
+  mark.rev{background:#fef3c7;color:#92400e;border-bottom:1px dashed #d97706}
+  .qfoot{display:flex;align-items:center;gap:8px;margin-top:7px;font-size:10.5px;color:var(--muted);font-family:var(--mono)}
+  .qfoot .dot2{width:3px;height:3px;border-radius:50%;background:#cbd5e1}
+  .qfoot .sp{margin-left:auto;color:var(--sub)}
+
+  /* ================= 底部统计条 ================= */
+  .statsbar{
+    display:flex;align-items:center;gap:0;padding:0 18px;
+    background:#fff;border-top:1px solid var(--line);
+  }
+  .sbi{display:flex;align-items:baseline;gap:7px;padding:0 18px 0 0;margin-right:18px;border-right:1px solid var(--line2);height:100%;align-items:center}
+  .sbi:last-of-type{border-right:0}
+  .sbi .k{font-size:11px;color:var(--sub)}
+  .sbi .v{font-family:var(--mono);font-size:17px;font-weight:700;color:var(--ink);letter-spacing:-.4px}
+  .sbi .u{font-size:10.5px;color:var(--muted);margin-left:-3px}
+  .sbi.g .v{color:var(--green)}
+  .sbi.a .v{color:var(--amber)}
+  .sbi.b .v{color:var(--blue)}
+  .statsbar .sp{margin-left:auto;font-size:10.5px;color:var(--muted);font-family:var(--mono);display:flex;gap:12px;align-items:center}
+  .statsbar .sp b{color:var(--sub);font-weight:400}
+
+  /* ================= 状态栏 ================= */
+  .statusbar{
+    display:flex;align-items:center;gap:12px;padding:0 16px;
+    background:#fff;border-top:1px solid var(--line);
+    font-size:10.5px;color:var(--muted);font-family:var(--mono);
+  }
+  .statusbar .ok{color:var(--green);font-weight:700}
+  .statusbar .sep{width:1px;height:12px;background:var(--line)}
+  .statusbar .sp{margin-left:auto;display:flex;gap:12px}
+  .statusbar .m{color:var(--sub)}
+  .statusbar .m b{color:var(--ink)}
+
+  ::-webkit-scrollbar{width:0;height:0}
+</style>
+</head>
+<body>
+<div class="app">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">八</div>
+      <div>
+        <div class="bname">八斗投研</div>
+        <div class="bsub">badou_research</div>
+      </div>
+    </div>
+    <div class="navlabel">工作台</div>
+    <nav>
+      <button class="nav"><span class="ic">▤</span>早报面板</button>
+      <button class="nav on"><span class="ic">⌗</span>事件抽取<span class="badge">w7</span></button>
+      <button class="nav"><span class="ic">⌁</span>事件时间轴</button>
+      <button class="nav"><span class="ic">◈</span>实体对齐</button>
+      <button class="nav"><span class="ic">▦</span>关系图谱</button>
+      <button class="nav"><span class="ic">◎</span>关注与监控</button>
+    </nav>
+    <div class="sidefoot">
+      <div class="sf-title">抽取模块 · 就绪</div>
+      <div class="dots">
+        <span class="dot" title="week6 数据接入与分流"></span><span class="dot wk" title="week7 信息抽取"></span>
+        <span class="dot" title="week8 去重与相似"></span><span class="dot" title="week9 工具层与 Agent"></span>
+        <span class="dot" title="week10 知识库与 RAG"></span><span class="dot" title="week11 事件图谱"></span>
+        <span class="dot" title="week12 记忆与上下文"></span><span class="dot" title="week13 Skill 与自进化"></span>
+        <span class="dot" title="week14 数据质量与应用落地"></span>
+      </div>
+      <div class="sf-note">事件 1493 · 论元 7658</div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="search">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        搜索公司 / 公告标题 / 触发词
+        <span class="kbd">Ctrl K</span>
+      </div>
+      <div class="tb-right">
+        <span class="pill"><span class="led"></span>抽取服务正常</span>
+        <span class="pill mono">P95 0.62s</span>
+        <span class="pill">2020-10-13 周二</span>
+        <div class="avatar">李</div>
+      </div>
+    </div>
+
+    <div class="filterbar">
+      <span class="flab">事件类型</span>
+      <button class="chip on">质押<span class="n">160</span></button>
+      <button class="chip on">解除质押<span class="n">118</span></button>
+      <button class="chip on">股份回购<span class="n">242</span></button>
+      <button class="chip on">中标<span class="n">132</span></button>
+      <button class="chip on">高管变动<span class="n">136</span></button>
+      <button class="chip">股东减持<span class="n">142</span></button>
+      <span class="fdiv"></span>
+      <span class="selpill"><span class="lb">时间</span><span class="v">2020-05-01 ~ 2020-10-31</span><span class="car">▾</span></span>
+      <span class="selpill"><span class="lb">来源</span><span class="v">全部</span><span class="car">▾</span></span>
+      <span class="selpill"><span class="lb">排序</span><span class="v">抽取时间 ↓</span><span class="car">▾</span></span>
+      <span class="sp">已选 <b>5</b> 类 · 匹配 <b>788</b> 条 <span class="lnk">重置</span></span>
+    </div>
+
+    <div class="views">
+      <section class="view">
+        <div class="vhead">
+          <div class="vtitle">公告事件流</div>
+          <div class="vsub">公告原文 → 结构化事件：触发词与论元都按 <span style="font-family:var(--mono)">start / end</span> 逐字符定位</div>
+          <div class="sp">
+            <button class="btn">导出事件表</button>
+            <button class="btn primary">批量复核 · 23</button>
+          </div>
+        </div>
+
+        <div class="feedgrid">
+          <section class="listcol">
+            <div class="lhead">公告流<span class="cnt">788</span><span class="sp">按抽取时间倒序 · 近 24h +96</span></div>
+            <div class="alist">
+<div class="ann on"><span class="bar"></span>
+                <div class="ann-top"><span class="tm">2020-06-23 20:17</span><span class="src">每经</span><span class="sp"><span class="q done">已抽</span></span></div>
+                <div class="ann-title">上峰水泥：控股股东上峰控股解除质押1540万股，新增质押1050万股</div>
+                <div class="ann-snip">每经AI快讯，上峰水泥（SZ 000672，收盘价：23.17元）6月23日晚间发布公告称…</div>
+                <div class="ann-foot"><span class="tag up">解除质押</span><span class="tag pl">质押</span><span class="mt">3 事件 · 22 论元</span>
+                  <span class="conf"><span class="track"><i class="" style="width:96%"></i></span><span class="num">0.96</span></span>
+                </div>
+              </div>
+<div class="ann"><span class="bar"></span>
+                <div class="ann-top"><span class="tm">2020-07-24 19:42</span><span class="src">每经</span><span class="sp"><span class="q done">已抽</span></span></div>
+                <div class="ann-title">金城医药：控股股东金城实业解除质押650万股及质押772万股</div>
+                <div class="ann-snip">每经AI快讯，金城医药（SZ 300233，收盘价：38.39元）7月24日晚间发布公告称…</div>
+                <div class="ann-foot"><span class="tag up">解除质押</span><span class="tag pl">质押</span><span class="mt">3 事件 · 19 论元</span>
+                  <span class="conf"><span class="track"><i class="" style="width:95%"></i></span><span class="num">0.95</span></span>
+                </div>
+              </div>
+<div class="ann"><span class="bar"></span>
+                <div class="ann-top"><span class="tm">2020-10-09 17:28</span><span class="src">巨潮</span><span class="sp"><span class="q done">已抽</span></span></div>
+                <div class="ann-title">金城医药(300233.SZ)：截至9月底累计耗资2335.78万元回购0.2%股份</div>
+                <div class="ann-snip">格隆汇 10 月 9日丨金城医药(300233.SZ)公布，截至2020年9月30日…</div>
+                <div class="ann-foot"><span class="tag by">股份回购</span><span class="mt">1 事件 · 8 论元</span>
+                  <span class="conf"><span class="track"><i class="" style="width:97%"></i></span><span class="num">0.97</span></span>
+                </div>
+              </div>
+<div class="ann"><span class="bar"></span>
+                <div class="ann-top"><span class="tm">2020-10-13 20:04</span><span class="src">巨潮</span><span class="sp"><span class="q done">已抽</span></span></div>
+                <div class="ann-title">博汇纸业董事会、监事会拟提前换届 金光纸业高管将入驻</div>
+                <div class="ann-snip">10月13日晚间，山东博汇纸业股份有限公司发布了关于董事会及监事会换届选举的公告…</div>
+                <div class="ann-foot"><span class="tag ex">高管变动</span><span class="mt">2 事件 · 13 论元</span>
+                  <span class="conf"><span class="track"><i class="" style="width:94%"></i></span><span class="num">0.94</span></span>
+                </div>
+              </div>
+<div class="ann"><span class="bar"></span>
+                <div class="ann-top"><span class="tm">2020-06-24 19:58</span><span class="src">新浪财经</span><span class="sp"><span class="q review">待复核</span></span></div>
+                <div class="ann-title">江南高纤：控股股东陶国平解除质押1.75亿股</div>
+                <div class="ann-snip">每经AI快讯，江南高纤（SH 600527，收盘价：2.55元）6月24日晚间发布公告称…</div>
+                <div class="ann-foot"><span class="tag up">解除质押</span><span class="tag pl">质押</span><span class="mt">3 事件 · 22 论元</span>
+                  <span class="conf"><span class="track"><i class="" style="width:72%"></i></span><span class="num">0.72</span></span>
+                </div>
+              </div>
+<div class="ann"><span class="bar"></span>
+                <div class="ann-top"><span class="tm">2020-05-18 09:12</span><span class="src">新浪财经</span><span class="sp"><span class="q review">待复核</span></span></div>
+                <div class="ann-title">南都电源中标铁塔备电项目</div>
+                <div class="ann-snip">南都电源中标了中国铁塔2020年备用磷酸铁锂蓄电池组产品集约化电商采购项目…</div>
+                <div class="ann-foot"><span class="tag win">中标</span><span class="mt">2 事件 · 8 论元</span>
+                  <span class="conf"><span class="track"><i class="" style="width:68%"></i></span><span class="num">0.68</span></span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="detailcol">
+            <div class="xcard extract">
+              <div class="dhead">
+                <div style="min-width:0">
+                  <div class="t">上峰水泥：控股股东上峰控股解除质押1540万股，新增质押1050万股</div>
+                  <div class="m">
+                    <span>每经</span><span>·</span><span class="k">公告编号 2020-0623-017 · 收盘价 23.17 元</span>
+                    <span class="stat-pill">正文 294 字</span>
+                  </div>
+                </div>
+                <div class="sp">
+                  <div class="row"><span class="stat-pill g">已抽</span><span class="stat-pill">3 个事件</span><span class="stat-pill">22 个论元</span></div>
+                  <div class="row" style="font-size:10px;color:var(--muted);font-family:var(--mono)">抽取耗时 0.41 s</div>
+                </div>
+              </div>
+
+              <div class="etabs">
+<button class="etab on">事件 1 · 解除质押<span class="num">0.97</span></button>
+<button class="etab">事件 2 · 质押<span class="num">0.94</span></button>
+<button class="etab">事件 3 · 质押 · 累计<span class="num">0.71</span><span class="warn"></span></button>
+                <span style="margin-left:auto;font-size:10.5px;color:var(--muted);padding-top:6px">点击事件切换论元表</span>
+              </div>
+
+              <div class="evnow">
+                <div class="evhd">
+                  <span class="lab">触发词</span>
+                  <code>解除质押</code>
+                  <span class="span">span [99, 103)</span>
+                  <span class="sp"><span class="lab">置信度</span><span class="c">0.97</span></span>
+                </div>
+                <table class="args">
+                  <colgroup><col style="width:28%"><col style="width:42%"><col style="width:14%"><col style="width:16%"></colgroup>
+                  <thead><tr><th>角色</th><th>取值</th><th>原文位置</th><th>置信度</th></tr></thead>
+                  <tbody>
+<tr><td class="role">质押方</td><td class="val">上峰控股</td><td class="span">[52, 56)</td><td><div class="confcell" style="display:flex;align-items:center;gap:6px"><span class="track"><i class="" style="width:99%"></i></span><span class="num">0.99</span></div></td></tr>
+<tr><td class="role">质押物所属公司</td><td class="val">上峰水泥</td><td class="span">[7, 11)</td><td><div class="confcell" style="display:flex;align-items:center;gap:6px"><span class="track"><i class="" style="width:98%"></i></span><span class="num">0.98</span></div></td></tr>
+<tr><td class="role">事件时间</td><td class="val">2020年6月22日</td><td class="span">[57, 67)</td><td><div class="confcell" style="display:flex;align-items:center;gap:6px"><span class="track"><i class="" style="width:97%"></i></span><span class="num">0.97</span></div></td></tr>
+<tr><td class="role">质权方</td><td class="val">北京银行股份有限公司绍兴诸暨支行</td><td class="span">[72, 88)</td><td><div class="confcell" style="display:flex;align-items:center;gap:6px"><span class="track"><i class="" style="width:95%"></i></span><span class="num">0.95</span></div></td></tr>
+<tr><td class="role">质押股票/股份数量</td><td class="val">1540万</td><td class="span">[93, 98)</td><td><div class="confcell" style="display:flex;align-items:center;gap:6px"><span class="track"><i class="" style="width:96%"></i></span><span class="num">0.96</span></div></td></tr>
+<tr><td class="role">质押物占持股比</td><td class="val">5.87%</td><td class="span">[113, 118)</td><td><div class="confcell" style="display:flex;align-items:center;gap:6px"><span class="track"><i class="mid" style="width:94%"></i></span><span class="num">0.94</span></div></td></tr>
+<tr><td class="role">披露时间</td><td class="val">6月23日晚间</td><td class="span">[33, 40)</td><td><div class="confcell" style="display:flex;align-items:center;gap:6px"><span class="track"><i class="mid" style="width:92%"></i></span><span class="num">0.92</span></div></td></tr>
+                  </tbody>
+                </table>
+                <div class="evsum">
+                  <div class="evsum-hd"><b>同文事件</b><span class="cnt">3</span><span style="color:var(--muted)">·</span><span>同一篇公告里的全部事件，按原文出现顺序</span><span class="sp">当前展开 事件 1</span></div>
+                  <table class="evtbl">
+                    <colgroup><col style="width:6%"><col style="width:16%"><col style="width:14%"><col style="width:14%"><col style="width:32%"><col style="width:18%"></colgroup>
+                    <tbody>
+<tr class="cur"><td class="en">1</td><td class="ek">解除质押</td><td class="ek" style="font-weight:400">解除质押</td><td class="es">[99, 103)</td><td class="ea">1540万 · 5.87%</td><td><span class="est ok">已入库</span></td></tr>
+<tr><td class="en">2</td><td class="ek">质押</td><td class="ek" style="font-weight:400">质押</td><td class="es">[69, 71)</td><td class="ea">1050万</td><td><span class="est ok">已入库</span></td></tr>
+<tr><td class="en">3</td><td class="ek">质押 · 累计</td><td class="ek" style="font-weight:400">质押</td><td class="es">[69, 71)</td><td class="ea">约1.58亿 · 60.11%</td><td><span class="est rev">待复核</span></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="review">
+                  <span class="ic">!</span>
+                  <div><b>事件 3 标记 needs_review</b>：<code>事件时间</code> 取值为相对表述「截至本公告日」，且 <code>质押物占持股比 60.11%</code> 为累计口径 —— 已转人工复核队列，复核后写入事件表。</div>
+                </div>
+                <div class="evfootrow">
+                  <span class="fl">写入事件表 <b>2</b> 条</span>
+                  <span class="fl">转复核队列 <b>1</b> 条</span>
+                  <span class="fl">关联实体 <b>3</b> 个</span>
+                  <span class="sp">ext-v2.1 · 规则命中 2 / 模型补全 5</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="xcard src">
+              <div class="srchd">
+                <span class="t">原文出处</span>
+                <span class="srcp">text[0:181]</span>
+                <span class="sp">
+                  <span class="lg"><i class="trg"></i>触发词</span>
+                  <span class="lg"><i class="arg"></i>论元</span>
+                  <span class="lg"><i class="rev"></i>待复核论元</span>
+                </span>
+              </div>
+              <div class="quote">每经AI快讯，<mark class="arg">上峰水泥</mark>（SZ 000672，收盘价：23.17元）<mark class="arg">6月23日晚间</mark>发布公告称，公司控股股东<mark class="arg">上峰控股</mark>于<mark class="arg">2020年6月22日</mark>将原<mark class="trg">质押</mark>给<mark class="arg">北京银行股份有限公司绍兴诸暨支行</mark>的公司股份<mark class="arg">1540万</mark>股<mark class="trg">解除质押</mark>，占其所持股份比例为<mark class="arg">5.87%</mark>。同一日，新增质押<mark class="arg">1050万</mark>股。<mark class="rev">截至本公告日</mark>，公司控股股东上峰控股累计质押股数<mark class="rev">约1.58亿</mark>股，占其所持股份比例为<mark class="rev">60.11%</mark>。</div>
+              <div class="qfoot">
+                <span>高亮由 trigger / args 的 start、end 直接切片，未做正则二次匹配</span>
+                <span class="dot2"></span>
+                <span>13 个去重 span · 22 条论元记录 · 0 处越界</span>
+                <span class="sp">来源 每经 · 2020-06-23 20:17</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </div>
+
+    <div class="statsbar">
+      <div class="sbi"><span class="k">今日公告</span><span class="v">1,284</span><span class="u">条</span></div>
+      <div class="sbi g"><span class="k">抽到事件</span><span class="v">3,106</span><span class="u">个</span></div>
+      <div class="sbi a"><span class="k">待复核</span><span class="v">23</span><span class="u">条</span></div>
+      <div class="sbi b"><span class="k">覆盖公司</span><span class="v">819</span><span class="u">家</span></div>
+      <div class="sp">
+        <span>平均 0.38 s / 篇</span><span>·</span><span>事件类型覆盖 <b>13</b> 类</span><span>·</span><span>论元槽位 <b>60</b> 个</span>
+      </div>
+    </div>
+
+    <div class="statusbar">
+      <span class="ok">● 抽取流水线正常</span>
+      <span class="sep"></span>
+      <span>规则预标 + 抽取模型复核</span>
+      <span class="sep"></span>
+      <span>offset 口径 UTF-16，切片与 start/end 一一对应</span>
+      <span class="sp">
+        <span class="m">最近同步 <b>2020-10-13 20:04</b></span>
+        <span class="m">队列 <b>23</b> 条</span>
+      </span>
+    </div>
+  </div>
+</div>
+</body>
+</html>
+

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 660" width="1240" height="660" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="660" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">七个组件在一条流水线上的位置</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">同一个模型里每个零件各管一件事：从 token 到 8 个类别的分类结果</text>
+<rect x="50" y="150" width="172" height="116" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="50" y="150" width="172" height="5" rx="3" fill="#0D9488" stroke="#0D9488" stroke-width="0"/>
+<text x="64" y="190" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#0D9488">Embedding</text>
+<text x="64" y="214" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="600" fill="#94A3B8">nn.Embedding</text>
+<text x="64" y="248" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="600" fill="#475569">(B, L)</text>
+<rect x="50" y="292" width="172" height="76" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="64" y="318" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">把字 id 换成稠密向量</text>
+<text x="64" y="348" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="700" fill="#0D9488">→ (B, L, 64)</text>
+<line x1="226" y1="208" x2="244" y2="208" stroke="#94A3B8" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="248" y="150" width="172" height="116" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="248" y="150" width="172" height="5" rx="3" fill="#7C3AED" stroke="#7C3AED" stroke-width="0"/>
+<text x="262" y="190" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#7C3AED">RNN / CNN</text>
+<text x="262" y="214" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="600" fill="#94A3B8">nn.RNN</text>
+<text x="262" y="248" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="600" fill="#475569">(B, L, 64)</text>
+<rect x="248" y="292" width="172" height="76" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="262" y="318" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">在序列方向混合上下文</text>
+<text x="262" y="348" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="700" fill="#7C3AED">→ (B, L, 64)</text>
+<line x1="424" y1="208" x2="442" y2="208" stroke="#94A3B8" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="446" y="150" width="172" height="116" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="446" y="150" width="172" height="5" rx="3" fill="#F59E0B" stroke="#F59E0B" stroke-width="0"/>
+<text x="460" y="190" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#F59E0B">Pooling</text>
+<text x="460" y="214" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="600" fill="#94A3B8">max(dim=1)</text>
+<text x="460" y="248" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="600" fill="#475569">(B, L, 64)</text>
+<rect x="446" y="292" width="172" height="76" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="460" y="318" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">把变长序列压成定长</text>
+<text x="460" y="348" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="700" fill="#F59E0B">→ (B, 64)</text>
+<line x1="622" y1="208" x2="640" y2="208" stroke="#94A3B8" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="644" y="150" width="172" height="116" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="644" y="150" width="172" height="5" rx="3" fill="#DB2777" stroke="#DB2777" stroke-width="0"/>
+<text x="658" y="190" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#DB2777">LayerNorm</text>
+<text x="658" y="214" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="600" fill="#94A3B8">nn.LayerNorm</text>
+<text x="658" y="248" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="600" fill="#475569">(B, 64)</text>
+<rect x="644" y="292" width="172" height="76" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="658" y="318" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">把每行拉回均值 0 方差 1</text>
+<text x="658" y="348" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="700" fill="#DB2777">→ (B, 64)</text>
+<line x1="820" y1="208" x2="838" y2="208" stroke="#94A3B8" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="842" y="150" width="172" height="116" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="842" y="150" width="172" height="5" rx="3" fill="#16A34A" stroke="#16A34A" stroke-width="0"/>
+<text x="856" y="190" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#16A34A">Dropout</text>
+<text x="856" y="214" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="600" fill="#94A3B8">nn.Dropout</text>
+<text x="856" y="248" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="600" fill="#475569">(B, 64)</text>
+<rect x="842" y="292" width="172" height="76" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="856" y="318" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">训练时随机屏蔽，防过拟合</text>
+<text x="856" y="348" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="700" fill="#16A34A">→ (B, 64)</text>
+<line x1="1018" y1="208" x2="1036" y2="208" stroke="#94A3B8" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="1040" y="150" width="172" height="116" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="1040" y="150" width="172" height="5" rx="3" fill="#2563EB" stroke="#2563EB" stroke-width="0"/>
+<text x="1054" y="190" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#2563EB">Linear</text>
+<text x="1054" y="214" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="600" fill="#94A3B8">nn.Linear</text>
+<text x="1054" y="248" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="600" fill="#475569">(B, 64)</text>
+<rect x="1040" y="292" width="172" height="76" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1054" y="318" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">每个类别一个分数</text>
+<text x="1054" y="348" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="700" fill="#2563EB">→ (B, 8)</text>
+<line x1="120" y1="470" x2="1120" y2="470" stroke="#2563EB" stroke-width="2" stroke-dasharray="7 6"/>
+<line x1="136.0" y1="468" x2="136.0" y2="392" stroke="#2563EB" stroke-width="1.4" marker-end="url(#ah)"/>
+<line x1="334.0" y1="468" x2="334.0" y2="392" stroke="#2563EB" stroke-width="1.4" marker-end="url(#ah)"/>
+<line x1="532.0" y1="468" x2="532.0" y2="392" stroke="#2563EB" stroke-width="1.4" marker-end="url(#ah)"/>
+<line x1="730.0" y1="468" x2="730.0" y2="392" stroke="#2563EB" stroke-width="1.4" marker-end="url(#ah)"/>
+<line x1="928.0" y1="468" x2="928.0" y2="392" stroke="#2563EB" stroke-width="1.4" marker-end="url(#ah)"/>
+<line x1="1126.0" y1="468" x2="1126.0" y2="392" stroke="#2563EB" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="360" y="486" width="520" height="44" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+<text x="620" y="514" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="700" fill="#1D4ED8" text-anchor="middle">Adam：所有参数统一由它一步步更新（lr=1e-3）</text>
+<text x="60" y="578" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="400" fill="#475569">损失：CrossEntropyLoss(logits, label) —— logits 不经过 softmax，PyTorch 里这两步是合在一起的</text>
+<text x="60" y="612" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">形状里的 B = batch，L = 序列长度（这里 maxlen=40），64 = embed_dim 也是 hidden_dim</text>
+</svg>

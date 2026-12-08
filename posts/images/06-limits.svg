@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 700" width="1240" height="700" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="700" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">N-gram 的四个硬伤：它不是不够努力，是方向不对</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">四个问题里，前两个是统计量的物理极限，后两个是表示能力的上限</text>
+<rect x="60" y="150" width="550" height="168" rx="14" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.8"/>
+<rect x="60" y="150" width="6" height="168" rx="2" fill="#E11D48" stroke="#E11D48" stroke-width="0"/>
+<text x="88" y="190" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="800" fill="#E11D48">数据稀疏</text>
+<text x="88" y="222" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#475569">N 越大，组合数按 V^N 涨</text>
+<text x="88" y="254" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">训练语料永远覆盖不全，大量组合计数为 0</text>
+<text x="88" y="292" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#E11D48">→ 交给下一部分处理</text>
+<rect x="630" y="150" width="550" height="168" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.8"/>
+<rect x="630" y="150" width="6" height="168" rx="2" fill="#F59E0B" stroke="#F59E0B" stroke-width="0"/>
+<text x="658" y="190" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="800" fill="#F59E0B">长距离依赖失效</text>
+<text x="658" y="222" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#475569">窗口固定，只记前 N-1 个词</text>
+<text x="658" y="254" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">「那只在河边散步的 ___」主谓一超窗就断</text>
+<text x="658" y="292" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#F59E0B">→ 交给下一部分处理</text>
+<rect x="60" y="340" width="550" height="168" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8"/>
+<rect x="60" y="340" width="6" height="168" rx="2" fill="#7C3AED" stroke="#7C3AED" stroke-width="0"/>
+<text x="88" y="380" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="800" fill="#7C3AED">语义泛化弱</text>
+<text x="88" y="412" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#475569">纯字符串匹配，没有「意义」</text>
+<text x="88" y="444" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">「猫吃鱼」和「猫咪吃鱼」被当成毫无关系</text>
+<text x="88" y="482" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#7C3AED">→ 交给下一部分处理</text>
+<rect x="630" y="340" width="550" height="168" rx="14" fill="#FFFFFF" stroke="#DB2777" stroke-width="1.8"/>
+<rect x="630" y="340" width="6" height="168" rx="2" fill="#DB2777" stroke="#DB2777" stroke-width="0"/>
+<text x="658" y="380" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="800" fill="#DB2777">存储开销爆炸</text>
+<text x="658" y="412" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#475569">参数量 O(V^N)</text>
+<text x="658" y="444" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">V=5 万时 3-gram 约 125 亿条，内存装不下</text>
+<text x="658" y="482" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#DB2777">→ 交给下一部分处理</text>
+<text x="60" y="560" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="700" fill="#0F172A">NNLM 解决的是第 3 条，RNN 解决的是第 2 条，第 1、4 条是换表示之后顺带消失的。</text>
+<text x="60" y="592" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="400" fill="#475569">一句话：N-gram 的问题不是「N 设小了」，而是它把语言当成了一张数不完的表。</text>
+</svg>

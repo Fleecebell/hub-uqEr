@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 620" width="1240" height="620" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="620" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">从 BERT 到 GPT-4：架构收敛了，参数涨了四个数量级</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">对数尺度看参数量，线性画会看不见 2018 年的模型</text>
+<rect x="130" y="467.43365352019003" width="120" height="2.5663464798099724" rx="10" fill="#2563EB" stroke="#2563EB" stroke-width="0"/>
+<text x="190" y="453.43365352019003" font-family="'Cascadia Mono','Consolas',monospace" font-size="17" font-weight="800" fill="#2563EB" text-anchor="middle">110M</text>
+<text x="190" y="500" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#0F172A" text-anchor="middle">BERT-base</text>
+<text x="190" y="522" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8" text-anchor="middle">2018</text>
+<text x="190" y="544" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="500" fill="#94A3B8" text-anchor="middle">Encoder-only</text>
+<rect x="380" y="397.08234193854776" width="120" height="72.91765806145224" rx="10" fill="#0D9488" stroke="#0D9488" stroke-width="0"/>
+<text x="440" y="383.08234193854776" font-family="'Cascadia Mono','Consolas',monospace" font-size="17" font-weight="800" fill="#0D9488" text-anchor="middle">1.5B</text>
+<text x="440" y="500" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#0F172A" text-anchor="middle">GPT-2</text>
+<text x="440" y="522" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8" text-anchor="middle">2019</text>
+<text x="440" y="544" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="500" fill="#94A3B8" text-anchor="middle">Decoder-only</text>
+<rect x="630" y="268.93164098144973" width="120" height="201.06835901855027" rx="10" fill="#7C3AED" stroke="#7C3AED" stroke-width="0"/>
+<text x="690" y="254.93164098144973" font-family="'Cascadia Mono','Consolas',monospace" font-size="17" font-weight="800" fill="#7C3AED" text-anchor="middle">175B</text>
+<text x="690" y="500" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#0F172A" text-anchor="middle">GPT-3</text>
+<text x="690" y="522" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8" text-anchor="middle">2020</text>
+<text x="690" y="544" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="500" fill="#94A3B8" text-anchor="middle">Decoder-only</text>
+<rect x="880" y="222.0" width="120" height="248.0" rx="10" fill="#F59E0B" stroke="#F59E0B" stroke-width="0"/>
+<text x="940" y="208.0" font-family="'Cascadia Mono','Consolas',monospace" font-size="17" font-weight="800" fill="#F59E0B" text-anchor="middle">~1T</text>
+<text x="940" y="500" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#0F172A" text-anchor="middle">GPT-4</text>
+<text x="940" y="522" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8" text-anchor="middle">2023</text>
+<text x="940" y="544" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="500" fill="#94A3B8" text-anchor="middle">Decoder-only（未公开）</text>
+<line x1="80" y1="470" x2="1180" y2="470" stroke="#E2E8F0" stroke-width="1.6"/>
+<line x1="86" y1="470" x2="1180" y2="470" stroke="#EDF1F6" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="96" y="466" font-family="'Cascadia Mono','Consolas',monospace" font-size="10" font-weight="600" fill="#94A3B8">10^8</text>
+<line x1="86" y1="408" x2="1180" y2="408" stroke="#EDF1F6" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="96" y="404" font-family="'Cascadia Mono','Consolas',monospace" font-size="10" font-weight="600" fill="#94A3B8">10^9</text>
+<line x1="86" y1="346" x2="1180" y2="346" stroke="#EDF1F6" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="96" y="342" font-family="'Cascadia Mono','Consolas',monospace" font-size="10" font-weight="600" fill="#94A3B8">10^10</text>
+<line x1="86" y1="284" x2="1180" y2="284" stroke="#EDF1F6" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="96" y="280" font-family="'Cascadia Mono','Consolas',monospace" font-size="10" font-weight="600" fill="#94A3B8">10^11</text>
+<line x1="86" y1="222" x2="1180" y2="222" stroke="#EDF1F6" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="96" y="218" font-family="'Cascadia Mono','Consolas',monospace" font-size="10" font-weight="600" fill="#94A3B8">10^12</text>
+<rect x="60" y="566" width="1120" height="44" rx="8" fill="#EEF4FF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="84" y="594" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#1D4ED8">三种架构范式：Encoder-only（BERT，理解）· Decoder-only（GPT，生成）· Enc-Dec（T5，转换）——最后赢下通用能力的是中间那个。</text>
+</svg>

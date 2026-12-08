@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 560" width="1240" height="560" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="560" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">半监督学习与强化学习：两条支线</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">标注太贵，就少标一点；没有标准答案，就靠试错和奖励往对的方向走</text>
+<rect x="60" y="150" width="540" height="340" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+<text x="88" y="190" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#0D9488">半监督学习 Semi-supervised</text>
+<text x="88" y="216" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569">少量带标签 + 大量无标签一起训练</text>
+<circle cx="100" cy="268" r="26" fill="#ECFDF5" stroke="#0D9488" stroke-width="2"/>
+<text x="100" y="273" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="700" fill="#0D9488" text-anchor="middle">标签</text>
+<circle cx="196" cy="268" r="26" fill="#ECFDF5" stroke="#0D9488" stroke-width="2"/>
+<text x="196" y="273" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="700" fill="#0D9488" text-anchor="middle">标签</text>
+<circle cx="292" cy="268" r="26" fill="#ECFDF5" stroke="#0D9488" stroke-width="2"/>
+<text x="292" y="273" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="700" fill="#0D9488" text-anchor="middle">标签</text>
+<circle cx="388" cy="268" r="26" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4"/>
+<text x="388" y="273" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="700" fill="#94A3B8" text-anchor="middle">无标签</text>
+<circle cx="484" cy="268" r="26" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4"/>
+<text x="484" y="273" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="700" fill="#94A3B8" text-anchor="middle">无标签</text>
+<circle cx="100" cy="342" r="26" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4"/>
+<text x="100" y="347" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="700" fill="#94A3B8" text-anchor="middle">无标签</text>
+<circle cx="196" cy="342" r="26" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4"/>
+<text x="196" y="347" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="700" fill="#94A3B8" text-anchor="middle">无标签</text>
+<circle cx="292" cy="342" r="26" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4"/>
+<text x="292" y="347" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="700" fill="#94A3B8" text-anchor="middle">无标签</text>
+<circle cx="388" cy="342" r="26" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4"/>
+<text x="388" y="347" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="700" fill="#94A3B8" text-anchor="middle">无标签</text>
+<circle cx="484" cy="342" r="26" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4"/>
+<text x="484" y="347" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="700" fill="#94A3B8" text-anchor="middle">无标签</text>
+<text x="88" y="452" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#0F172A">减少标注成本，是工业界的常见折中：</text>
+<text x="88" y="476" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569">先标一小批，让模型自己给无标签数据打「伪标签」，再一起训练。</text>
+<rect x="640" y="150" width="540" height="340" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8"/>
+<text x="668" y="190" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#7C3AED">强化学习 Reinforcement Learning</text>
+<text x="668" y="216" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569">没有标准答案，只有「做得好不好」的奖励信号</text>
+<rect x="700" y="248" width="130" height="84" rx="10" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.6"/>
+<text x="765" y="284" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#7C3AED" text-anchor="middle">智能体</text>
+<text x="765" y="308" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="500" fill="#94A3B8" text-anchor="middle">做动作</text>
+<rect x="910" y="248" width="130" height="84" rx="10" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.6"/>
+<text x="975" y="284" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#7C3AED" text-anchor="middle">环境</text>
+<text x="975" y="308" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="500" fill="#94A3B8" text-anchor="middle">给反馈</text>
+<path d="M 834 276 L 904 276" fill="none" stroke="#7C3AED" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M 1006 304 L 936 304" fill="none" stroke="#7C3AED" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="870" y="268" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">动作</text>
+<text x="970" y="328" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">奖励 / 状态</text>
+<text x="668" y="380" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#0F172A">目标：长期累计奖励最大，而不是眼前这一步最优</text>
+<text x="668" y="404" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569">典型场景：游戏对局、机器人控制、推荐策略调优。</text>
+<text x="668" y="428" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569">它和「有标准答案」的监督学习，是两种完全不同的训练方式。</text>
+<text x="668" y="458" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#94A3B8">课上把这部分放在「知道有就行」的位置 —— 大模型时代真正吃重的是前三类。</text>
+<rect x="60" y="508" width="1120" height="44" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="620" y="536" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="700" fill="#1D4ED8" text-anchor="middle">四种范式一句话：有人给答案、没人给答案、给一点答案、只有奖惩</text>
+</svg>

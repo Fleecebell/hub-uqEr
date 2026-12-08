@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 620" width="1240" height="620" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="620" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">回归与分类：两类最基本的任务</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">区别只有一个：模型输出的东西是连续数值，还是事先定好的类别</text>
+<rect x="60" y="150" width="540" height="350" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="88" y="190" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#2563EB">回归 Regression</text>
+<rect x="88" y="206" width="200" height="32" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="188" y="227" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="middle">输出连续值</text>
+<line x1="130" y1="440" x2="560" y2="440" stroke="#E2E8F0" stroke-width="1.4"/>
+<line x1="130" y1="440" x2="130" y2="250" stroke="#E2E8F0" stroke-width="1.4"/>
+<circle cx="170" cy="400" r="5.5" fill="#2563EB"/>
+<circle cx="215" cy="372" r="5.5" fill="#2563EB"/>
+<circle cx="255" cy="380" r="5.5" fill="#2563EB"/>
+<circle cx="300" cy="326" r="5.5" fill="#2563EB"/>
+<circle cx="340" cy="336" r="5.5" fill="#2563EB"/>
+<circle cx="390" cy="288" r="5.5" fill="#2563EB"/>
+<circle cx="430" cy="296" r="5.5" fill="#2563EB"/>
+<circle cx="480" cy="250" r="5.5" fill="#2563EB"/>
+<circle cx="520" cy="258" r="5.5" fill="#2563EB"/>
+<line x1="150" y1="408" x2="545" y2="244" stroke="#1D4ED8" stroke-width="2.6" stroke-dasharray="7 5"/>
+<text x="88" y="470" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="500" fill="#475569">房价、销量、温度、评分 —— 只要是「多少」，都是回归</text>
+<text x="88" y="494" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">评估看 MAE / MSE / R²，看预测值离真实值差多远</text>
+<rect x="640" y="150" width="540" height="350" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+<text x="668" y="190" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#0D9488">分类 Classification</text>
+<rect x="668" y="206" width="200" height="32" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.2"/>
+<text x="768" y="227" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#0D9488" text-anchor="middle">输出类别</text>
+<line x1="700" y1="420" x2="1120" y2="420" stroke="#E2E8F0" stroke-width="1.4"/>
+<line x1="700" y1="420" x2="700" y2="240" stroke="#E2E8F0" stroke-width="1.4"/>
+<line x1="706" y1="400" x2="1114" y2="262" stroke="#0D9488" stroke-width="2.6"/>
+<circle cx="843.0564506366017" cy="330.5917206727382" r="5.5" fill="#0D9488"/>
+<circle cx="967.3550997551445" cy="293.2543037651192" r="5.5" fill="#0D9488"/>
+<circle cx="923.6351616365419" cy="290.4467720787675" r="5.5" fill="#0D9488"/>
+<circle cx="742.0395914143886" cy="343.36399420670926" r="5.5" fill="#0D9488"/>
+<circle cx="734.2483502079542" cy="350.42666993933113" r="5.5" fill="#0D9488"/>
+<circle cx="746.5450609583552" cy="366.8434485811009" r="5.5" fill="#0D9488"/>
+<circle cx="881.3172918741553" cy="277.0903767387134" r="5.5" fill="#0D9488"/>
+<circle cx="767.0447452368653" cy="351.95817476405114" r="5.5" fill="#0D9488"/>
+<circle cx="958.4246245141239" cy="243.75854633750834" r="5.5" fill="#0D9488"/>
+<circle cx="939.2991204746495" cy="283.28917488982177" r="5.5" fill="#0D9488"/>
+<circle cx="1090.9769401253097" cy="252.99225059113866" r="5.5" fill="#0D9488"/>
+<circle cx="1046.2180144384984" cy="253.54970264237207" r="5.5" fill="#0D9488"/>
+<circle cx="774.8169316758263" cy="355.6561505896508" r="5.5" fill="#0D9488"/>
+<circle cx="837.2230931587351" cy="292.648136943226" r="5.5" fill="#0D9488"/>
+<circle cx="788.6760243710962" cy="323.14004076061656" r="5.5" fill="#0D9488"/>
+<circle cx="962.78711819195" cy="276.8016809891789" r="5.5" fill="#0D9488"/>
+<circle cx="928.1428969696319" cy="342.6307704057298" r="5.5" fill="#E11D48"/>
+<circle cx="742.6484445871685" cy="413.96172533526436" r="5.5" fill="#E11D48"/>
+<circle cx="978.5519898090786" cy="347.46883590474056" r="5.5" fill="#E11D48"/>
+<circle cx="839.3759247431808" cy="404.0212666767354" r="5.5" fill="#E11D48"/>
+<circle cx="892.2100630208946" cy="369.00320437828304" r="5.5" fill="#E11D48"/>
+<circle cx="1021.8642029785467" cy="349.1032444280894" r="5.5" fill="#E11D48"/>
+<circle cx="812.7566740744181" cy="412.35654756093766" r="5.5" fill="#E11D48"/>
+<circle cx="919.5746714483515" cy="394.26975792099273" r="5.5" fill="#E11D48"/>
+<circle cx="997.1892099869027" cy="332.7857978096058" r="5.5" fill="#E11D48"/>
+<circle cx="1092.4664420471813" cy="290.36735600286875" r="5.5" fill="#E11D48"/>
+<circle cx="878.8866722783863" cy="400.9520813268137" r="5.5" fill="#E11D48"/>
+<circle cx="777.7541231709918" cy="419.0680090736541" r="5.5" fill="#E11D48"/>
+<circle cx="734.8987576780263" cy="444.3183715892019" r="5.5" fill="#E11D48"/>
+<circle cx="1010.536929160869" cy="345.3764186122315" r="5.5" fill="#E11D48"/>
+<circle cx="1052.6815684957376" cy="315.5649084855628" r="5.5" fill="#E11D48"/>
+<circle cx="984.2122391839905" cy="355.5609940787749" r="5.5" fill="#E11D48"/>
+<text x="1104" y="250" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="800" fill="#0D9488" text-anchor="end">正类</text>
+<text x="1104" y="416" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="800" fill="#E11D48" text-anchor="end">负类</text>
+<text x="668" y="470" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="500" fill="#475569">垃圾邮件识别、疾病诊断、文本分类 —— 只要是「是哪一类」，都是分类</text>
+<text x="668" y="494" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">评估看准确率 / 精确率 / 召回率 / F1，还要看混淆矩阵</text>
+<rect x="60" y="528" width="1120" height="62" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="620" y="568" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#1D4ED8" text-anchor="middle">后面 NLP 的六类任务，绝大多数都是分类：给一句话贴上「属于哪一类」的标签</text>
+</svg>

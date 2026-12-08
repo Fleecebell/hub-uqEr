@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 600" width="1240" height="600" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="600" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="600" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">一个 AI 项目的典型团队构成</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">六个角色串成一条链路，运营反馈再回流到产品</text>
+<rect x="44" y="150" width="172" height="176" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="44" y="150" width="172" height="6" rx="3" fill="#2563EB"/>
+<text x="130.0" y="194" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15.5" font-weight="800" fill="#2563EB" text-anchor="middle">产品经理</text>
+<text x="130.0" y="232" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">需求定义</text>
+<text x="130.0" y="258" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">优先级排序</text>
+<text x="130.0" y="284" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">用户故事</text>
+<line x1="219" y1="238" x2="237" y2="238" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="240" y="150" width="172" height="176" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="240" y="150" width="172" height="6" rx="3" fill="#0D9488"/>
+<text x="326.0" y="194" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15.5" font-weight="800" fill="#0D9488" text-anchor="middle">数据工程师</text>
+<text x="326.0" y="232" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">数据采集</text>
+<text x="326.0" y="258" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">清洗标注</text>
+<text x="326.0" y="284" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">特征工程</text>
+<line x1="415" y1="238" x2="433" y2="238" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="436" y="150" width="172" height="176" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="436" y="150" width="172" height="6" rx="3" fill="#7C3AED"/>
+<text x="522.0" y="194" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15.5" font-weight="800" fill="#7C3AED" text-anchor="middle">算法工程师</text>
+<text x="522.0" y="232" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">模型训练</text>
+<text x="522.0" y="258" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">效果评估</text>
+<text x="522.0" y="284" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">迭代优化</text>
+<line x1="611" y1="238" x2="629" y2="238" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="632" y="150" width="172" height="176" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="632" y="150" width="172" height="6" rx="3" fill="#DB2777"/>
+<text x="718.0" y="194" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15.5" font-weight="800" fill="#DB2777" text-anchor="middle">平台工程师</text>
+<text x="718.0" y="232" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">模型压缩</text>
+<text x="718.0" y="258" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">服务部署</text>
+<text x="718.0" y="284" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">性能调优</text>
+<line x1="807" y1="238" x2="825" y2="238" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="828" y="150" width="172" height="176" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="828" y="150" width="172" height="6" rx="3" fill="#F59E0B"/>
+<text x="914.0" y="194" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15.5" font-weight="800" fill="#F59E0B" text-anchor="middle">测试工程师</text>
+<text x="914.0" y="232" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">功能测试</text>
+<text x="914.0" y="258" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">压力测试</text>
+<text x="914.0" y="284" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">效果验收</text>
+<line x1="1003" y1="238" x2="1021" y2="238" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="1024" y="150" width="172" height="176" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="1024" y="150" width="172" height="6" rx="3" fill="#16A34A"/>
+<text x="1110.0" y="194" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15.5" font-weight="800" fill="#16A34A" text-anchor="middle">运营人员</text>
+<text x="1110.0" y="232" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">用户反馈</text>
+<text x="1110.0" y="258" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">效果监控</text>
+<text x="1110.0" y="284" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">持续迭代</text>
+<path d="M 1110.0 340 L 1110.0 420 L 130.0 420 L 130.0 344" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-dasharray="7 6" marker-end="url(#ahb)"/>
+<text x="620" y="410" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="600" fill="#2563EB" text-anchor="middle">运营反馈回流 → 下一轮迭代</text>
+<rect x="44" y="462" width="552" height="100" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="68" y="496" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#0F172A">小团队（创业 / 小厂）</text>
+<text y="524" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569"><tspan x="68" dy="0">算法工程师身兼多职，一个人能跑完整链路</tspan><tspan x="68" dy="19.4">迭代快、技术栈较全，但深度可能不足</tspan></text>
+<rect x="644" y="462" width="552" height="100" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="668" y="496" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#0F172A">大团队（大厂）</text>
+<text y="524" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569"><tspan x="668" dy="0">分工更细，专注某个模块；流程与基础设施完善</tspan><tspan x="668" dy="19.4">资源充足，但推进节奏慢、视野可能变窄</tspan></text>
+</svg>

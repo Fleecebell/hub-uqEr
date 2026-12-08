@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 720" width="1240" height="720" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="720" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">MLM：把句子挖个空，让模型用两边的词去猜</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">双向是这么来的 —— 不是架构上特殊，是预训练任务逼出来的</text>
+<rect x="60" y="148" width="132" height="58" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="126.0" y="184" font-family="None" font-size="17" font-weight="800" fill="#0F172A" text-anchor="middle">我</text>
+<rect x="208" y="148" width="132" height="58" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="274.0" y="184" font-family="None" font-size="17" font-weight="800" fill="#0F172A" text-anchor="middle">喜欢</text>
+<rect x="356" y="148" width="132" height="58" rx="14" fill="#FFF1F2" stroke="#E11D48" stroke-width="2"/>
+<text x="422.0" y="184" font-family="'Cascadia Mono','Consolas',monospace" font-size="17" font-weight="800" fill="#E11D48" text-anchor="middle">[MASK]</text>
+<rect x="504" y="148" width="132" height="58" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="570.0" y="184" font-family="None" font-size="17" font-weight="800" fill="#0F172A" text-anchor="middle">苹果</text>
+<text x="60" y="232" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#94A3B8">输入（随机挖掉 15% 的 token）</text>
+<path d="M 422 148 L 422 108 L 735 108 L 735 140" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#ah)"/>
+<rect x="660" y="148" width="150" height="58" rx="14" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.6"/>
+<text x="735" y="184" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#7C3AED" text-anchor="middle">预测 = 吃</text>
+<text x="60" y="300" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#0F172A">15% 被选中的 token，再按下面的比例处理</text>
+<rect x="60" y="318" width="892" height="44" rx="8" fill="#7C3AED" stroke="#7C3AED" stroke-width="0"/>
+<text x="78" y="346" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">80% → 替换成 [MASK]</text>
+<rect x="956" y="318" width="108" height="44" rx="8" fill="#F59E0B" stroke="#F59E0B" stroke-width="0"/>
+<rect x="1068" y="318" width="108" height="44" rx="8" fill="#0D9488" stroke="#0D9488" stroke-width="0"/>
+<text x="956" y="386" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="400" fill="#94A3B8">↑ 这两个小段合计 20%</text>
+<text x="60" y="412" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">10% 换成随机词 + 10% 原样保留，是为了防止模型「只学会认 [MASK] 这个符号」，逼它连没被遮的词也一起编码。</text>
+<text x="60" y="452" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#0F172A">为什么双向更强：同一句话，两种看的方式</text>
+<text x="60" y="504" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="800" fill="#E11D48">GPT（单向）</text>
+<rect x="250" y="470" width="100" height="40" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="300" y="497" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600" fill="#0F172A" text-anchor="middle">我</text>
+<rect x="368" y="470" width="100" height="40" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="418" y="497" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600" fill="#0F172A" text-anchor="middle">喜欢</text>
+<rect x="486" y="470" width="100" height="40" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="536" y="497" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600" fill="#0F172A" text-anchor="middle">___</text>
+<rect x="604" y="470" width="100" height="40" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="654" y="497" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600" fill="#0F172A" text-anchor="middle">苹果</text>
+<text x="740" y="497" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#E11D48">→  →  →    只能看左边</text>
+<text x="60" y="536" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#94A3B8">预训练目标：续写下一个词，右侧的信息绝对不能看</text>
+<text x="60" y="588" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="800" fill="#7C3AED">BERT（双向）</text>
+<rect x="250" y="554" width="100" height="40" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="300" y="581" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600" fill="#0F172A" text-anchor="middle">我</text>
+<rect x="368" y="554" width="100" height="40" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="418" y="581" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600" fill="#0F172A" text-anchor="middle">喜欢</text>
+<rect x="486" y="554" width="100" height="40" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="536" y="581" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600" fill="#0F172A" text-anchor="middle">___</text>
+<rect x="604" y="554" width="100" height="40" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="654" y="581" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600" fill="#0F172A" text-anchor="middle">苹果</text>
+<text x="740" y="581" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#7C3AED">←  ←→  →    左右都看</text>
+<text x="60" y="620" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#94A3B8">预训练目标：填空，左右任意取用 —— 这才让「理解」成立</text>
+<rect x="60" y="646" width="1120" height="50" rx="8" fill="#EEF4FF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="84" y="678" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#1D4ED8">双向的代价：不能直接做生成。词往后一写，右边界就变了 —— 所以 BERT 擅长理解，GPT 擅长写作。</text>
+</svg>

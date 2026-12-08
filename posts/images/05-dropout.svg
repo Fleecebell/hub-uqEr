@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 660" width="1240" height="660" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="660" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">Dropout：训练时随机让人闭嘴</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">强迫网络不依赖某几个特定神经元，学到更分散、更鲁棒的表示</text>
+<text x="110" y="168" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#2563EB">训练时（p = 0.5）</text>
+<circle cx="110" cy="210" r="18" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="110" y="215" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#2563EB" text-anchor="middle">h</text>
+<circle cx="172" cy="210" r="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="172" y="216" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#94A3B8" text-anchor="middle">✕</text>
+<circle cx="234" cy="210" r="18" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="234" y="215" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#2563EB" text-anchor="middle">h</text>
+<circle cx="296" cy="210" r="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="296" y="216" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#94A3B8" text-anchor="middle">✕</text>
+<circle cx="110" cy="272" r="18" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="110" y="277" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#2563EB" text-anchor="middle">h</text>
+<circle cx="172" cy="272" r="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="172" y="278" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#94A3B8" text-anchor="middle">✕</text>
+<circle cx="234" cy="272" r="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="234" y="278" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#94A3B8" text-anchor="middle">✕</text>
+<circle cx="296" cy="272" r="18" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="296" y="277" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#2563EB" text-anchor="middle">h</text>
+<text x="110" y="358" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">随机 50% 被置 0，剩下的放大 1/(1−p)</text>
+<text x="660" y="168" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#16A34A">推理时（model.eval()）</text>
+<circle cx="660" cy="210" r="18" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="660" y="215" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#2563EB" text-anchor="middle">h</text>
+<circle cx="722" cy="210" r="18" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="722" y="215" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#2563EB" text-anchor="middle">h</text>
+<circle cx="784" cy="210" r="18" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="784" y="215" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#2563EB" text-anchor="middle">h</text>
+<circle cx="846" cy="210" r="18" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="846" y="215" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#2563EB" text-anchor="middle">h</text>
+<circle cx="660" cy="272" r="18" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="660" y="277" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#2563EB" text-anchor="middle">h</text>
+<circle cx="722" cy="272" r="18" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="722" y="277" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#2563EB" text-anchor="middle">h</text>
+<circle cx="784" cy="272" r="18" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="784" y="277" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#2563EB" text-anchor="middle">h</text>
+<circle cx="846" cy="272" r="18" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="846" y="277" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#2563EB" text-anchor="middle">h</text>
+<text x="660" y="358" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">全部节点参与，什么都不屏蔽</text>
+<rect x="80" y="400" width="480" height="96" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="104" y="432" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="14" font-weight="700" fill="#1D4ED8">训练：y = x · mask / (1−p)</text>
+<text x="104" y="462" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#475569">mask ~ Bernoulli(1−p)</text>
+<text x="104" y="484" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="400" fill="#94A3B8">PyTorch 默认就是 inverted dropout：训练时放大，推理时不动</text>
+<rect x="600" y="400" width="560" height="96" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.2"/>
+<text x="624" y="432" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="14" font-weight="800" fill="#0D9488">推理：y = x</text>
+<text x="624" y="462" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">所以预测前忘了 model.eval() 会不稳定——</text>
+<text x="624" y="484" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">每次推理都随机屏蔽一批，同一句话两次结果不一样。</text>
+<rect x="80" y="524" width="348" height="72" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="80" y="524" width="5" height="72" rx="3" fill="#0D9488" stroke="#0D9488" stroke-width="0"/>
+<text x="102" y="552" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="14" font-weight="800" fill="#0D9488">p = 0.1 ~ 0.2</text>
+<text x="102" y="578" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">Embedding 后（信息本来就稀疏）</text>
+<rect x="452" y="524" width="348" height="72" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="452" y="524" width="5" height="72" rx="3" fill="#F59E0B" stroke="#F59E0B" stroke-width="0"/>
+<text x="474" y="552" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="14" font-weight="800" fill="#F59E0B">p = 0.3 ~ 0.5</text>
+<text x="474" y="578" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">全连接层前（最常用）</text>
+<rect x="824" y="524" width="348" height="72" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="824" y="524" width="5" height="72" rx="3" fill="#E11D48" stroke="#E11D48" stroke-width="0"/>
+<text x="846" y="552" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="14" font-weight="800" fill="#E11D48">p &gt; 0.5</text>
+<text x="846" y="578" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">一般不用，信息损失过多</text>
+<text x="60" y="632" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#475569">本课模型用的是 p=0.3，放在 LayerNorm 之后、Linear 之前——就是上面「全连接层前」那一档。</text>
+</svg>

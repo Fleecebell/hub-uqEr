@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1200" height="630" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1200" height="630" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<circle cx="1060" cy="110" r="200" fill="#DBEAFE" opacity="0.45"/>
+<circle cx="130" cy="580" r="160" fill="#CCFBF1" opacity="0.35"/>
+<text x="80" y="132" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="600" fill="#2563EB" letter-spacing="2">AI 大模型与 Agent 学习记录</text>
+<text x="80" y="222" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="58" font-weight="800" fill="#0F172A">机器学习基本介绍</text>
+<text x="80" y="292" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="30" font-weight="500" fill="#475569">从「用数据拟合一个函数」</text>
+<text x="80" y="336" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="30" font-weight="500" fill="#475569">到神经网络与评估指标</text>
+<line x1="80" y1="452" x2="1020" y2="452" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="80" cy="452" r="13" fill="#2563EB"/>
+<circle cx="80" cy="452" r="5" fill="#FFFFFF"/>
+<text x="80" y="496" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="700" fill="#0F172A">ML 是什么</text>
+<text x="80" y="522" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="500" fill="#94A3B8">数据 → 模型</text>
+<circle cx="393" cy="452" r="13" fill="#0D9488"/>
+<circle cx="393" cy="452" r="5" fill="#FFFFFF"/>
+<text x="393" y="496" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="middle">四种范式</text>
+<text x="393" y="522" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="500" fill="#94A3B8" text-anchor="middle">标签从哪来</text>
+<circle cx="707" cy="452" r="13" fill="#7C3AED"/>
+<circle cx="707" cy="452" r="5" fill="#FFFFFF"/>
+<text x="707" y="496" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="middle">任务与模型</text>
+<text x="707" y="522" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="500" fill="#94A3B8" text-anchor="middle">回归 · 分类 · 聚类</text>
+<circle cx="1020" cy="452" r="13" fill="#F59E0B"/>
+<circle cx="1020" cy="452" r="5" fill="#FFFFFF"/>
+<text x="1020" y="496" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="end">评估指标</text>
+<text x="1020" y="522" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="500" fill="#94A3B8" text-anchor="end">混淆矩阵 · F1</text>
+</svg>

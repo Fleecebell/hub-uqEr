@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 690" width="1240" height="690" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="690" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">网络结构：输入层 → 隐藏层 → 输出层</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">每一层都是「全连接 + 激活」，区别只在最后一层换成 Softmax 输出概率</text>
+<text x="56" y="138" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">细线 = 全连接：每个输出节点都连到上一层的所有节点</text>
+<line x1="215" y1="326.0" x2="455" y2="272.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="215" y1="326.0" x2="455" y2="326.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="215" y1="326.0" x2="455" y2="380.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="215" y1="326.0" x2="455" y2="434.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="215" y1="326.0" x2="455" y2="488.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="215" y1="380.0" x2="455" y2="272.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="215" y1="380.0" x2="455" y2="326.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="215" y1="380.0" x2="455" y2="380.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="215" y1="380.0" x2="455" y2="434.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="215" y1="380.0" x2="455" y2="488.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="215" y1="434.0" x2="455" y2="272.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="215" y1="434.0" x2="455" y2="326.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="215" y1="434.0" x2="455" y2="380.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="215" y1="434.0" x2="455" y2="434.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="215" y1="434.0" x2="455" y2="488.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="485" y1="272.0" x2="725" y2="299.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="485" y1="272.0" x2="725" y2="353.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="485" y1="272.0" x2="725" y2="407.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="485" y1="272.0" x2="725" y2="461.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="485" y1="326.0" x2="725" y2="299.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="485" y1="326.0" x2="725" y2="353.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="485" y1="326.0" x2="725" y2="407.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="485" y1="326.0" x2="725" y2="461.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="485" y1="380.0" x2="725" y2="299.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="485" y1="380.0" x2="725" y2="353.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="485" y1="380.0" x2="725" y2="407.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="485" y1="380.0" x2="725" y2="461.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="485" y1="434.0" x2="725" y2="299.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="485" y1="434.0" x2="725" y2="353.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="485" y1="434.0" x2="725" y2="407.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="485" y1="434.0" x2="725" y2="461.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="485" y1="488.0" x2="725" y2="299.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="485" y1="488.0" x2="725" y2="353.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="485" y1="488.0" x2="725" y2="407.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="485" y1="488.0" x2="725" y2="461.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="755" y1="299.0" x2="995" y2="353.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="755" y1="299.0" x2="995" y2="407.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="755" y1="353.0" x2="995" y2="353.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="755" y1="353.0" x2="995" y2="407.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="755" y1="407.0" x2="995" y2="353.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="755" y1="407.0" x2="995" y2="407.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="755" y1="461.0" x2="995" y2="353.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<line x1="755" y1="461.0" x2="995" y2="407.0" stroke="#CBD5E1" stroke-width="0.9" opacity="0.7"/>
+<circle cx="200" cy="326.0" r="15" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2.2"/>
+<circle cx="200" cy="380.0" r="15" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2.2"/>
+<circle cx="200" cy="434.0" r="15" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2.2"/>
+<text x="200" y="536" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15.5" font-weight="800" fill="#0F172A" text-anchor="middle">输入层 x</text>
+<text x="200" y="560" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="600" fill="#94A3B8" text-anchor="middle">n 个特征</text>
+<circle cx="470" cy="272.0" r="15" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.2"/>
+<circle cx="470" cy="326.0" r="15" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.2"/>
+<circle cx="470" cy="380.0" r="15" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.2"/>
+<circle cx="470" cy="434.0" r="15" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.2"/>
+<circle cx="470" cy="488.0" r="15" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.2"/>
+<text x="470" y="536" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15.5" font-weight="800" fill="#0F172A" text-anchor="middle">隐藏层 1</text>
+<text x="470" y="560" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="600" fill="#2563EB" text-anchor="middle">全连接 + ReLU</text>
+<circle cx="740" cy="299.0" r="15" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.2"/>
+<circle cx="740" cy="353.0" r="15" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.2"/>
+<circle cx="740" cy="407.0" r="15" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.2"/>
+<circle cx="740" cy="461.0" r="15" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.2"/>
+<text x="740" y="536" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15.5" font-weight="800" fill="#0F172A" text-anchor="middle">隐藏层 2</text>
+<text x="740" y="560" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="600" fill="#2563EB" text-anchor="middle">全连接 + ReLU</text>
+<circle cx="1010" cy="353.0" r="15" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.2"/>
+<circle cx="1010" cy="407.0" r="15" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.2"/>
+<text x="1010" y="536" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15.5" font-weight="800" fill="#0F172A" text-anchor="middle">输出层</text>
+<text x="1010" y="560" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="600" fill="#7C3AED" text-anchor="middle">全连接 + Softmax</text>
+<rect x="56" y="596" width="552" height="58" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="80" y="631" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="700" fill="#0F172A">参数量：n→m 的全连接层 = n×m + m</text>
+<rect x="632" y="596" width="552" height="58" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="656" y="631" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#475569">深度 vs 宽度：更深学更抽象的特征，实践中深度更重要</text>
+</svg>

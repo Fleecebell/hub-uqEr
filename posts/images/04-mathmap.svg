@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 620" width="1240" height="620" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="620" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">数学基础：每个零件，后面都有一个明确的位置</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">没有一个是背景知识——它们连成一条链，缺一环后面就接不上</text>
+<rect x="56" y="148" width="178" height="196" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="56" y="148" width="178" height="6" rx="3" fill="#2563EB" stroke="#2563EB" stroke-width="0"/>
+<text x="72" y="192" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16.5" font-weight="800" fill="#2563EB">向量与矩阵</text>
+<text x="72" y="224" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="600" fill="#475569">x: (n,)  W: (m, n)</text>
+<line x1="72" y1="248" x2="218" y2="248" stroke="#E2E8F0" stroke-width="1"/>
+<text y="276" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="72" dy="0">全连接层的输入输出</tspan><tspan x="72" dy="19.4">都靠形状对齐</tspan></text>
+<rect x="248" y="148" width="178" height="196" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="248" y="148" width="178" height="6" rx="3" fill="#0D9488" stroke="#0D9488" stroke-width="0"/>
+<text x="264" y="192" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16.5" font-weight="800" fill="#0D9488">内积</text>
+<text x="264" y="224" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="600" fill="#475569">a · b = Σ aᵢbᵢ</text>
+<line x1="264" y1="248" x2="410" y2="248" stroke="#E2E8F0" stroke-width="1"/>
+<text y="276" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="264" dy="0">算相似度：两个向量</tspan><tspan x="264" dy="19.4">像不像</tspan></text>
+<rect x="440" y="148" width="178" height="196" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="440" y="148" width="178" height="6" rx="3" fill="#7C3AED" stroke="#7C3AED" stroke-width="0"/>
+<text x="456" y="192" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16.5" font-weight="800" fill="#7C3AED">矩阵乘法</text>
+<text x="456" y="224" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="600" fill="#475569">(m×n) × (n×p) = (m×p)</text>
+<line x1="456" y1="248" x2="602" y2="248" stroke="#E2E8F0" stroke-width="1"/>
+<text y="276" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="456" dy="0">y = Wx 的运算本体</tspan><tspan x="456" dy="19.4">= 批量做内积</tspan></text>
+<rect x="632" y="148" width="178" height="196" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="632" y="148" width="178" height="6" rx="3" fill="#F59E0B" stroke="#F59E0B" stroke-width="0"/>
+<text x="648" y="192" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16.5" font-weight="800" fill="#F59E0B">导数</text>
+<text x="648" y="224" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="600" fill="#475569">f'(x) = Δy / Δx</text>
+<line x1="648" y1="248" x2="794" y2="248" stroke="#E2E8F0" stroke-width="1"/>
+<text y="276" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="648" dy="0">判断往哪边调</tspan><tspan x="648" dy="19.4">符号决定方向</tspan></text>
+<rect x="824" y="148" width="178" height="196" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="824" y="148" width="178" height="6" rx="3" fill="#E11D48" stroke="#E11D48" stroke-width="0"/>
+<text x="840" y="192" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16.5" font-weight="800" fill="#E11D48">链式法则</text>
+<text x="840" y="224" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="600" fill="#475569">dy/dx = (dy/du)(du/dx)</text>
+<line x1="840" y1="248" x2="986" y2="248" stroke="#E2E8F0" stroke-width="1"/>
+<text y="276" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="840" dy="0">逐层相乘</tspan><tspan x="840" dy="19.4">反向传播的全部数学</tspan></text>
+<rect x="1016" y="148" width="178" height="196" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="1016" y="148" width="178" height="6" rx="3" fill="#DB2777" stroke="#DB2777" stroke-width="0"/>
+<text x="1032" y="192" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16.5" font-weight="800" fill="#DB2777">梯度</text>
+<text x="1032" y="224" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11.5" font-weight="600" fill="#475569">∇f = [ ∂f/∂xᵢ ]</text>
+<line x1="1032" y1="248" x2="1178" y2="248" stroke="#E2E8F0" stroke-width="1"/>
+<text y="276" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="1032" dy="0">所有偏导组成一个向量</tspan><tspan x="1032" dy="19.4">负梯度 = 下降最快</tspan></text>
+<text x="56" y="402" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0F172A">它们连成一条链：</text>
+<rect x="250" y="376" width="210" height="62" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="355.0" y="404" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#2563EB" text-anchor="middle">导数</text>
+<text x="355.0" y="426" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8" text-anchor="middle">往哪边调</text>
+<line x1="464" y1="407" x2="486" y2="407" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="490" y="376" width="210" height="62" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="595.0" y="404" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0D9488" text-anchor="middle">链式法则</text>
+<text x="595.0" y="426" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8" text-anchor="middle">每层各算一份</text>
+<line x1="704" y1="407" x2="726" y2="407" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="730" y="376" width="210" height="62" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="835.0" y="404" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#7C3AED" text-anchor="middle">梯度</text>
+<text x="835.0" y="426" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8" text-anchor="middle">所有偏导的向量</text>
+<line x1="944" y1="407" x2="966" y2="407" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="970" y="376" width="210" height="62" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="1075.0" y="404" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#E11D48" text-anchor="middle">反向传播</text>
+<text x="1075.0" y="426" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8" text-anchor="middle">从后往前套用</text>
+<text x="56" y="512" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="600" fill="#0F172A">如果只记一句：导数告诉你往哪边调，链式法则让每一层都能算出自己那一份。</text>
+<text x="56" y="542" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="400" fill="#94A3B8">矩阵和向量不是背景知识——全连接层 y = Wx 就是一次矩阵乘法。</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 580" width="1240" height="580" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="580" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">场景 1：预测房价 —— 机器是怎么「找规律」的</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">它做的事很朴素：在散点里找一条最贴合所有点的直线</text>
+<line x1="150" y1="500" x2="790" y2="500" stroke="#E2E8F0" stroke-width="1.6"/>
+<line x1="150" y1="500" x2="150" y2="170" stroke="#E2E8F0" stroke-width="1.6"/>
+<text x="470.0" y="534" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="700" fill="#475569" text-anchor="middle">房屋面积 x</text>
+<text x="80" y="335.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="700" fill="#475569" text-anchor="middle">房价 y</text>
+<circle cx="250" cy="440" r="6" fill="#2563EB"/>
+<circle cx="295" cy="402" r="6" fill="#2563EB"/>
+<circle cx="330" cy="420" r="6" fill="#2563EB"/>
+<circle cx="380" cy="344" r="6" fill="#2563EB"/>
+<circle cx="420" cy="352" r="6" fill="#2563EB"/>
+<circle cx="470" cy="300" r="6" fill="#2563EB"/>
+<circle cx="505" cy="316" r="6" fill="#2563EB"/>
+<circle cx="560" cy="262" r="6" fill="#2563EB"/>
+<circle cx="610" cy="278" r="6" fill="#2563EB"/>
+<circle cx="660" cy="226" r="6" fill="#2563EB"/>
+<circle cx="705" cy="238" r="6" fill="#2563EB"/>
+<circle cx="740" cy="190" r="6" fill="#2563EB"/>
+<line x1="215" y1="452" x2="755" y2="176" stroke="#E11D48" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="430" y="268" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#E11D48">拟合出的直线  ŷ = w·x + b</text>
+<text x="752" y="168" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#94A3B8" text-anchor="end">残差 = 观测值 − 预测值</text>
+<line x1="380" y1="344" x2="380" y2="367.6666666666667" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="3 3"/>
+<line x1="610" y1="278" x2="610" y2="250.11111111111111" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="3 3"/>
+<rect x="830" y="176" width="350" height="330" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8"/>
+<text x="858" y="216" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#7C3AED">「训练」到底在干什么</text>
+<text y="252" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="500" fill="#475569"><tspan x="858" dy="0">第一步：猜一组参数 (w, b)</tspan><tspan x="858" dy="24.3">第二步：算预测值与真实值的差</tspan><tspan x="858" dy="24.3">第三步：往误差变小的方向调一点</tspan><tspan x="858" dy="24.3">第四步：重复很多轮</tspan></text>
+<line x1="858" y1="378" x2="1152" y2="378" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="858" y="408" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">这套流程叫「梯度下降」</text>
+<text x="858" y="436" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569">它不只在回归里用 —— 深度学习训练神经网络，</text>
+<text x="858" y="458" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569">用的还是同一套思路，只是参数多了几亿个。</text>
+<rect x="858" y="474" width="294" height="20" rx="6" fill="#F5F3FF" stroke="#7C3AED" stroke-width="0"/>
+<rect x="60" y="528" width="1120" height="44" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="620" y="556" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="700" fill="#1D4ED8" text-anchor="middle">预测连续数值 = 回归；后面几节讲的分类，只是把这条直线换成了决策边界</text>
+</svg>
