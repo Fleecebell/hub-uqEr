@@ -1,0 +1,128 @@
+{
+  "method": "biencoder_cosine_tr",
+  "argv": [
+    "biencoder.py",
+    "--tag",
+    "tr"
+  ],
+  "args": {
+    "bert_path": "/root/autodl-tmp/week8/week8/models/bert-base-chinese",
+    "data_dir": "/root/autodl-tmp/week8/week8/data/afqmc",
+    "loss": "cosine",
+    "pool": "mean",
+    "num_hidden_layers": null,
+    "epochs": 8,
+    "batch_size": 32,
+    "max_length": 64,
+    "lr": 2e-05,
+    "head_lr_mult": 5.0,
+    "warmup_ratio": 0.1,
+    "grad_accum": 1,
+    "margin": 0.3,
+    "balance_train": 0,
+    "tag": "tr",
+    "seed": 42,
+    "log_every": 50
+  },
+  "env": {
+    "python": "3.10.8",
+    "platform": "Linux-5.15.0-94-generic-x86_64-with-glibc2.35",
+    "time": "2026-12-03 10:13:31",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4090 D",
+    "transformers": "5.20.2"
+  },
+  "params": 102267648,
+  "log_every": 50,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.306947,
+      "epoch_time_s": 108.9,
+      "val_acc": 0.702502,
+      "val_f1_weighted": 0.701172,
+      "val_f1_pos": 0.512528,
+      "threshold": 0.9,
+      "lr": 1.9443437742687032e-05
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.256485,
+      "epoch_time_s": 108.6,
+      "val_acc": 0.720111,
+      "val_f1_weighted": 0.718042,
+      "val_f1_pos": 0.53681,
+      "threshold": 0.9,
+      "lr": 1.6665803779446027e-05
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.225212,
+      "epoch_time_s": 107.9,
+      "val_acc": 0.723123,
+      "val_f1_weighted": 0.722632,
+      "val_f1_pos": 0.550583,
+      "threshold": 0.91,
+      "lr": 1.3888169816205024e-05
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.200018,
+      "epoch_time_s": 106.7,
+      "val_acc": 0.724977,
+      "val_f1_weighted": 0.729977,
+      "val_f1_pos": 0.588847,
+      "threshold": 0.87,
+      "lr": 1.111053585296402e-05
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.181041,
+      "epoch_time_s": 107.5,
+      "val_acc": 0.727294,
+      "val_f1_weighted": 0.731618,
+      "val_f1_pos": 0.587741,
+      "threshold": 0.86,
+      "lr": 8.332901889723014e-06
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.164789,
+      "epoch_time_s": 108.9,
+      "val_acc": 0.727757,
+      "val_f1_weighted": 0.730823,
+      "val_f1_pos": 0.579907,
+      "threshold": 0.87,
+      "lr": 5.55526792648201e-06
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.152624,
+      "epoch_time_s": 109.2,
+      "val_acc": 0.727525,
+      "val_f1_weighted": 0.727013,
+      "val_f1_pos": 0.557562,
+      "threshold": 0.91,
+      "lr": 2.777633963241005e-06
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.145176,
+      "epoch_time_s": 105.7,
+      "val_acc": 0.726599,
+      "val_f1_weighted": 0.729236,
+      "val_f1_pos": 0.575234,
+      "threshold": 0.87,
+      "lr": 0.0
+    }
+  ],
+  "total_elapsed_s": 867.0,
+  "finished": true,
+  "train_elapsed_s": 863.4,
+  "best_epoch": 5,
+  "best_val_f1": 0.7316,
+  "threshold": 0.86,
+  "ckpt": "/root/autodl-tmp/week8/week8/outputs/checkpoints/biencoder_cosine_tr_best.pt",
+  "peak_gpu_mb": 3663.4
+}

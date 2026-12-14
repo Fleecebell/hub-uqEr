@@ -1,0 +1,70 @@
+{
+  "run_args": {
+    "bi_ckpt": "outputs/checkpoints/biencoder_cosine_tr_best.pt",
+    "cross_ckpt": "outputs/checkpoints/crossencoder_tr_best.pt",
+    "data_path": "/root/autodl-tmp/week8/week8/data/afqmc/validation.jsonl",
+    "bert_path": "/root/autodl-tmp/week8/week8/models/bert-base-chinese",
+    "target_recall": 0.95,
+    "bi_step": 5,
+    "bi_max_candidate": 100,
+    "cross_step": 5,
+    "cross_max_top": 100,
+    "bi_max_len": 64,
+    "cross_max_len": 128,
+    "out_dir": "./outputs/pipeline_output"
+  },
+  "bi_result": {
+    "avg_curve": {
+      "1": 0.1031,
+      "5": 0.2862,
+      "10": 0.3886,
+      "15": 0.4596,
+      "20": 0.5045,
+      "25": 0.5321,
+      "30": 0.5568,
+      "35": 0.583,
+      "40": 0.5949,
+      "45": 0.6151,
+      "50": 0.6278,
+      "55": 0.6405,
+      "60": 0.657,
+      "65": 0.6712,
+      "70": 0.6779,
+      "75": 0.6928,
+      "80": 0.7055,
+      "85": 0.7115,
+      "90": 0.7167,
+      "95": 0.722,
+      "100": 0.7294
+    },
+    "global_min_n": 100,
+    "recall": 0.0
+  },
+  "cross_result": {
+    "avg_curve": {
+      "1": 0.2436,
+      "5": 0.4692,
+      "10": 0.4796,
+      "15": 0.4597,
+      "20": 0.4288,
+      "25": 0.4072,
+      "30": 0.3914,
+      "35": 0.3676,
+      "40": 0.3333,
+      "45": 0.3155,
+      "50": 0.2854,
+      "55": 0.2671,
+      "60": 0.2432,
+      "65": 0.2092,
+      "70": 0.175,
+      "75": 0.1578,
+      "80": 0.1168,
+      "85": 0.0787,
+      "90": 0.0596,
+      "95": 0.0449,
+      "100": 0.0269
+    },
+    "global_min_k": 100,
+    "recall": 0.0
+  }
+}

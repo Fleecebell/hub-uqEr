@@ -1,0 +1,126 @@
+{
+  "method": "crossencoder_tr",
+  "argv": [
+    "crossencoder.py",
+    "--tag",
+    "tr"
+  ],
+  "args": {
+    "bert_path": "/root/autodl-tmp/week8/week8/models/bert-base-chinese",
+    "data_dir": "/root/autodl-tmp/week8/week8/data/afqmc",
+    "num_hidden_layers": null,
+    "epochs": 8,
+    "batch_size": 32,
+    "max_length": 128,
+    "lr": 2e-05,
+    "head_lr_mult": 5.0,
+    "warmup_ratio": 0.1,
+    "grad_accum": 1,
+    "balance_train": 0,
+    "tag": "tr",
+    "select_metric": "weighted_f1",
+    "seed": 42,
+    "log_every": 50
+  },
+  "env": {
+    "python": "3.10.8",
+    "platform": "Linux-5.15.0-94-generic-x86_64-with-glibc2.35",
+    "time": "2026-12-03 10:27:25",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4090 D",
+    "transformers": "5.20.2"
+  },
+  "params": 102269186,
+  "log_every": 50,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.65802,
+      "epoch_time_s": 94.5,
+      "val_acc": 0.63114,
+      "val_f1_weighted": 0.641673,
+      "val_f1_pos": 0.589479,
+      "train_acc": 0.596988,
+      "lr": 1.9443437742687032e-05
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.553293,
+      "epoch_time_s": 95.2,
+      "val_acc": 0.717099,
+      "val_f1_weighted": 0.725447,
+      "val_f1_pos": 0.60447,
+      "train_acc": 0.693919,
+      "lr": 1.6665803779446027e-05
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.453817,
+      "epoch_time_s": 94.9,
+      "val_acc": 0.705978,
+      "val_f1_weighted": 0.71686,
+      "val_f1_pos": 0.62333,
+      "train_acc": 0.7665,
+      "lr": 1.3888169816205024e-05
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.358988,
+      "epoch_time_s": 94.7,
+      "val_acc": 0.708526,
+      "val_f1_weighted": 0.7184,
+      "val_f1_pos": 0.607855,
+      "train_acc": 0.828392,
+      "lr": 1.111053585296402e-05
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.273201,
+      "epoch_time_s": 95.1,
+      "val_acc": 0.732391,
+      "val_f1_weighted": 0.735844,
+      "val_f1_pos": 0.589989,
+      "train_acc": 0.875284,
+      "lr": 8.332901889723014e-06
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.206158,
+      "epoch_time_s": 94.6,
+      "val_acc": 0.731696,
+      "val_f1_weighted": 0.734514,
+      "val_f1_pos": 0.584648,
+      "train_acc": 0.911982,
+      "lr": 5.55526792648201e-06
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.157394,
+      "epoch_time_s": 94.4,
+      "val_acc": 0.733318,
+      "val_f1_weighted": 0.733069,
+      "val_f1_pos": 0.568429,
+      "train_acc": 0.935836,
+      "lr": 2.777633963241005e-06
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.127172,
+      "epoch_time_s": 95.7,
+      "val_acc": 0.736562,
+      "val_f1_weighted": 0.73434,
+      "val_f1_pos": 0.562524,
+      "train_acc": 0.950865,
+      "lr": 0.0
+    }
+  ],
+  "total_elapsed_s": 769.7,
+  "finished": true,
+  "train_elapsed_s": 759.1,
+  "best_epoch": 5,
+  "best_select_metric": "weighted_f1",
+  "best_value": 0.7358,
+  "ckpt": "/root/autodl-tmp/week8/week8/outputs/checkpoints/crossencoder_tr_best.pt",
+  "peak_gpu_mb": 3734.5
+}
