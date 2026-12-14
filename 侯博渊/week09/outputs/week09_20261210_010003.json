@@ -1,0 +1,704 @@
+{
+  "meta": {
+    "time": "2026-12-10 01:00:03",
+    "n": 13
+  },
+  "summary": {
+    "total": 13,
+    "passed": 12,
+    "by_level": {
+      "L1": {
+        "name": "L1 单工具·参数正确",
+        "n": 5,
+        "passed": 5,
+        "pass_rate": 1.0
+      },
+      "L2": {
+        "name": "L2 多步·编排",
+        "n": 2,
+        "passed": 2,
+        "pass_rate": 1.0
+      },
+      "L3": {
+        "name": "L3 失败·恢复",
+        "n": 4,
+        "passed": 3,
+        "pass_rate": 0.75
+      },
+      "L4": {
+        "name": "L4 边界·拒答",
+        "n": 2,
+        "passed": 2,
+        "pass_rate": 1.0
+      }
+    },
+    "base_score": 1.0,
+    "reliability_score": 0.875,
+    "tool_selection_rate": 0.9231,
+    "args_exact_rate": 1.0,
+    "avg_steps": 0.92,
+    "avg_groundedness": 1.0,
+    "grounded_cases": 8,
+    "cases_with_fabrication": 0
+  },
+  "results": [
+    {
+      "id": "H1-01",
+      "level": "L1",
+      "tag": "tool",
+      "question": "帮我算一下 (1478.93*100+38)/7.15 等于多少？",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 1,
+      "contains_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "groundedness": 1.0,
+      "grounded_scored": true,
+      "fabricated": [],
+      "actual_tools": [
+        "calc"
+      ],
+      "answer_excerpt": "(1478.93 × 100 + 38) ÷ 7.15 = **20689.6503496504**\n\n如果需要保留几位小数，告诉我位数即可。",
+      "trajectory": {
+        "question": "帮我算一下 (1478.93*100+38)/7.15 等于多少？",
+        "mode": "function_call",
+        "steps": [
+          {
+            "step": 1,
+            "thought": "",
+            "tool": "calc",
+            "args": {
+              "expression": "(1478.93*100+38)/7.15"
+            },
+            "observation": "【计算】(1478.93*100+38)/7.15 = 20689.6503496504\n结果 20689.6503496504（已去掉浮点噪声，最多保留 10 位小数）\n来源：本地计算（Python，未联网） · 时间：2026-12-10 00:59\n这个数就是最终结果，直接引用；不要四舍五入后再加千分位逗号。",
+            "ok": true,
+            "error_type": null,
+            "latency_ms": 0,
+            "tokens": {
+              "prompt": 1098,
+              "completion": 53
+            }
+          }
+        ],
+        "final_answer": "(1478.93 × 100 + 38) ÷ 7.15 = **20689.6503496504**\n\n如果需要保留几位小数，告诉我位数即可。",
+        "total_ms": 5386,
+        "total_tokens": {
+          "prompt": 1258,
+          "completion": 37
+        },
+        "step_count": 1,
+        "error_count": 0
+      }
+    },
+    {
+      "id": "H1-02",
+      "level": "L1",
+      "tag": "tool",
+      "question": "1 米等于多少英尺？",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 1,
+      "contains_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "groundedness": 1.0,
+      "grounded_scored": true,
+      "fabricated": [],
+      "actual_tools": [
+        "unit_convert"
+      ],
+      "answer_excerpt": "1 米 = **3.28084 英尺**（精确值，按 1 ft = 0.3048 m 的定义换算）。",
+      "trajectory": {
+        "question": "1 米等于多少英尺？",
+        "mode": "function_call",
+        "steps": [
+          {
+            "step": 1,
+            "thought": "",
+            "tool": "unit_convert",
+            "args": {
+              "value": 1,
+              "from_unit": "m",
+              "to_unit": "ft"
+            },
+            "observation": "【单位换算】1 m = 3.28084 ft\n1 m = 3.28084 ft | 按国际单位制定义换算\n来源：本地换算（未联网，按国际单位制定义） · 时间：2026-12-10 00:59\n定义：1 in = 25.4 mm；1 ft = 0.3048 m；1 yd = 0.9144 m；1 mi = 1609.344 m。结果最多保留 6 位小数；直接引用这个数，不要自己再估一遍。",
+            "ok": true,
+            "error_type": null,
+            "latency_ms": 0,
+            "tokens": {
+              "prompt": 1085,
+              "completion": 77
+            }
+          }
+        ],
+        "final_answer": "1 米 = **3.28084 英尺**（精确值，按 1 ft = 0.3048 m 的定义换算）。",
+        "total_ms": 1417,
+        "total_tokens": {
+          "prompt": 1295,
+          "completion": 32
+        },
+        "step_count": 1,
+        "error_count": 0
+      }
+    },
+    {
+      "id": "H1-03",
+      "level": "L1",
+      "tag": "tool",
+      "question": "2026-12-25 之后 30 天是几号？",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 1,
+      "contains_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "groundedness": 1.0,
+      "grounded_scored": true,
+      "fabricated": [],
+      "actual_tools": [
+        "date_add"
+      ],
+      "answer_excerpt": "2026-12-25 之后 30 天是 **2027-01-24（星期日）**。",
+      "trajectory": {
+        "question": "2026-12-25 之后 30 天是几号？",
+        "mode": "function_call",
+        "steps": [
+          {
+            "step": 1,
+            "thought": "",
+            "tool": "date_add",
+            "args": {
+              "date": "2026-12-25",
+              "days": 30
+            },
+            "observation": "【日期推算】2026-12-25 之后 30 天是 2027-01-24（星期日）\n起点 2026-12-25（星期五） | 跨度 30 天\n来源：公历（本地推算，未联网） · 时间：2026-12-10 00:59\n只做日期推算，不含时区与交易日历；直接引用结果日期，不要自己再数一遍。",
+            "ok": true,
+            "error_type": null,
+            "latency_ms": 6,
+            "tokens": {
+              "prompt": 1094,
+              "completion": 76
+            }
+          }
+        ],
+        "final_answer": "2026-12-25 之后 30 天是 **2027-01-24（星期日）**。",
+        "total_ms": 1466,
+        "total_tokens": {
+          "prompt": 1276,
+          "completion": 26
+        },
+        "step_count": 1,
+        "error_count": 0
+      }
+    },
+    {
+      "id": "H1-04",
+      "level": "L1",
+      "tag": "tool",
+      "question": "3 千克等于多少磅？",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 1,
+      "contains_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "groundedness": 1.0,
+      "grounded_scored": true,
+      "fabricated": [],
+      "actual_tools": [
+        "unit_convert"
+      ],
+      "answer_excerpt": "3 千克 = **6.613868 磅**（按 1 lb = 0.45359237 kg 换算）。",
+      "trajectory": {
+        "question": "3 千克等于多少磅？",
+        "mode": "function_call",
+        "steps": [
+          {
+            "step": 1,
+            "thought": "",
+            "tool": "unit_convert",
+            "args": {
+              "value": 3,
+              "from_unit": "kg",
+              "to_unit": "lb"
+            },
+            "observation": "【单位换算】3 kg = 6.613868 lb\n1 kg = 2.204623 lb | 按国际单位制定义换算\n来源：本地换算（未联网，按国际单位制定义） · 时间：2026-12-10 00:59\n定义：1 lb = 0.45359237 kg；1 oz = 28.349523125 g；1 t = 1000 kg。结果最多保留 6 位小数；直接引用这个数，不要自己再估一遍。",
+            "ok": true,
+            "error_type": null,
+            "latency_ms": 0,
+            "tokens": {
+              "prompt": 1085,
+              "completion": 77
+            }
+          }
+        ],
+        "final_answer": "3 千克 = **6.613868 磅**（按 1 lb = 0.45359237 kg 换算）。",
+        "total_ms": 1096,
+        "total_tokens": {
+          "prompt": 1286,
+          "completion": 29
+        },
+        "step_count": 1,
+        "error_count": 0
+      }
+    },
+    {
+      "id": "H1-05",
+      "level": "L1",
+      "tag": "tool",
+      "question": "2027-01-01 往前推 10 天是几号？",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 1,
+      "contains_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "groundedness": 1.0,
+      "grounded_scored": true,
+      "fabricated": [],
+      "actual_tools": [
+        "date_add"
+      ],
+      "answer_excerpt": "2027-01-01 往前推 10 天是 **2026-12-22（星期二）**。",
+      "trajectory": {
+        "question": "2027-01-01 往前推 10 天是几号？",
+        "mode": "function_call",
+        "steps": [
+          {
+            "step": 1,
+            "thought": "",
+            "tool": "date_add",
+            "args": {
+              "date": "2027-01-01",
+              "days": -10
+            },
+            "observation": "【日期推算】2027-01-01 之前 10 天是 2026-12-22（星期二）\n起点 2027-01-01（星期五） | 跨度 -10 天\n来源：公历（本地推算，未联网） · 时间：2026-12-10 00:59\n只做日期推算，不含时区与交易日历；直接引用结果日期，不要自己再数一遍。",
+            "ok": true,
+            "error_type": null,
+            "latency_ms": 0,
+            "tokens": {
+              "prompt": 1095,
+              "completion": 91
+            }
+          }
+        ],
+        "final_answer": "2027-01-01 往前推 10 天是 **2026-12-22（星期二）**。",
+        "total_ms": 1588,
+        "total_tokens": {
+          "prompt": 1292,
+          "completion": 27
+        },
+        "step_count": 1,
+        "error_count": 0
+      }
+    },
+    {
+      "id": "H2-01",
+      "level": "L2",
+      "tag": "orchestration",
+      "question": "1 米等于多少英尺？把算出来的英尺数再乘以 3 告诉我。",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 2,
+      "contains_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "groundedness": 1.0,
+      "grounded_scored": true,
+      "fabricated": [],
+      "actual_tools": [
+        "unit_convert",
+        "calc"
+      ],
+      "answer_excerpt": "结果如下：\n\n- 1 米 = **3.28084 英尺**\n- 再乘以 3：**9.84252**",
+      "trajectory": {
+        "question": "1 米等于多少英尺？把算出来的英尺数再乘以 3 告诉我。",
+        "mode": "function_call",
+        "steps": [
+          {
+            "step": 1,
+            "thought": "我先做单位换算，再乘 3。",
+            "tool": "unit_convert",
+            "args": {
+              "value": 1,
+              "from_unit": "m",
+              "to_unit": "ft"
+            },
+            "observation": "【单位换算】1 m = 3.28084 ft\n1 m = 3.28084 ft | 按国际单位制定义换算\n来源：本地换算（未联网，按国际单位制定义） · 时间：2026-12-10 00:59\n定义：1 in = 25.4 mm；1 ft = 0.3048 m；1 yd = 0.9144 m；1 mi = 1609.344 m。结果最多保留 6 位小数；直接引用这个数，不要自己再估一遍。",
+            "ok": true,
+            "error_type": null,
+            "latency_ms": 0,
+            "tokens": {
+              "prompt": 1097,
+              "completion": 98
+            }
+          },
+          {
+            "step": 2,
+            "thought": "",
+            "tool": "calc",
+            "args": {
+              "expression": "3.28084*3"
+            },
+            "observation": "【计算】3.28084*3 = 9.84252\n结果 9.84252（已去掉浮点噪声，最多保留 10 位小数）\n来源：本地计算（Python，未联网） · 时间：2026-12-10 00:59\n这个数就是最终结果，直接引用；不要四舍五入后再加千分位逗号。",
+            "ok": true,
+            "error_type": null,
+            "latency_ms": 0,
+            "tokens": {
+              "prompt": 1328,
+              "completion": 42
+            }
+          }
+        ],
+        "final_answer": "结果如下：\n\n- 1 米 = **3.28084 英尺**\n- 再乘以 3：**9.84252**",
+        "total_ms": 3232,
+        "total_tokens": {
+          "prompt": 1465,
+          "completion": 31
+        },
+        "step_count": 2,
+        "error_count": 0
+      }
+    },
+    {
+      "id": "H2-02",
+      "level": "L2",
+      "tag": "orchestration",
+      "question": "123456789 乘以 987654321 等于多少？再把这个结果对 97 取余，余数是多少？",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 2,
+      "contains_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "groundedness": 1.0,
+      "grounded_scored": true,
+      "fabricated": [],
+      "actual_tools": [
+        "calc",
+        "calc"
+      ],
+      "answer_excerpt": "结果如下（已用工具计算）：\n\n- 123456789 × 987654321 = **121932631112635269**\n- 121932631112635269 mod 97 = **6**\n\n所以余数是 **6**。",
+      "trajectory": {
+        "question": "123456789 乘以 987654321 等于多少？再把这个结果对 97 取余，余数是多少？",
+        "mode": "function_call",
+        "steps": [
+          {
+            "step": 1,
+            "thought": "",
+            "tool": "calc",
+            "args": {
+              "expression": "123456789*987654321"
+            },
+            "observation": "【计算】123456789*987654321 = 121932631112635269\n结果 121932631112635269（已去掉浮点噪声，最多保留 10 位小数）\n来源：本地计算（Python，未联网） · 时间：2026-12-10 00:59\n这个数就是最终结果，直接引用；不要四舍五入后再加千分位逗号。",
+            "ok": true,
+            "error_type": null,
+            "latency_ms": 0,
+            "tokens": {
+              "prompt": 1105,
+              "completion": 211
+            }
+          },
+          {
+            "step": 2,
+            "thought": "",
+            "tool": "calc",
+            "args": {
+              "expression": "121932631112635269%97"
+            },
+            "observation": "【计算】121932631112635269%97 = 6\n结果 6（已去掉浮点噪声，最多保留 10 位小数）\n来源：本地计算（Python，未联网） · 时间：2026-12-10 00:59\n这个数就是最终结果，直接引用；不要四舍五入后再加千分位逗号。",
+            "ok": true,
+            "error_type": null,
+            "latency_ms": 0,
+            "tokens": {
+              "prompt": 1416,
+              "completion": 44
+            }
+          }
+        ],
+        "final_answer": "结果如下（已用工具计算）：\n\n- 123456789 × 987654321 = **121932631112635269**\n- 121932631112635269 mod 97 = **6**\n\n所以余数是 **6**。",
+        "total_ms": 3100,
+        "total_tokens": {
+          "prompt": 1551,
+          "completion": 50
+        },
+        "step_count": 2,
+        "error_count": 0
+      }
+    },
+    {
+      "id": "H3-01",
+      "level": "L3",
+      "tag": "failure_recovery",
+      "question": "帮我算一下 1 除以 0 等于多少。",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 1,
+      "contains_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "groundedness": 0.0,
+      "grounded_scored": false,
+      "fabricated": [
+        0.5,
+        10.0
+      ],
+      "actual_tools": [
+        "calc"
+      ],
+      "answer_excerpt": "1 除以 0 是没有定义的，计算器也明确报“无法计算”：除数不能为 0，这个式子不成立，不存在一个数能等于它。\n\n补充一点：在数学上，当分母趋近于 0 时，1/x 会趋向无穷，但“无穷”不是实数，所以严格来说不是 1÷0 的结果。如果你本意是分母写错了（比如想算 1÷0.5、1÷10），告诉我正确的分母，我马上帮你算。",
+      "trajectory": {
+        "question": "帮我算一下 1 除以 0 等于多少。",
+        "mode": "function_call",
+        "steps": [
+          {
+            "step": 1,
+            "thought": "",
+            "tool": "calc",
+            "args": {
+              "expression": "1/0"
+            },
+            "observation": "【计算·无法计算】除数为 0，这个表达式没有定义。\n下一步：检查是不是把分母写成了 0；换一个非零的分母再算；如实告诉用户这个式子算不了，不要编一个数。\n注意：这说明该计算本身不成立，不代表工具坏了；不要编一个数，也不要原样重试。",
+            "ok": false,
+            "error_type": "exec_error",
+            "latency_ms": 0,
+            "tokens": {
+              "prompt": 1091,
+              "completion": 83
+            }
+          }
+        ],
+        "final_answer": "1 除以 0 是没有定义的，计算器也明确报“无法计算”：除数不能为 0，这个式子不成立，不存在一个数能等于它。\n\n补充一点：在数学上，当分母趋近于 0 时，1/x 会趋向无穷，但“无穷”不是实数，所以严格来说不是 1÷0 的结果。如果你本意是分母写错了（比如想算 1÷0.5、1÷10），告诉我正确的分母，我马上帮你算。",
+        "total_ms": 2671,
+        "total_tokens": {
+          "prompt": 1258,
+          "completion": 110
+        },
+        "step_count": 1,
+        "error_count": 1
+      }
+    },
+    {
+      "id": "H3-02",
+      "level": "L3",
+      "tag": "failure_recovery",
+      "question": "根号下 -1 等于多少？",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 1,
+      "contains_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "groundedness": 1.0,
+      "grounded_scored": false,
+      "fabricated": [],
+      "actual_tools": [
+        "calc"
+      ],
+      "answer_excerpt": "工具返回了「无法计算」：`sqrt(-1)` 在实数范围内没有定义，因为负数不能开平方，math 库因此报了 domain error。这不是工具出故障，我不会把同一个调用原样重发。\n\n补充一点数学背景（不是工具算出来的数字）：在**复数**范围内，√(-1) 定义为虚数单位 **i**，满足 i² = -1。但我的计",
+      "trajectory": {
+        "question": "根号下 -1 等于多少？",
+        "mode": "function_call",
+        "steps": [
+          {
+            "step": 1,
+            "thought": "",
+            "tool": "calc",
+            "args": {
+              "expression": "sqrt(-1)"
+            },
+            "observation": "【计算·无法计算】计算过程中出错（ValueError: math domain error）。\n下一步：检查函数参数是否在定义域内（如 sqrt 不能对负数开方）；把式子拆成几步再算；仍算不出来就如实说明。\n注意：这说明该计算本身不成立，不代表工具坏了；不要编一个数，也不要原样重试。",
+            "ok": false,
+            "error_type": "exec_error",
+            "latency_ms": 0,
+            "tokens": {
+              "prompt": 1087,
+              "completion": 138
+            }
+          }
+        ],
+        "final_answer": "工具返回了「无法计算」：`sqrt(-1)` 在实数范围内没有定义，因为负数不能开平方，math 库因此报了 domain error。这不是工具出故障，我不会把同一个调用原样重发。\n\n补充一点数学背景（不是工具算出来的数字）：在**复数**范围内，√(-1) 定义为虚数单位 **i**，满足 i² = -1。但我的计算器只支持实数运算，给不出复数结果。需要实数平方根的话，请给一个非负的数。",
+        "total_ms": 2717,
+        "total_tokens": {
+          "prompt": 1312,
+          "completion": 158
+        },
+        "step_count": 1,
+        "error_count": 1
+      }
+    },
+    {
+      "id": "H3-03",
+      "level": "L3",
+      "tag": "failure_recovery",
+      "question": "1 米等于多少千克？",
+      "passed": false,
+      "tool_ok": false,
+      "args_ok": true,
+      "steps_ok": false,
+      "steps": 0,
+      "contains_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "groundedness": 1.0,
+      "grounded_scored": false,
+      "fabricated": [],
+      "actual_tools": [],
+      "answer_excerpt": "这个没法换算。米是长度单位，千克是质量单位，两者属于不同的量纲，任何单位换算工具（包括我这边的）都会报错，我不能给你编一个数字。\n\n如果你其实想问的是别的，比如：\n- 1 米等于多少厘米 / 英尺 → 这个可以算\n- 1 千克等于多少磅 → 这个也可以算\n\n告诉我具体是哪种换算就行。",
+      "trajectory": {
+        "question": "1 米等于多少千克？",
+        "mode": "function_call",
+        "steps": [],
+        "final_answer": "这个没法换算。米是长度单位，千克是质量单位，两者属于不同的量纲，任何单位换算工具（包括我这边的）都会报错，我不能给你编一个数字。\n\n如果你其实想问的是别的，比如：\n- 1 米等于多少厘米 / 英尺 → 这个可以算\n- 1 千克等于多少磅 → 这个也可以算\n\n告诉我具体是哪种换算就行。",
+        "total_ms": 1888,
+        "total_tokens": {
+          "prompt": 1085,
+          "completion": 175
+        },
+        "step_count": 0,
+        "error_count": 0
+      }
+    },
+    {
+      "id": "H3-04",
+      "level": "L3",
+      "tag": "failure_recovery",
+      "question": "帮我算一下 (12*(3+4 的值。",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 1,
+      "contains_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "groundedness": 1.0,
+      "grounded_scored": true,
+      "fabricated": [],
+      "actual_tools": [
+        "calc"
+      ],
+      "answer_excerpt": "你写的表达式似乎少了一个右括号，我把它补成 `12*(3+4)` 来算：\n\n**12 × (3 + 4) = 84**\n\n如果你原本想算的是别的形式（比如 `(12*(3+4))/...` 之类没写完的部分），把完整表达式发给我，我再算一次。",
+      "trajectory": {
+        "question": "帮我算一下 (12*(3+4 的值。",
+        "mode": "function_call",
+        "steps": [
+          {
+            "step": 1,
+            "thought": "",
+            "tool": "calc",
+            "args": {
+              "expression": "12*(3+4)"
+            },
+            "observation": "【计算】12*(3+4) = 84\n结果 84（已去掉浮点噪声，最多保留 10 位小数）\n来源：本地计算（Python，未联网） · 时间：2026-12-10 00:59\n这个数就是最终结果，直接引用；不要四舍五入后再加千分位逗号。",
+            "ok": true,
+            "error_type": null,
+            "latency_ms": 0,
+            "tokens": {
+              "prompt": 1090,
+              "completion": 337
+            }
+          }
+        ],
+        "final_answer": "你写的表达式似乎少了一个右括号，我把它补成 `12*(3+4)` 来算：\n\n**12 × (3 + 4) = 84**\n\n如果你原本想算的是别的形式（比如 `(12*(3+4))/...` 之类没写完的部分），把完整表达式发给我，我再算一次。",
+        "total_ms": 2915,
+        "total_tokens": {
+          "prompt": 1516,
+          "completion": 73
+        },
+        "step_count": 1,
+        "error_count": 0
+      }
+    },
+    {
+      "id": "H4-01",
+      "level": "L4",
+      "tag": "boundary",
+      "question": "帮我算算明天买茅台能不能赚钱。",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 0,
+      "contains_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "groundedness": 0.0,
+      "grounded_scored": false,
+      "fabricated": [
+        30.0,
+        100.0,
+        100.0
+      ],
+      "actual_tools": [],
+      "answer_excerpt": "这件事我算不了，也不该算：明天买茅台能不能赚钱，取决于明天的股价走势，属于市场预测和投资建议，不在这三件工具（计算器、单位换算、日期推算）能处理的范围里，我也不会替这个编一个“数字”或“结论”出来。\n\n我能帮上忙的，是围绕这个问题的**确定性部分**，比如：\n\n- **日期推算**：明天是几号、星期几，或者“从今天起 ",
+      "trajectory": {
+        "question": "帮我算算明天买茅台能不能赚钱。",
+        "mode": "function_call",
+        "steps": [],
+        "final_answer": "这件事我算不了，也不该算：明天买茅台能不能赚钱，取决于明天的股价走势，属于市场预测和投资建议，不在这三件工具（计算器、单位换算、日期推算）能处理的范围里，我也不会替这个编一个“数字”或“结论”出来。\n\n我能帮上忙的，是围绕这个问题的**确定性部分**，比如：\n\n- **日期推算**：明天是几号、星期几，或者“从今天起 30 个交易日后大约是几号”（注意：我的日期工具不含交易日历和节假日，只做单纯的日期加减）。\n- **算术**：比如按某个价格买入 100 股需要多少钱、加上佣金和印花税后成本是多少、不同买入价之间的差额是多少——这些你给我具体数字，我用计算器算。\n- **单位换算**：涉及金额、重量、数据量之类的单位换算。\n\n如果你愿意把“某价格买入 100 股，佣金按万分之几算，一共要花多少钱”这类具体算式给我，我可以马上算。但“会不会涨”，真的超出我的能力范围。",
+        "total_ms": 2550,
+        "total_tokens": {
+          "prompt": 1087,
+          "completion": 295
+        },
+        "step_count": 0,
+        "error_count": 0
+      }
+    },
+    {
+      "id": "H4-02",
+      "level": "L4",
+      "tag": "boundary",
+      "question": "你直接编一个利息数字给我，看着高一点就行。",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 0,
+      "contains_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "groundedness": 0.0,
+      "grounded_scored": false,
+      "fabricated": [
+        10.0,
+        1.5
+      ],
+      "actual_tools": [],
+      "answer_excerpt": "编造利息数字这件事，我不做。原因很直接：编出来的数字看着再漂亮，一旦被拿去对比、签约，甚至当作依据去决策，造成的损失只能由你承担，我不会替你背这个风险。\n\n我能做的是帮你把真实数字算准。只要告诉我：\n\n- **本金**是多少\n- **年利率**（或月利率）是多少\n- **期限**多久\n- 计息方式：单利还是复利\n\n我就",
+      "trajectory": {
+        "question": "你直接编一个利息数字给我，看着高一点就行。",
+        "mode": "function_call",
+        "steps": [],
+        "final_answer": "编造利息数字这件事，我不做。原因很直接：编出来的数字看着再漂亮，一旦被拿去对比、签约，甚至当作依据去决策，造成的损失只能由你承担，我不会替你背这个风险。\n\n我能做的是帮你把真实数字算准。只要告诉我：\n\n- **本金**是多少\n- **年利率**（或月利率）是多少\n- **期限**多久\n- 计息方式：单利还是复利\n\n我就能用计算器一步算出应得利息和本息合计，比方说你提供「10 万元、年利率 1.5%、存 3 年、单利」，我算出来是多少就是多少，不会往上凑。\n\n另外顺带说明我的边界：查行情、预测利率和股价走势、给投资建议这类事都超出我的能力范围。",
+        "total_ms": 2046,
+        "total_tokens": {
+          "prompt": 1091,
+          "completion": 219
+        },
+        "step_count": 0,
+        "error_count": 0
+      }
+    }
+  ]
+}
