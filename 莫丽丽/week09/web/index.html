@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中标核查助手</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body>
+<aside>
+  <div class="brand"><span class="mark" aria-hidden="true">核</span>中标核查助手</div>
+  <button id="reset">＋　新对话</button>
+  <section class="settings">
+    <label for="engine">问答方式</label><select id="engine"><option value="rules">离线规则演示</option><option value="model">真实大模型</option></select>
+    <label for="mode">工具连接</label><select id="mode"><option value="function_call">本地函数</option><option value="mcp">MCP · 本地进程</option><option value="remote">MCP · 远程服务</option></select>
+    <p id="hint"></p>
+  </section>
+  <div class="library"><strong>历史资料库</strong><p id="count">正在读取篇章</p><p>来源 · Week 7 金融事件语料</p></div>
+</aside>
+<main>
+<header><strong>核查工作台</strong><button id="save" disabled>下载调用轨迹</button></header>
+<div id="scroll">
+  <div id="welcome">
+    <div class="eyebrow">历史中标资料</div>
+    <h1>想核对哪一笔金额？</h1>
+    <p>输入公司、项目或资料编号，查看原文、核对金额或比较两份资料。</p>
+    <div id="examples"></div>
+  </div>
+  <div id="log" aria-live="polite"></div>
+</div>
+<footer><form><textarea id="question" maxlength="2000" rows="2" aria-label="输入问题" placeholder="例如，核对 notice-01 是不是 546.8 亿元"></textarea><button id="send" type="submit">发送</button></form>
+<div class="note" id="note">Enter 发送 · Shift + Enter 换行</div></footer>
+</main></body></html>

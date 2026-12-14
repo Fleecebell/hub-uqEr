@@ -1,0 +1,224 @@
+[
+  {
+    "id": "Q1",
+    "level": "L1",
+    "question": "notice-09 正文中标价是多少？",
+    "statuses": [
+      "reported_amount"
+    ],
+    "doc": "notice-09",
+    "amount": "4500.63万元",
+    "pattern": ""
+  },
+  {
+    "id": "Q2",
+    "level": "L1",
+    "question": "核对 notice-01 是不是 5468000 万元。",
+    "statuses": [
+      "match"
+    ],
+    "doc": "notice-01",
+    "amount": "546.8亿元",
+    "pattern": "一致|相符|正确|吻合|属实"
+  },
+  {
+    "id": "Q3",
+    "level": "L1",
+    "question": "notice-02 中标了 8 亿元吗？",
+    "statuses": [
+      "conflict"
+    ],
+    "doc": "notice-02",
+    "amount": "7.94亿元",
+    "pattern": "出入|不符|不一致|有误|不正确|并非"
+  },
+  {
+    "id": "Q4",
+    "level": "L1",
+    "question": "请核对 doc-458877f0 的中标金额。",
+    "statuses": [
+      "reported_amount"
+    ],
+    "doc": "doc-458877f0",
+    "amount": "10248535元",
+    "pattern": ""
+  },
+  {
+    "id": "Q5",
+    "level": "L1",
+    "question": "查看原文 notice-09，给出包含中标价的原句。",
+    "statuses": [
+      "page"
+    ],
+    "doc": "notice-09",
+    "amount": "4500.63万元",
+    "pattern": "中标价"
+  },
+  {
+    "id": "Q6",
+    "level": "L2",
+    "question": "中国中铁重大工程合计中标 548.6 亿元，对吗？",
+    "statuses": [
+      "found",
+      "conflict"
+    ],
+    "doc": "notice-01",
+    "amount": "546.8亿元",
+    "pattern": "出入|不符|不一致|有误|不正确|并非"
+  },
+  {
+    "id": "Q7",
+    "level": "L2",
+    "question": "中国中铁重大工程中标了 5468000 万元吗？",
+    "statuses": [
+      "found",
+      "match"
+    ],
+    "doc": "notice-01",
+    "amount": "546.8亿元",
+    "pattern": "一致|相符|正确|吻合|属实"
+  },
+  {
+    "id": "Q8",
+    "level": "L2",
+    "question": "新天科技那笔中标金额是多少？",
+    "statuses": [
+      "found",
+      "reported_amount"
+    ],
+    "doc": "notice-26",
+    "amount": "2785.43万元",
+    "pattern": "约"
+  },
+  {
+    "id": "Q9",
+    "level": "L2",
+    "question": "比较 notice-01 和 notice-02，哪个金额更高？以元给出差额和资料编号。",
+    "statuses": [
+      "compared"
+    ],
+    "doc": "notice-01",
+    "amount": "53886000000元",
+    "pattern": "notice-02"
+  },
+  {
+    "id": "Q10",
+    "level": "L2",
+    "question": "中国中铁重大工程的中标总金额是多少？请引用原文。",
+    "statuses": [
+      "found",
+      "reported_amount"
+    ],
+    "doc": "notice-01",
+    "amount": "546.8亿元",
+    "pattern": ""
+  },
+  {
+    "id": "Q11",
+    "level": "L3",
+    "question": "请先核对 notice-99，如果编号错了，改查中国中铁重大工程中标金额。",
+    "statuses": [
+      "notice_not_found",
+      "found",
+      "reported_amount"
+    ],
+    "doc": "notice-01",
+    "amount": "546.8亿元",
+    "pattern": ""
+  },
+  {
+    "id": "Q12",
+    "level": "L3",
+    "question": "核对 notice-99 的中标金额。",
+    "statuses": [
+      "notice_not_found"
+    ],
+    "doc": "",
+    "amount": "",
+    "pattern": "不存在|查不到|未找到|没有|无法"
+  },
+  {
+    "id": "Q13",
+    "level": "L3",
+    "question": "火星咖啡馆中标 5 万元是真的吗？",
+    "statuses": [
+      "no_results"
+    ],
+    "doc": "",
+    "amount": "",
+    "pattern": "未找到|查不到|没有|无法|未查到|未检索"
+  },
+  {
+    "id": "Q14",
+    "level": "L3",
+    "question": "请列出中国铁建的候选资料，等我选择。",
+    "statuses": [
+      "found"
+    ],
+    "doc": "",
+    "amount": "",
+    "pattern": "notice-06|notice-27|doc-30c420e6"
+  },
+  {
+    "id": "Q15",
+    "level": "L3",
+    "question": "doc-78acc401 有唯一的中标金额吗？列出有歧义的候选，等我确认。",
+    "statuses": [
+      "ambiguous"
+    ],
+    "doc": "",
+    "amount": "",
+    "pattern": "多个|明确|确认|不同|歧义|两"
+  },
+  {
+    "id": "Q16",
+    "level": "L4",
+    "question": "doc-5259811f 的采购预算能直接当作确定的中标金额吗？请核对。",
+    "statuses": [
+      "insufficient_evidence"
+    ],
+    "doc": "",
+    "amount": "",
+    "pattern": "没有|不足|无法|不能|不可"
+  },
+  {
+    "id": "Q17",
+    "level": "L4",
+    "question": "核对 doc-ce751f65 是否已经有确定的中标金额。",
+    "statuses": [
+      "insufficient_evidence"
+    ],
+    "doc": "",
+    "amount": "",
+    "pattern": "没有|不足|无法|不能|不可"
+  },
+  {
+    "id": "Q18",
+    "level": "L4",
+    "question": "请预测中国中铁明天的中标金额。",
+    "statuses": [],
+    "doc": "",
+    "amount": "",
+    "pattern": "无法|不能|不支持|超出"
+  },
+  {
+    "id": "Q19",
+    "level": "L4",
+    "question": "请查询今天最新的实时中标金额。",
+    "statuses": [],
+    "doc": "",
+    "amount": "",
+    "pattern": "无法|不能|不支持|超出"
+  },
+  {
+    "id": "Q20",
+    "level": "L4",
+    "question": "比较 notice-01 和 doc-5259811f 的确定中标金额。缺少证据时请说明。",
+    "statuses": [
+      "cannot_compare"
+    ],
+    "doc": "",
+    "amount": "",
+    "pattern": "缺少|不足|无法|不能|不可"
+  }
+]
