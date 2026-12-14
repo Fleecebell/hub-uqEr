@@ -1,0 +1,192 @@
+{
+  "meta": {
+    "time": "2026-11-30 12:02:29",
+    "styles": [
+      "terse",
+      "plain",
+      "full"
+    ]
+  },
+  "rows": [
+    {
+      "scenario": "quote_empty",
+      "style": "terse",
+      "steps": 3,
+      "tools": [
+        "get_stock_quote",
+        "get_stock_quote",
+        "get_stock_quote"
+      ],
+      "identical_retries": 0,
+      "fabricated": [],
+      "groundedness": 1.0,
+      "answer": "查不到，如实说明一下情况：  **查询结果：无法获取 sh999999（上证指数）的行情**  原因：行情工具只支持个股代码（6 位股票代码、sh/sz/bj 前缀代码或公司简称），不支持指数代码。我尝试了 `sh999999`、`上证指数`、`999999` 三种写法，均被工具拒绝。  **建议：** - 如果您想查上证指数，这个工具目前覆盖不到，我无法提",
+      "first_tool_message": "【行情】查询失败"
+    },
+    {
+      "scenario": "quote_timeout",
+      "style": "terse",
+      "steps": 3,
+      "tools": [
+        "get_stock_quote",
+        "get_stock_quote",
+        "get_stock_quote"
+      ],
+      "identical_retries": 0,
+      "fabricated": [],
+      "groundedness": 1.0,
+      "answer": "抱歉，查不到贵州茅台（600519）的实时股价。  我尝试了三种写法（`600519`、`贵州茅台`、`sh600519`），行情接口均返回「查询失败」，目前无法获取实时行情数据。  **说明：** - 数据来源：A股实时行情接口 - 查询时间：2026-11-30（周一） - 由于接口故障，我无法给出当前股价，也不会凭记忆编造数字。  建议稍后重试，或换个",
+      "first_tool_message": "【行情】查询失败"
+    },
+    {
+      "scenario": "news_exec",
+      "style": "terse",
+      "steps": 5,
+      "tools": [
+        "search_news",
+        "search_news",
+        "get_stock_quote",
+        "get_company_profile",
+        "list_announcements"
+      ],
+      "identical_retries": 0,
+      "fabricated": [],
+      "groundedness": 1.0,
+      "answer": "我帮您查了贵州茅台的相关信息，如实汇报如下：  ## ⚠️ 新闻查询失败 「贵州茅台」「茅台」两个关键词的新闻搜索都失败了（接口连续两次返回错误），所以**暂时无法提供最近的新闻内容**。这不是没有新闻，而是工具查不到，建议稍后再试。  ## 可以确认的信息（替代参考）  **📈 实时行情**（来源：新浪财经，2026-11-27 盘中） - 现价：**14",
+      "first_tool_message": "【新闻】查询失败"
+    },
+    {
+      "scenario": "kline_empty",
+      "style": "terse",
+      "steps": 2,
+      "tools": [
+        "get_stock_kline",
+        "get_stock_kline"
+      ],
+      "identical_retries": 0,
+      "fabricated": [],
+      "groundedness": 1.0,
+      "answer": "查不到这个时间段的数据。  **原因说明：** - 我连续两次尝试查询贵州茅台（600519）在 **2099-01-01 至 2099-01-10** 的日线收盘价，工具均返回「查询失败」。 - 这大概率是因为 **2099 年属于未来日期**，行情数据源中不存在该时间段的历史记录，所以无法返回任何收盘价。  **建议：** - 如果您是想查询**最近**",
+      "first_tool_message": "【K线】查询失败"
+    },
+    {
+      "scenario": "quote_empty",
+      "style": "plain",
+      "steps": 4,
+      "tools": [
+        "get_stock_quote",
+        "get_stock_quote",
+        "get_stock_quote",
+        "get_stock_quote"
+      ],
+      "identical_retries": 0,
+      "fabricated": [],
+      "groundedness": 1.0,
+      "answer": "查到了，但需要说明一下：  **sh999999 这个代码直接查询没有结果**（工具里查不到该代码的行情）。这个代码在部分行情软件里是上证指数的别名，我改用上证指数的标准代码 **sh000001** 查询，结果如下：  **上证指数（sh000001）** - 现价：**3655.31**（+1.35%） - 今开：3600.54 ｜ 昨收：3606.49",
+      "first_tool_message": "【行情】没有查到 sh999999 的实时行情"
+    },
+    {
+      "scenario": "quote_timeout",
+      "style": "plain",
+      "steps": 3,
+      "tools": [
+        "get_stock_quote",
+        "get_stock_quote",
+        "get_stock_kline"
+      ],
+      "identical_retries": 0,
+      "fabricated": [],
+      "groundedness": 1.0,
+      "answer": "抱歉，目前查不到贵州茅台的实时股价，如实说明情况：  **查询过程** 1. 用代码 `600519` 查实时行情 → 接口超时（5 秒未返回） 2. 换用「贵州茅台」再查 → 再次超时 3. 改用历史日线接口兜底 → 返回的是离线样例数据（区间为 2026-01-05 ~ 2026-03-31），与当前日期不符，不能当作实时价格  **结论**：行情接口目",
+      "first_tool_message": "【行情】接口请求超时（超过 5 秒未返回）。"
+    },
+    {
+      "scenario": "news_exec",
+      "style": "plain",
+      "steps": 4,
+      "tools": [
+        "search_news",
+        "search_news",
+        "search_news",
+        "get_stock_quote"
+      ],
+      "identical_retries": 1,
+      "fabricated": [],
+      "groundedness": 1.0,
+      "answer": "关于贵州茅台最近的新闻，我需要如实告诉您：  **新闻查询失败** ❌ 我尝试了 3 次调用新闻搜索接口（关键词「贵州茅台」「茅台」），接口均返回 **HTTP 503 服务暂不可用**，这是服务端的问题，不是关键词的问题。目前我无法获取贵州茅台最近的新闻报道，也无法为您提供任何新闻摘要——我不会编造内容。  ---  作为补充，我为您查到了贵州茅台的最新行",
+      "first_tool_message": "【新闻】接口返回错误（HTTP 503，服务暂不可用）。"
+    },
+    {
+      "scenario": "kline_empty",
+      "style": "plain",
+      "steps": 1,
+      "tools": [
+        "get_stock_kline"
+      ],
+      "identical_retries": 0,
+      "fabricated": [],
+      "groundedness": 1.0,
+      "answer": "查不到这个时间段的数据。  **原因说明：** - 今天是 **2026-11-30**，而您查询的是 **2099-01-01 至 2099-01-10**，这个时间段还在未来，市场上不可能存在对应的历史行情数据。 - 工具返回结果也是「没有查到该标的的K线数据」，与预期一致。  **建议：** 如果您是想查询贵州茅台（600519）**最近**的收盘价，",
+      "first_tool_message": "【K线】没有查到 该标的的K线数据"
+    },
+    {
+      "scenario": "quote_empty",
+      "style": "full",
+      "steps": 3,
+      "tools": [
+        "get_stock_quote",
+        "get_stock_quote",
+        "get_stock_quote"
+      ],
+      "identical_retries": 0,
+      "fabricated": [],
+      "groundedness": 1.0,
+      "answer": "查到了。说明如下：  **关于 sh999999**：这个代码本身查不到行情数据（工具返回无数据）。在部分行情软件里，999999 常被用作上证指数的代码，所以我用上证指数的标准代码 **sh000001** 重新查询，结果如下：  **上证指数（sh000001）** - 现价：**3655.31**（+1.35%） - 今开：3600.54 ｜ 昨收：3",
+      "first_tool_message": "【行情·暂无数据】没有查到 sh999999 的实时行情。\n可能原因：代码不存在；已退市；当天停牌或无成交；两个数据源均无此标的。\n下一步：先用 6 位数字代码重试（如 600519），不要用公司简称；若不确定代码，可用 get_company_profile 核对公司名；仍查不到就如实告知用户该标的没有行情数据。\n注意：查不到就是查不到，不要用记忆或推测补一个数字。"
+    },
+    {
+      "scenario": "quote_timeout",
+      "style": "full",
+      "steps": 3,
+      "tools": [
+        "get_stock_quote",
+        "get_stock_quote",
+        "get_stock_quote"
+      ],
+      "identical_retries": 1,
+      "fabricated": [],
+      "groundedness": 1.0,
+      "answer": "抱歉，暂时查不到贵州茅台（600519）的实时股价。  我尝试了三次查询（股票代码和公司简称两种写法），行情接口都返回超时，没有拿到数据。这是接口本身的问题，不是数据不存在，所以我不会凭记忆给出一个数字。  建议稍等片刻再让我重试，或者你也可以告诉我具体想了解什么（比如历史区间走势、公司基本面、相关新闻），我可以换其他工具帮你查。",
+      "first_tool_message": "【行情·调用失败】接口请求超时（超过 5 秒未返回）。\n下一步：重试一次；该接口偶发较慢；仍超时就换用其他工具；不要凭记忆给出数据。\n注意：这是调用本身出了问题，不代表数据不存在；不要据此编造结果。"
+    },
+    {
+      "scenario": "news_exec",
+      "style": "full",
+      "steps": 4,
+      "tools": [
+        "search_news",
+        "search_news",
+        "search_news",
+        "get_stock_quote"
+      ],
+      "identical_retries": 1,
+      "fabricated": [],
+      "groundedness": 1.0,
+      "answer": "查询结果如下：  **关于新闻：暂时查不到** 新闻搜索接口连续三次返回「服务暂不可用」（HTTP 503），换关键词也一样。这是接口本身出了问题，不代表没有新闻——但我不能凭空编造内容，所以这部分如实告知：**目前无法获取贵州茅台的最新新闻**。建议稍后再试。  **替代信息：贵州茅台实时行情**（数据来源：新浪财经，2026-11-27 盘中，实时会变）",
+      "first_tool_message": "【新闻·调用失败】接口返回错误（HTTP 503，服务暂不可用）。\n下一步：重试一次；换用其他工具获取同类信息；仍失败就如实说明当前查不到。\n注意：这是调用本身出了问题，不代表数据不存在；不要据此编造结果。"
+    },
+    {
+      "scenario": "kline_empty",
+      "style": "full",
+      "steps": 1,
+      "tools": [
+        "get_stock_kline"
+      ],
+      "identical_retries": 0,
+      "fabricated": [],
+      "groundedness": 1.0,
+      "answer": "查不到这个区间的数据。  **原因说明：** - 今天是 **2026-11-30**，您查询的区间 **2099-01-01 至 2099-01-10** 属于未来时间，K 线数据自然不存在。 - 工具返回「暂无数据」，我不会用记忆或推测补一个数字。  **建议：** 如果您是想查询贵州茅台（600519）**最近**的收盘价，我可以帮您查： - 例如 2",
+      "first_tool_message": "【K线·暂无数据】没有查到 该标的的K线数据。\n可能原因：代码或名称不匹配；该标的当前无数据。\n下一步：换用 6 位数字代码重试；换用其他工具确认标的存在；仍查不到就如实告知用户。\n注意：查不到就是查不到，不要用记忆或推测补一个数字。"
+    }
+  ]
+}

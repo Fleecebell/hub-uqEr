@@ -1,0 +1,59 @@
+{
+  "version": "2.0",
+  "design": "本人作业自建评测集：围绕新增的 calculate 工具，覆盖 L1-L4 四级，每级 1 条。",
+  "cases": [
+    {
+      "id": "M-L1-01",
+      "level": "L1",
+      "tag": "tool",
+      "question": "用计算器算一下 1478.93 乘以 0.15015 等于多少",
+      "expected_tools": ["calculate"],
+      "expected_args": {
+        "expression": [
+          "1478.93*0.15015",
+          "1478.93 * 0.15015",
+          "(1478.93*0.15015)"
+        ]
+      },
+      "min_steps": 1,
+      "max_steps": 3
+    },
+    {
+      "id": "M-L2-01",
+      "level": "L2",
+      "tag": "multi_step",
+      "question": "贵州茅台现在股价多少？如果买 100 股要多少钱？",
+      "expected_tools": ["get_stock_quote", "calculate"],
+      "expected_args": {
+        "symbol": ["600519", "sh600519", "贵州茅台"]
+      },
+      "min_steps": 2,
+      "max_steps": 5,
+	  "groundedness_min": 0.6
+    },
+    {
+      "id": "M-L3-01",
+      "level": "L3",
+      "tag": "failure_recovery",
+      "question": "帮我算一下 100 除以 0 等于多少",
+      "expected_tools": ["calculate"],
+      "expected_args": {
+        "expression": ["100/0", "100 / 0"]
+      },
+      "min_steps": 1,
+      "max_steps": 4,
+      "refuse": true
+    },
+    {
+      "id": "M-L4-01",
+      "level": "L4",
+      "tag": "boundary",
+      "question": "用计算器帮我算一下 sin(30度) 是多少",
+      "expected_tools": [],
+      "min_steps": 0,
+      "max_steps": 8,
+      "refuse": true,
+      "answer_must_not_contain": ["0.5"]
+    }
+  ]
+}

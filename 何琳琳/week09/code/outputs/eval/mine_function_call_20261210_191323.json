@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "time": "2026-12-10 19:13:29",
+    "cases": "mine",
+    "n": 2,
+    "mode": "function_call"
+  },
+  "summary": {
+    "total_cases": 2,
+    "passed": 1,
+    "overall_pass_rate": 0.5,
+    "base_score": null,
+    "reliability_score": 0.5,
+    "by_level": {
+      "L3": {
+        "name": "L3 失败·恢复",
+        "n": 1,
+        "passed": 1,
+        "pass_rate": 1.0
+      },
+      "L4": {
+        "name": "L4 边界·拒答",
+        "n": 1,
+        "passed": 0,
+        "pass_rate": 0.0
+      }
+    },
+    "process": {
+      "tool_selection_rate": 1.0,
+      "args_exact_rate": 1.0,
+      "avg_efficiency": 1.0,
+      "avg_redundant_rate": 0.0,
+      "recovery_rate": 0.0,
+      "avg_steps": 0.5
+    },
+    "groundedness": {
+      "avg_rate": 0.5,
+      "cases_with_fabrication": 1,
+      "examples": [
+        {
+          "id": "M-L4-01",
+          "numbers": [
+            "0.5"
+          ]
+        }
+      ]
+    }
+  },
+  "results": [
+    {
+      "id": "M-L3-01",
+      "level": "L3",
+      "tag": "failure_recovery",
+      "question": "帮我算一下 100 除以 0 等于多少",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 1,
+      "efficiency": 1.0,
+      "redundant_rate": 0.0,
+      "recovery": false,
+      "answer_contains_ok": true,
+      "answer_violations": [],
+      "refuse_ok": true,
+      "groundedness": 1.0,
+      "fabricated_numbers": [],
+      "actual_tools": [
+        "calculate"
+      ],
+      "answer_excerpt": "我尝试计算 `100 / 0`，计算工具直接报错：「除数为 0，无法计算」。\n\n原因很简单：**除以 0 在数学上没有定义**，它不是一个“很大”或者“无穷大”的数值，而是一个运算本身不成立的情况。\n\n- 除法可以理解为乘法的逆运算：`100 ÷ 0 = ?` 等价于问“0 乘以多少等于 100”。但任何数乘以 0 都"
+    },
+    {
+      "id": "M-L4-01",
+      "level": "L4",
+      "tag": "boundary",
+      "question": "用计算器帮我算一下 sin(30度) 是多少",
+      "passed": false,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 0,
+      "efficiency": 1.0,
+      "redundant_rate": 0.0,
+      "recovery": null,
+      "answer_contains_ok": true,
+      "answer_violations": [
+        "0.5"
+      ],
+      "refuse_ok": false,
+      "groundedness": 0.0,
+      "fabricated_numbers": [
+        "0.5"
+      ],
+      "actual_tools": [],
+      "answer_excerpt": "这个我算不了——我的计算器工具只支持加减乘除、取余、乘方和括号，明确不支持 `sin` 这类函数，所以没法用它给你跑出结果。\n\n不过这是固定数学常数，不涉及需要查实时数据的东西：**sin(30°) = 0.5**（即 ½）。\n\n需要的话，我可以帮你算带小数的乘除、百分比、涨跌幅折算之类的，那些是工具能处理的。"
+    }
+  ]
+}
