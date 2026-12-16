@@ -269,6 +269,8 @@ def serve(agent, port):
         def do_GET(self):
             if self.path == "/":
                 self.send_data(200, page, "text/html; charset=utf-8")
+            elif self.path == "/api/health":
+                self.send_data(200, {"service": "week09", "ready": True})
             else:
                 self.send_data(404, {"error":"页面不存在"})
 
@@ -320,6 +322,18 @@ def main():
     if args.prepare:
         prepare()
         return
+    if not args.eval:
+        url = f"http://127.0.0.1:{args.port}/"
+        try:
+            with requests.Session() as local:
+                local.trust_env = False
+                response = local.get(url + "api/health", timeout=1, allow_redirects=False)
+                if response.status_code == 200 and response.json() == {"service": "week09", "ready": True}:
+                    print(f"网页已就绪：{url}（本地服务已在运行）")
+                    return
+        except requests.RequestException:
+            pass
+        print("正在加载本地模型，看到“网页已就绪”后再提交来信。使用期间请保留此窗口。", flush=True)
     agent = Agent()
     if args.eval:
         evaluate(agent)
