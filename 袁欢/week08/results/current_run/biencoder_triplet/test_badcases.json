@@ -1,0 +1,182 @@
+[
+  {
+    "row_id": 6411,
+    "error_type": "FP",
+    "sentence1": "身份认证",
+    "sentence2": "身份证认证",
+    "label": 0,
+    "score": 0.9852926731109619,
+    "prediction": 1
+  },
+  {
+    "row_id": 3666,
+    "error_type": "FP",
+    "sentence1": "6000元每天利息多少钱",
+    "sentence2": "一个月多少钱利息",
+    "label": 0,
+    "score": 0.9579975008964539,
+    "prediction": 1
+  },
+  {
+    "row_id": 7448,
+    "error_type": "FP",
+    "sentence1": "0.05一月一千是多少利息",
+    "sentence2": "0.05%，3000元年利息多少",
+    "label": 0,
+    "score": 0.9571672081947327,
+    "prediction": 1
+  },
+  {
+    "row_id": 1241,
+    "error_type": "FP",
+    "sentence1": "1000元每日利息是多少",
+    "sentence2": "25000元一个月利息多少？",
+    "label": 0,
+    "score": 0.9555717706680298,
+    "prediction": 1
+  },
+  {
+    "row_id": 7419,
+    "error_type": "FP",
+    "sentence1": "一万元35天多少利息",
+    "sentence2": "一万元钱一天利息多少钱",
+    "label": 0,
+    "score": 0.9544193148612976,
+    "prediction": 1
+  },
+  {
+    "row_id": 1023,
+    "error_type": "FP",
+    "sentence1": "为什么我不能还款",
+    "sentence2": "为什么我不能提前还款",
+    "label": 0,
+    "score": 0.9533158540725708,
+    "prediction": 1
+  },
+  {
+    "row_id": 1415,
+    "error_type": "FP",
+    "sentence1": "不满足要求什么意思",
+    "sentence2": "不满足条件是什么意思",
+    "label": 0,
+    "score": 0.95293790102005,
+    "prediction": 1
+  },
+  {
+    "row_id": 2035,
+    "error_type": "FP",
+    "sentence1": "可以逾期一天还款吗",
+    "sentence2": "逾期几天还款可行？",
+    "label": 0,
+    "score": 0.9479371309280396,
+    "prediction": 1
+  },
+  {
+    "row_id": 8042,
+    "error_type": "FP",
+    "sentence1": "一万块一天多少利息",
+    "sentence2": "一个月多少息",
+    "label": 0,
+    "score": 0.9418038129806519,
+    "prediction": 1
+  },
+  {
+    "row_id": 779,
+    "error_type": "FP",
+    "sentence1": "一万块一天多少利息",
+    "sentence2": "20个月多少利息",
+    "label": 0,
+    "score": 0.9403560757637024,
+    "prediction": 1
+  },
+  {
+    "row_id": 8273,
+    "error_type": "FN",
+    "sentence1": "为什么我微粒贷说未达到要求？请问需要什么要求？",
+    "sentence2": "我可以办微利贷吗",
+    "label": 1,
+    "score": -0.15342923998832703,
+    "prediction": 0
+  },
+  {
+    "row_id": 6908,
+    "error_type": "FN",
+    "sentence1": "为什么我微粒贷说未达到要求？请问需要什么要求？",
+    "sentence2": "我能借钱吗",
+    "label": 1,
+    "score": -0.047159597277641296,
+    "prediction": 0
+  },
+  {
+    "row_id": 1760,
+    "error_type": "FN",
+    "sentence1": "为什么借款一定要输入期数？",
+    "sentence2": "一定要分期还款吗",
+    "label": 1,
+    "score": -0.045746803283691406,
+    "prediction": 0
+  },
+  {
+    "row_id": 6049,
+    "error_type": "FN",
+    "sentence1": "为什么手动分期还款还不了",
+    "sentence2": "你好，我Qq上的微粒贷标怎么没有了，在微信号有但无法提前还，",
+    "label": 1,
+    "score": 0.016975589096546173,
+    "prediction": 0
+  },
+  {
+    "row_id": 4975,
+    "error_type": "FN",
+    "sentence1": "QQ微粒贷怎么关闭",
+    "sentence2": "5个月还款完的话就自动取消吧",
+    "label": 1,
+    "score": 0.026219256222248077,
+    "prediction": 0
+  },
+  {
+    "row_id": 2076,
+    "error_type": "FN",
+    "sentence1": "你好，微粒贷可以用于还信用卡吗？",
+    "sentence2": "功能",
+    "label": 1,
+    "score": 0.03341818228363991,
+    "prediction": 0
+  },
+  {
+    "row_id": 1506,
+    "error_type": "FN",
+    "sentence1": "一直处理不成功，我要怎么办",
+    "sentence2": "你好，我的还款日就是今天，为什么到现在没扣款啊，我卡里有钱",
+    "label": 1,
+    "score": 0.03503531217575073,
+    "prediction": 0
+  },
+  {
+    "row_id": 8205,
+    "error_type": "FN",
+    "sentence1": "何時會邀請我使用微粒貸為什麼沒有微粒貸",
+    "sentence2": "什么时候放",
+    "label": 1,
+    "score": 0.03969452902674675,
+    "prediction": 0
+  },
+  {
+    "row_id": 6655,
+    "error_type": "FN",
+    "sentence1": "我现在12万贷款额度我借4万多久放款",
+    "sentence2": "一般情况下什么时候可以到到账了就会收到短信",
+    "label": 1,
+    "score": 0.042708951979875565,
+    "prediction": 0
+  },
+  {
+    "row_id": 3487,
+    "error_type": "FN",
+    "sentence1": "微粒贷介绍",
+    "sentence2": "借款可以用于还信用卡吗？",
+    "label": 1,
+    "score": 0.04464159905910492,
+    "prediction": 0
+  }
+]

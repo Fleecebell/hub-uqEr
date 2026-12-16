@@ -1,0 +1,33 @@
+[
+  {
+    "accuracy": 0.9031097702483175,
+    "f1": 0.9030698960562318,
+    "f1_pos": 0.9059578781394301,
+    "auc": 0.9427987279807019,
+    "threshold": 0.62,
+    "label": "BiEncoder\n(CosineEmbeddingLoss)",
+    "color": "#2196F3",
+    "key": "biencoder_cosine",
+    "type": "biencoder"
+  },
+  {
+    "accuracy": 0.8864005569737758,
+    "f1": 0.8863896356623621,
+    "f1_pos": 0.8887626406090217,
+    "auc": 0.9512307124490035,
+    "threshold": 0.54,
+    "label": "BiEncoder\n(TripletLoss)",
+    "color": "#4CAF50",
+    "key": "biencoder_triplet",
+    "type": "biencoder"
+  },
+  {
+    "accuracy": 0.9223717799953586,
+    "f1": 0.9223357989327354,
+    "f1_pos": 0.9212106936756566,
+    "label": "CrossEncoder\n(CrossEntropyLoss)",
+    "color": "#FF9800",
+    "key": "crossencoder",
+    "type": "crossencoder"
+  }
+]

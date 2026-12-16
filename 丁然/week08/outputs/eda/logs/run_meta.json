@@ -1,0 +1,32 @@
+{
+  "args": {
+    "data_dir": "data",
+    "out_dir": "outputs/eda",
+    "splits": [
+      "train",
+      "validation",
+      "test"
+    ],
+    "top_k": 30,
+    "sweep_step": 0.01
+  },
+  "python": "3.12.14",
+  "pandas": "2.2.2",
+  "numpy": "2.5.2",
+  "matplotlib": "3.11.2",
+  "runtime_sec": 11.28,
+  "files": {
+    "test.jsonl": {
+      "size": 1326458,
+      "md5": "755a5b204aac69a797e3dedef015990d"
+    },
+    "train.jsonl": {
+      "size": 27014907,
+      "md5": "b401dbb38e9bdeff4b899afb7de0e918"
+    },
+    "validation.jsonl": {
+      "size": 1077573,
+      "md5": "833d355ae8d4cf1eaf37ad73de3ab758"
+    }
+  }
+}

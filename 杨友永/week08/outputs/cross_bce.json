@@ -1,0 +1,36 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6472,
+      "in_batch_acc": 0.6172,
+      "auc": 0.6043,
+      "acc@best_thr": 0.5729
+    }
+  ],
+  "best_epoch": 1,
+  "best_val_auc": 0.6043,
+  "train_s": 29.1,
+  "run_id": "cross_bce",
+  "kind": "cross",
+  "loss": "bce",
+  "config": {
+    "epochs": 1,
+    "batch_size": 32,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_grad_norm": 1.0,
+    "tau": 0.05,
+    "margin": 0.3,
+    "max_len": 64,
+    "seed": 42,
+    "eval_batch_size": 64
+  },
+  "train_n": 400,
+  "before": {
+    "auc": 0.4831,
+    "acc@best_thr": 0.5093
+  },
+  "device": "mps · fp32"
+}

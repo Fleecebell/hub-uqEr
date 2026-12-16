@@ -1,0 +1,20 @@
+{
+  "train": {
+    "path": "C:\\Users\\79230\\PycharmProjects\\AIClass\\week8-文本匹配\\code\\data\\bq_corpus\\train_sample_10k.jsonl",
+    "sha256": "e86e5de8dbc4aad88983cc2cfd50b563dc1d9edfc0581c13cbafa4ee9e901fea",
+    "n_samples": 10000,
+    "positives": 4986
+  },
+  "validation": {
+    "path": "C:\\Users\\79230\\PycharmProjects\\AIClass\\week8-文本匹配\\code\\data\\bq_corpus\\validation.jsonl",
+    "sha256": "180efde2882725d36e4f85a5add24b11ba5371925f97cb634a1b24c8cb8e5f65",
+    "n_samples": 8620,
+    "positives": 4329
+  },
+  "test": {
+    "path": "C:\\Users\\79230\\PycharmProjects\\AIClass\\week8-文本匹配\\code\\data\\bq_corpus\\test.jsonl",
+    "sha256": "e37d73af5f8e2eb552a7c9bca0e587cec09c1b6b28a9b61efea0362715489c20",
+    "n_samples": 8620,
+    "positives": 4382
+  }
+}

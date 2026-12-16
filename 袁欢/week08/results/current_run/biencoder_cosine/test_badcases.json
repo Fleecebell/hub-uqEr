@@ -1,0 +1,182 @@
+[
+  {
+    "row_id": 1415,
+    "error_type": "FP",
+    "sentence1": "不满足要求什么意思",
+    "sentence2": "不满足条件是什么意思",
+    "label": 0,
+    "score": 0.9949817657470703,
+    "prediction": 1
+  },
+  {
+    "row_id": 4848,
+    "error_type": "FP",
+    "sentence1": "提示会有电话打来，但是目前还未接到电话",
+    "sentence2": "我都没有接到电话。哪来的不接电话？",
+    "label": 0,
+    "score": 0.994559645652771,
+    "prediction": 1
+  },
+  {
+    "row_id": 2352,
+    "error_type": "FP",
+    "sentence1": "刚才没接到，你们的客服电话响一声就挂了？？",
+    "sentence2": "你们打电话来我没听到，请在打一遍来",
+    "label": 0,
+    "score": 0.9933828115463257,
+    "prediction": 1
+  },
+  {
+    "row_id": 1836,
+    "error_type": "FP",
+    "sentence1": "昨日电话没接到，今天9点可以来电不",
+    "sentence2": "我都没有接到电话。哪来的不接电话？",
+    "label": 0,
+    "score": 0.9933608770370483,
+    "prediction": 1
+  },
+  {
+    "row_id": 1941,
+    "error_type": "FP",
+    "sentence1": "刚才电话没接到怎么办多久会在打过来",
+    "sentence2": "请问我没接到电话，怎么会有电话未接听信息",
+    "label": 0,
+    "score": 0.9933055639266968,
+    "prediction": 1
+  },
+  {
+    "row_id": 790,
+    "error_type": "FP",
+    "sentence1": "你好昨晚的电话没接到",
+    "sentence2": "没有接到过电话",
+    "label": 0,
+    "score": 0.993109941482544,
+    "prediction": 1
+  },
+  {
+    "row_id": 584,
+    "error_type": "FP",
+    "sentence1": "不好意思，我在上班没有听到电话",
+    "sentence2": "你们都没打电话审核怎么说我电话未接听？",
+    "label": 0,
+    "score": 0.9929240345954895,
+    "prediction": 1
+  },
+  {
+    "row_id": 2729,
+    "error_type": "FP",
+    "sentence1": "借钱后多久银行来电话",
+    "sentence2": "借款后真的会有电话来吗",
+    "label": 0,
+    "score": 0.9927353262901306,
+    "prediction": 1
+  },
+  {
+    "row_id": 7322,
+    "error_type": "FP",
+    "sentence1": "一般什么时候来电话",
+    "sentence2": "来电时在通电话，什么时间会来电话",
+    "label": 0,
+    "score": 0.9924989938735962,
+    "prediction": 1
+  },
+  {
+    "row_id": 2403,
+    "error_type": "FP",
+    "sentence1": "但是还是没有给我打电话",
+    "sentence2": "没有人打电话啊，然后就提示有未接电话呢！啥情况",
+    "label": 0,
+    "score": 0.9921822547912598,
+    "prediction": 1
+  },
+  {
+    "row_id": 870,
+    "error_type": "FN",
+    "sentence1": "今天早上忘记了，下午才扣款算不算逾期",
+    "sentence2": "你好我想咨询一下逾期问题",
+    "label": 1,
+    "score": -0.06365621089935303,
+    "prediction": 0
+  },
+  {
+    "row_id": 5059,
+    "error_type": "FN",
+    "sentence1": "能不能一次还清的？",
+    "sentence2": "假如借一万元分五个月还。我可不可以一个月把一万元还清。",
+    "label": 1,
+    "score": -0.05168411508202553,
+    "prediction": 0
+  },
+  {
+    "row_id": 3154,
+    "error_type": "FN",
+    "sentence1": "我现在是否可以再次贷款？",
+    "sentence2": "是不是一个微信可以借一次阿",
+    "label": 1,
+    "score": -0.01859280839562416,
+    "prediction": 0
+  },
+  {
+    "row_id": 1347,
+    "error_type": "FN",
+    "sentence1": "我的额度什么时候能变大",
+    "sentence2": "我的额度为何提不了了",
+    "label": 1,
+    "score": -0.01596076972782612,
+    "prediction": 0
+  },
+  {
+    "row_id": 6933,
+    "error_type": "FN",
+    "sentence1": "审核多久可以结束好久可以到账",
+    "sentence2": "早上借了两笔五千怎没到帐",
+    "label": 1,
+    "score": -0.002823786810040474,
+    "prediction": 0
+  },
+  {
+    "row_id": 6650,
+    "error_type": "FN",
+    "sentence1": "我可以贷款吗？",
+    "sentence2": "让天下的人都知道你们微粒贷是说大话，骗人",
+    "label": 1,
+    "score": 0.0017632395029067993,
+    "prediction": 0
+  },
+  {
+    "row_id": 2223,
+    "error_type": "FN",
+    "sentence1": "17点之前没转入怎么办",
+    "sentence2": "。我今天早上还款算逾期吗？今天凌晨到期我晕",
+    "label": 1,
+    "score": 0.011812707409262657,
+    "prediction": 0
+  },
+  {
+    "row_id": 568,
+    "error_type": "FN",
+    "sentence1": "我昨天借的，但是又没用了，我今天可以还吗？",
+    "sentence2": "我想问一下，我就差两天还款日期，能不能提前还，额度什么时候可以恢复",
+    "label": 1,
+    "score": 0.025325700640678406,
+    "prediction": 0
+  },
+  {
+    "row_id": 1985,
+    "error_type": "FN",
+    "sentence1": "下期还款什么时候",
+    "sentence2": "什么时候还款综合评估未通过是什么意思",
+    "label": 1,
+    "score": 0.0352381095290184,
+    "prediction": 0
+  },
+  {
+    "row_id": 6189,
+    "error_type": "FN",
+    "sentence1": "一次性代最高额度会通过吗",
+    "sentence2": "一次性只能借4万",
+    "label": 1,
+    "score": 0.03734545409679413,
+    "prediction": 0
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "method": "bm25",
+  "argv": [
+    "d:/AI/week8/bm25.py"
+  ],
+  "args": {
+    "data_dir": "d:\\AI\\week8\\data\\afqmc",
+    "split": "validation",
+    "k1": 1.5,
+    "b": 0.75,
+    "limit": 0
+  },
+  "env": {
+    "python": "3.13.9",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "time": "2026-12-02 22:59:04",
+    "torch": "2.14.1+cpu",
+    "cuda_available": false,
+    "transformers": "5.19.0"
+  },
+  "runtime_s": 5.78,
+  "metrics": {
+    "accuracy": 0.6306765523632993,
+    "f1": 0.6251921014683626,
+    "f1_pos": 0.3739198743126473,
+    "threshold": 30.535530841875115,
+    "score_min": 0.9354,
+    "score_max": 198.2693
+  },
+  "n_samples": 4316,
+  "split": "validation",
+  "k1": 1.5,
+  "b": 0.75,
+  "score_ms_per_pair": 0.046
+}

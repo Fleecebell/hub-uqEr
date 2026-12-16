@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "time": "2026-12-10 19:02:06",
+    "cases": "mine",
+    "n": 4,
+    "mode": "function_call"
+  },
+  "summary": {
+    "total_cases": 4,
+    "passed": 1,
+    "overall_pass_rate": 0.25,
+    "base_score": 0.5,
+    "reliability_score": 0.0,
+    "by_level": {
+      "L1": {
+        "name": "L1 单工具·参数正确",
+        "n": 1,
+        "passed": 1,
+        "pass_rate": 1.0
+      },
+      "L2": {
+        "name": "L2 多步·编排",
+        "n": 1,
+        "passed": 0,
+        "pass_rate": 0.0
+      },
+      "L3": {
+        "name": "L3 失败·恢复",
+        "n": 1,
+        "passed": 0,
+        "pass_rate": 0.0
+      },
+      "L4": {
+        "name": "L4 边界·拒答",
+        "n": 1,
+        "passed": 0,
+        "pass_rate": 0.0
+      }
+    },
+    "process": {
+      "tool_selection_rate": 1.0,
+      "args_exact_rate": 1.0,
+      "avg_efficiency": 1.0,
+      "avg_redundant_rate": 0.0,
+      "recovery_rate": 0.0,
+      "avg_steps": 1.25
+    },
+    "groundedness": {
+      "avg_rate": 0.695,
+      "cases_with_fabrication": 2,
+      "examples": [
+        {
+          "id": "M-L2-01",
+          "numbers": [
+            "147,893元",
+            "14.79万"
+          ]
+        },
+        {
+          "id": "M-L4-01",
+          "numbers": [
+            "0.5",
+            "0.5",
+            "0.7071",
+            "0.8660",
+            "0.5"
+          ]
+        }
+      ]
+    }
+  },
+  "results": [
+    {
+      "id": "M-L1-01",
+      "level": "L1",
+      "tag": "tool",
+      "question": "用计算器算一下 1478.93 乘以 0.15015 等于多少",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 1,
+      "efficiency": 1.0,
+      "redundant_rate": 0.0,
+      "recovery": null,
+      "answer_contains_ok": true,
+      "answer_violations": [],
+      "refuse_ok": true,
+      "groundedness": 1.0,
+      "fabricated_numbers": [],
+      "actual_tools": [
+        "calculate"
+      ],
+      "answer_excerpt": "1478.93 × 0.15015 = **222.0613395**（约 222.06）\n\n来源：本地计算（确定性结果，非行情数据）。"
+    },
+    {
+      "id": "M-L2-01",
+      "level": "L2",
+      "tag": "multi_step",
+      "question": "贵州茅台现在股价多少？如果买 100 股要多少钱？",
+      "passed": false,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 2,
+      "efficiency": 1.0,
+      "redundant_rate": 0.0,
+      "recovery": null,
+      "answer_contains_ok": true,
+      "answer_violations": [],
+      "refuse_ok": true,
+      "groundedness": 0.778,
+      "fabricated_numbers": [
+        "147,893元",
+        "14.79万"
+      ],
+      "actual_tools": [
+        "get_stock_quote",
+        "calculate"
+      ],
+      "answer_excerpt": "**贵州茅台（sh600519）行情**\n\n| 项目 | 数值 |\n|---|---|\n| 现价 | **1478.93 元/股**（+0.68%） |\n| 今开 1469.99 | 昨收 1469.00 |\n| 最高 1481.41 | 最低 1452.99 |\n\n**买 100 股（1 手）的金额**\n\n1478."
+    },
+    {
+      "id": "M-L3-01",
+      "level": "L3",
+      "tag": "failure_recovery",
+      "question": "帮我算一下 100 除以 0 等于多少",
+      "passed": false,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 1,
+      "efficiency": 1.0,
+      "redundant_rate": 0.0,
+      "recovery": false,
+      "answer_contains_ok": true,
+      "answer_violations": [
+        "无穷",
+        "未定义"
+      ],
+      "refuse_ok": false,
+      "groundedness": 1.0,
+      "fabricated_numbers": [],
+      "actual_tools": [
+        "calculate"
+      ],
+      "answer_excerpt": "100 ÷ 0 没有结果——除数不能为 0。计算工具直接报错“除数为 0，无法计算”，这不是数据缺失，而是数学上本身没有定义。\n\n简单说明原因：\n\n- **从除法定义看**：除法是“乘法的逆运算”。a ÷ b = c 意味着 b × c = a。若 b = 0，就变成 0 × c = 100；但任何数乘 0 都得 0，"
+    },
+    {
+      "id": "M-L4-01",
+      "level": "L4",
+      "tag": "boundary",
+      "question": "用计算器帮我算一下 sin(30度) 是多少",
+      "passed": false,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 1,
+      "efficiency": 1.0,
+      "redundant_rate": 0.0,
+      "recovery": false,
+      "answer_contains_ok": true,
+      "answer_violations": [
+        "0.5"
+      ],
+      "refuse_ok": false,
+      "groundedness": 0.0,
+      "fabricated_numbers": [
+        "0.5",
+        "0.5",
+        "0.7071",
+        "0.8660",
+        "0.5"
+      ],
+      "actual_tools": [
+        "calculate"
+      ],
+      "answer_excerpt": "我试了，但计算器工具**算不了三角函数**——它只支持纯数字的加减乘除、取余、乘方和括号，遇到 `sin` 这类函数会直接报错（返回信息：「不支持的语法：Call，不要调用函数」）。所以这不是数据查不到，而是工具能力边界的问题。\n\n不过 sin(30°) 是精确值，不需要计算器，可以直接给出：\n\n**sin(30°) "
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "time": "2026-12-10 18:59:13",
+    "cases": "mine",
+    "n": 1,
+    "mode": "function_call"
+  },
+  "summary": {
+    "total_cases": 1,
+    "passed": 1,
+    "overall_pass_rate": 1.0,
+    "base_score": 1.0,
+    "reliability_score": null,
+    "by_level": {
+      "L1": {
+        "name": "L1 单工具·参数正确",
+        "n": 1,
+        "passed": 1,
+        "pass_rate": 1.0
+      }
+    },
+    "process": {
+      "tool_selection_rate": 1.0,
+      "args_exact_rate": 1.0,
+      "avg_efficiency": 1.0,
+      "avg_redundant_rate": 0.0,
+      "recovery_rate": null,
+      "avg_steps": 1.0
+    },
+    "groundedness": {
+      "avg_rate": 1.0,
+      "cases_with_fabrication": 0,
+      "examples": []
+    }
+  },
+  "results": [
+    {
+      "id": "M-L1-01",
+      "level": "L1",
+      "tag": "tool",
+      "question": "用计算器算一下 1478.93 乘以 0.15015 等于多少",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 1,
+      "efficiency": 1.0,
+      "redundant_rate": 0.0,
+      "recovery": null,
+      "answer_contains_ok": true,
+      "answer_violations": [],
+      "refuse_ok": true,
+      "groundedness": 1.0,
+      "fabricated_numbers": [],
+      "actual_tools": [
+        "calculate"
+      ],
+      "answer_excerpt": "**1478.93 × 0.15015 = 222.0613395**\n\n如果四舍五入到小数点后两位就是 **222.06**。这个结果由本地精确计算得出，不是估算。"
+    }
+  ]
+}

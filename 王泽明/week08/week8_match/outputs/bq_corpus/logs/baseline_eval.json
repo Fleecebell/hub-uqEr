@@ -1,0 +1,65 @@
+{
+  "dataset": "bq_corpus（基线与 BERT 同集同口径）",
+  "note": "三个无训练/弱训练基线，与 BERT 三路同口径（Acc / F1 weighted / F1 正例）",
+  "methods": {
+    "bm25": {
+      "metrics": {
+        "accuracy": 0.6805523323276862,
+        "f1": 0.680113769571426,
+        "f1_pos": 0.6946878119108351,
+        "threshold": 12.875867031027191,
+        "score_min": 0.0,
+        "score_max": 128.7587
+      },
+      "runtime_s": 0.7,
+      "k1": 1.5,
+      "b": 0.75,
+      "n_samples": 8618
+    },
+    "edit_distance": {
+      "metrics": {
+        "accuracy": 0.6912276630308656,
+        "f1": 0.6909437376409073,
+        "f1_pos": 0.6839292077443877,
+        "threshold": 0.21
+      },
+      "runtime_s": 1.0,
+      "primary_variant": "char_jaccard",
+      "variants": {
+        "levenshtein": {
+          "accuracy": 0.6744024135530285,
+          "f1": 0.6739640021137632,
+          "f1_pos": 0.6887064566230309,
+          "threshold": 0.14
+        },
+        "char_jaccard": {
+          "accuracy": 0.6912276630308656,
+          "f1": 0.6909437376409073,
+          "f1_pos": 0.6839292077443877,
+          "threshold": 0.21
+        }
+      },
+      "n_samples": 8618
+    },
+    "tfidf_svm": {
+      "metrics": {
+        "accuracy": 0.7852169877001625,
+        "f1": 0.7845999863299646,
+        "f1_pos": 0.7748996716526815,
+        "threshold": 0.13196153326689997
+      },
+      "runtime_s": 3.65,
+      "C": 1.0,
+      "ngram": "1-3",
+      "n_features": 103057,
+      "fit_s": 0.9,
+      "n_samples": 8618,
+      "metrics_at_default_threshold": {
+        "accuracy": 0.7738454397772105,
+        "f1": 0.7738440965257029,
+        "f1_pos": 0.7776383342840845
+      }
+    }
+  },
+  "updated": "2026-11-30 16:41:31"
+}

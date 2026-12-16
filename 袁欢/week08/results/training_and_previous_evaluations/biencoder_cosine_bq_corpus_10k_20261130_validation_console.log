@@ -1,0 +1,26 @@
+设备: cuda
+加载 checkpoint: C:\Users\79230\PycharmProjects\AIClass\week8-文本匹配\code\outputs\checkpoints\biencoder_cosine_bq_corpus_10k_20261130_best.pt
+训练信息: {'bert_path': 'C:\\Users\\79230\\PycharmProjects\\AIClass\\week7-安全公告证据抽取\\models\\bert-base-chinese', 'data_dir': 'C:\\Users\\79230\\PycharmProjects\\AIClass\\week8-文本匹配\\code\\data\\bq_corpus', 'loss': 'cosine', 'pool': 'mean', 'num_hidden_layers': 4, 'epochs': 3, 'batch_size': 32, 'max_length': 64, 'lr': 2e-05, 'head_lr_mult': 5.0, 'warmup_ratio': 0.1, 'grad_accum': 1, 'margin': 0.3, 'balance_train': 0, 'tag': 'bq_corpus_10k_20261130', 'seed': 42, 'log_every': 50}
+模型: BiEncoder (pool=mean, layers=4)
+参数量: 45.6M  (BERT 骨干: 45.6M)
+
+==========================================================
+BiEncoder（cosine）评估结果（validation，8,620 条）
+  阈值          : 0.6600（读自 checkpoint）
+  Accuracy      : 0.7744
+  F1 (weighted) : 0.7739
+  F1 (正例)     : 0.7842
+  AUC           : 0.8461
+
+  [口径对照] 若在本集重搜阈值 0.66：Acc 0.7744 / F1(w) 0.7739（偏乐观，仅作参考，不要拿去做方案对比）
+  图表已保存 → C:\Users\79230\PycharmProjects\AIClass\week8-文本匹配\code\outputs\figures\biencoder_cosine_bq_corpus_10k_20261130_validation_validation_sim_dist.png
+
+              precision    recall  f1-score   support
+
+         不相似       0.80      0.73      0.76      4291
+          相似       0.75      0.82      0.78      4329
+
+    accuracy                           0.77      8620
+   macro avg       0.78      0.77      0.77      8620
+weighted avg       0.78      0.77      0.77      8620
+

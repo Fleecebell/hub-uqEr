@@ -1,0 +1,182 @@
+[
+  {
+    "row_id": 1415,
+    "error_type": "FP",
+    "sentence1": "不满足要求什么意思",
+    "sentence2": "不满足条件是什么意思",
+    "label": 0,
+    "score": 0.9937551108815118,
+    "prediction": 1
+  },
+  {
+    "row_id": 2826,
+    "error_type": "FP",
+    "sentence1": "把微粒贷帮我关掉",
+    "sentence2": "怎么回事，关闭了我微粒代",
+    "label": 0,
+    "score": 0.9917498724308407,
+    "prediction": 1
+  },
+  {
+    "row_id": 2984,
+    "error_type": "FP",
+    "sentence1": "借款期限多久？",
+    "sentence2": "借款期限",
+    "label": 0,
+    "score": 0.9905767495351167,
+    "prediction": 1
+  },
+  {
+    "row_id": 3117,
+    "error_type": "FP",
+    "sentence1": "我想把微信粒贷取消掉，怎么取消",
+    "sentence2": "怎么回事，关闭了我微粒代",
+    "label": 0,
+    "score": 0.9898813157110314,
+    "prediction": 1
+  },
+  {
+    "row_id": 6616,
+    "error_type": "FP",
+    "sentence1": "撤销借款申请",
+    "sentence2": "借款失败，原申请以撤销",
+    "label": 0,
+    "score": 0.9894984147379301,
+    "prediction": 1
+  },
+  {
+    "row_id": 4021,
+    "error_type": "FP",
+    "sentence1": "身份信息输入错误是为什么",
+    "sentence2": "身份输入错误多是什么原因",
+    "label": 0,
+    "score": 0.9891418022457387,
+    "prediction": 1
+  },
+  {
+    "row_id": 5617,
+    "error_type": "FP",
+    "sentence1": "还款日期可否变更",
+    "sentence2": "更换还款日期",
+    "label": 0,
+    "score": 0.9887130037172907,
+    "prediction": 1
+  },
+  {
+    "row_id": 2792,
+    "error_type": "FP",
+    "sentence1": "你好，我的贷款提前还了，我买房需要一份贷款结清证明，你能提供给我吗",
+    "sentence2": "你好，我需要提供结清证明",
+    "label": 0,
+    "score": 0.9872713908161045,
+    "prediction": 1
+  },
+  {
+    "row_id": 7475,
+    "error_type": "FP",
+    "sentence1": "我开通了还能关掉不开吗？",
+    "sentence2": "怎么回事，关闭了我微粒代",
+    "label": 0,
+    "score": 0.9867276675767634,
+    "prediction": 1
+  },
+  {
+    "row_id": 5533,
+    "error_type": "FP",
+    "sentence1": "预留号码已换",
+    "sentence2": "银行预留手机号不对",
+    "label": 0,
+    "score": 0.9859485730250902,
+    "prediction": 1
+  },
+  {
+    "row_id": 6490,
+    "error_type": "FN",
+    "sentence1": "我怎麼不能還款啊？",
+    "sentence2": "今天要还款怎么还不成",
+    "label": 1,
+    "score": 0.006471391831845827,
+    "prediction": 0
+  },
+  {
+    "row_id": 6655,
+    "error_type": "FN",
+    "sentence1": "我现在12万贷款额度我借4万多久放款",
+    "sentence2": "一般情况下什么时候可以到到账了就会收到短信",
+    "label": 1,
+    "score": 0.006989170764615318,
+    "prediction": 0
+  },
+  {
+    "row_id": 2430,
+    "error_type": "FN",
+    "sentence1": "借款多尔到账",
+    "sentence2": "24点之后不能放款吗",
+    "label": 1,
+    "score": 0.008972353869701851,
+    "prediction": 0
+  },
+  {
+    "row_id": 6899,
+    "error_type": "FN",
+    "sentence1": "怎麼沒有通知呢？",
+    "sentence2": "怎么都收不到短信为什么",
+    "label": 1,
+    "score": 0.012638431526951186,
+    "prediction": 0
+  },
+  {
+    "row_id": 5873,
+    "error_type": "FN",
+    "sentence1": "不能提前全额还款？",
+    "sentence2": "你好我想问一下我要是借钱后可以一次性还清吗？",
+    "label": 1,
+    "score": 0.013399239642244824,
+    "prediction": 0
+  },
+  {
+    "row_id": 911,
+    "error_type": "FN",
+    "sentence1": "每个月什么时候涨额度",
+    "sentence2": "额度是全款还完才提升的吗",
+    "label": 1,
+    "score": 0.013762434297175686,
+    "prediction": 0
+  },
+  {
+    "row_id": 3283,
+    "error_type": "FN",
+    "sentence1": "我现在借款500然后9月10号左右全部还款的话利息多少？",
+    "sentence2": "比如五千分五期怎么算",
+    "label": 1,
+    "score": 0.01475179206224263,
+    "prediction": 0
+  },
+  {
+    "row_id": 6886,
+    "error_type": "FN",
+    "sentence1": "4月4号借钱，5月4号前提前还钱，不扣钱吗？",
+    "sentence2": "一次性还清是否还需要利息？",
+    "label": 1,
+    "score": 0.015387356616587688,
+    "prediction": 0
+  },
+  {
+    "row_id": 8232,
+    "error_type": "FN",
+    "sentence1": "如果获取权限",
+    "sentence2": "怎样才算受邀微信用户",
+    "label": 1,
+    "score": 0.01623472953590596,
+    "prediction": 0
+  },
+  {
+    "row_id": 5221,
+    "error_type": "FN",
+    "sentence1": "24小时在线，要等多长时间",
+    "sentence2": "没有怎么还不打电话来核实",
+    "label": 1,
+    "score": 0.016460639004170347,
+    "prediction": 0
+  }
+]

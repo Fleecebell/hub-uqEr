@@ -1,0 +1,21 @@
+{
+  "dataset": "afqmc / validation.jsonl（全量 4,316 条）",
+  "note": "三个无训练/弱训练基线，与 BERT 三路同口径（Acc / F1 weighted / F1 正例）",
+  "methods": {
+    "bm25": {
+      "metrics": {
+        "accuracy": 0.6306765523632993,
+        "f1": 0.6251921014683626,
+        "f1_pos": 0.3739198743126473,
+        "threshold": 30.535530841875115,
+        "score_min": 0.9354,
+        "score_max": 198.2693
+      },
+      "runtime_s": 1.07,
+      "k1": 1.5,
+      "b": 0.75,
+      "n_samples": 4316
+    }
+  },
+  "updated": "2026-12-02 22:59:04"
+}

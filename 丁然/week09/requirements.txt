@@ -1,0 +1,4 @@
+# 本项目零第三方依赖：HTTP 走 urllib，安全求值走 ast，时区走 zoneinfo。
+# 因此不需要 pip install，只要 Python >= 3.9 即可直接运行。
+#
+# 若想改用官方 openai SDK（可选，不安装也能跑），把 agent/llm.py 换成 OpenAI 客户端即可。

@@ -1,0 +1,182 @@
+[
+  {
+    "row_id": 1454,
+    "error_type": "FP",
+    "sentence1": "需绑定银行卡",
+    "sentence2": "绑定银行卡",
+    "label": 0,
+    "score": 0.8333333333333334,
+    "prediction": 1
+  },
+  {
+    "row_id": 5481,
+    "error_type": "FP",
+    "sentence1": "怎么获得优惠卷",
+    "sentence2": "怎么获得免息优惠卷",
+    "label": 0,
+    "score": 0.7777777777777778,
+    "prediction": 1
+  },
+  {
+    "row_id": 5699,
+    "error_type": "FP",
+    "sentence1": "银行卡转入微众卡有限额吗？",
+    "sentence2": "微众银行转出有限额吗？",
+    "label": 0,
+    "score": 0.7692307692307693,
+    "prediction": 1
+  },
+  {
+    "row_id": 6101,
+    "error_type": "FP",
+    "sentence1": "我指的是可以用微粒贷的款还信用卡的钱吗？",
+    "sentence2": "我可以用信用卡还微粒贷贷款吗？",
+    "label": 0,
+    "score": 0.7647058823529411,
+    "prediction": 1
+  },
+  {
+    "row_id": 8223,
+    "error_type": "FP",
+    "sentence1": "下载微众银行APP",
+    "sentence2": "微众银行APP",
+    "label": 0,
+    "score": 0.75,
+    "prediction": 1
+  },
+  {
+    "row_id": 5444,
+    "error_type": "FP",
+    "sentence1": "为什么不能微信还款",
+    "sentence2": "为什么我不能还款",
+    "label": 0,
+    "score": 0.7,
+    "prediction": 1
+  },
+  {
+    "row_id": 263,
+    "error_type": "FP",
+    "sentence1": "为什么综合评估未能通过",
+    "sentence2": "为什么都是综合评估为通过",
+    "label": 0,
+    "score": 0.6923076923076923,
+    "prediction": 1
+  },
+  {
+    "row_id": 529,
+    "error_type": "FP",
+    "sentence1": "这个没有违约金是什么意思",
+    "sentence2": "那个违约金是什么意思",
+    "label": 0,
+    "score": 0.6923076923076923,
+    "prediction": 1
+  },
+  {
+    "row_id": 4165,
+    "error_type": "FP",
+    "sentence1": "免息",
+    "sentence2": "免息吗",
+    "label": 0,
+    "score": 0.6666666666666666,
+    "prediction": 1
+  },
+  {
+    "row_id": 5174,
+    "error_type": "FP",
+    "sentence1": "财付通绑定银行卡",
+    "sentence2": "财付通绑定银行卡如何下载",
+    "label": 0,
+    "score": 0.6666666666666666,
+    "prediction": 1
+  },
+  {
+    "row_id": 27,
+    "error_type": "FN",
+    "sentence1": "刚才手机没有信号",
+    "sentence2": "不好意思，错过了审核电话",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 50,
+    "error_type": "FN",
+    "sentence1": "无法查到",
+    "sentence2": "钱包没显示",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 106,
+    "error_type": "FN",
+    "sentence1": "关闭微粒贷",
+    "sentence2": "取消吧",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 124,
+    "error_type": "FN",
+    "sentence1": "更改联系电话",
+    "sentence2": "怎样换手机号绑定",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 142,
+    "error_type": "FN",
+    "sentence1": "要退",
+    "sentence2": "微粒贷没用过，怎么关闭",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 144,
+    "error_type": "FN",
+    "sentence1": "/睡什么时候有资格",
+    "sentence2": "合适才能邀请我使用微粒贷",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 157,
+    "error_type": "FN",
+    "sentence1": "多久放贷",
+    "sentence2": "、申请几天到账",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 246,
+    "error_type": "FN",
+    "sentence1": "怎么样更改号码",
+    "sentence2": "换手机",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 282,
+    "error_type": "FN",
+    "sentence1": "微贷的资格",
+    "sentence2": "想成为会员呢",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 358,
+    "error_type": "FN",
+    "sentence1": "不符合借钱要求",
+    "sentence2": "一直显示未满足微众银行申请条件",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  }
+]

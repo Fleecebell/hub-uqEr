@@ -1,0 +1,11 @@
+{
+  "model_type": "crossencoder",
+  "split": "test",
+  "n_samples": 12500,
+  "accuracy": 0.8072,
+  "f1_weighted": 0.8032186774628117,
+  "f1_pos": 0.8312088527805015,
+  "decision": "argmax",
+  "checkpoint": "F:\\ML\\Learning\\NLP_learn\\code\\lcqmc\\outputs\\checkpoints\\crossencoder_best.pt",
+  "model_name_or_path": "bert-base-chinese"
+}

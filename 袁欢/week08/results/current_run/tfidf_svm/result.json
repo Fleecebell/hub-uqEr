@@ -1,0 +1,130 @@
+{
+  "threshold_source": "validation",
+  "configuration": {
+    "C": 1.0,
+    "ngram": [
+      1,
+      3
+    ],
+    "min_df": 2,
+    "max_features": 300000,
+    "n_features": 41885,
+    "fit_source": "train only",
+    "random_state": 42,
+    "n_iter": 45
+  },
+  "validation": {
+    "accuracy": 0.699767981438515,
+    "f1_weighted": 0.6997062889844201,
+    "f1_pos": 0.7047010497489731,
+    "auc": 0.7663182067749768,
+    "threshold": -0.05989794817996241,
+    "n_samples": 8620,
+    "confusion_matrix": [
+      [
+        2944,
+        1347
+      ],
+      [
+        1241,
+        3088
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.7034647550776583,
+        "recall": 0.6860871591703566,
+        "f1-score": 0.6946672958942898,
+        "support": 4291.0
+      },
+      "1": {
+        "precision": 0.6962795941375423,
+        "recall": 0.7133287133287133,
+        "f1-score": 0.7047010497489731,
+        "support": 4329.0
+      },
+      "accuracy": 0.699767981438515,
+      "macro avg": {
+        "precision": 0.6998721746076002,
+        "recall": 0.6997079362495349,
+        "f1-score": 0.6996841728216314,
+        "support": 8620.0
+      },
+      "weighted avg": {
+        "precision": 0.6998563372458992,
+        "recall": 0.699767981438515,
+        "f1-score": 0.6997062889844201,
+        "support": 8620.0
+      }
+    }
+  },
+  "test": {
+    "accuracy": 0.6888631090487239,
+    "f1_weighted": 0.6888244994793017,
+    "f1_pos": 0.6956423059464367,
+    "auc": 0.7520043707052468,
+    "threshold": -0.05989794817996241,
+    "n_samples": 8620,
+    "confusion_matrix": [
+      [
+        2873,
+        1365
+      ],
+      [
+        1317,
+        3065
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.6856801909307876,
+        "recall": 0.6779141104294478,
+        "f1-score": 0.6817750355956336,
+        "support": 4238.0
+      },
+      "1": {
+        "precision": 0.6918735891647856,
+        "recall": 0.6994523048836148,
+        "f1-score": 0.6956423059464367,
+        "support": 4382.0
+      },
+      "accuracy": 0.6888631090487239,
+      "macro avg": {
+        "precision": 0.6887768900477866,
+        "recall": 0.6886832076565312,
+        "f1-score": 0.6887086707710351,
+        "support": 8620.0
+      },
+      "weighted avg": {
+        "precision": 0.6888286214483491,
+        "recall": 0.6888631090487239,
+        "f1-score": 0.6888244994793017,
+        "support": 8620.0
+      }
+    }
+  },
+  "method": "tfidf_svm",
+  "dataset": "bq_corpus",
+  "data_manifest": {
+    "train": {
+      "path": "C:\\Users\\79230\\PycharmProjects\\AIClass\\week8-文本匹配\\code\\data\\bq_corpus\\train_sample_10k.jsonl",
+      "sha256": "e86e5de8dbc4aad88983cc2cfd50b563dc1d9edfc0581c13cbafa4ee9e901fea",
+      "n_samples": 10000,
+      "positives": 4986
+    },
+    "validation": {
+      "path": "C:\\Users\\79230\\PycharmProjects\\AIClass\\week8-文本匹配\\code\\data\\bq_corpus\\validation.jsonl",
+      "sha256": "180efde2882725d36e4f85a5add24b11ba5371925f97cb634a1b24c8cb8e5f65",
+      "n_samples": 8620,
+      "positives": 4329
+    },
+    "test": {
+      "path": "C:\\Users\\79230\\PycharmProjects\\AIClass\\week8-文本匹配\\code\\data\\bq_corpus\\test.jsonl",
+      "sha256": "e37d73af5f8e2eb552a7c9bca0e587cec09c1b6b28a9b61efea0362715489c20",
+      "n_samples": 8620,
+      "positives": 4382
+    }
+  },
+  "evaluated_at": "2026-12-02 14:17:54",
+  "runtime_s": 2.557
+}

@@ -1,0 +1,11 @@
+openai>=1.40.0
+requests>=2.31.0
+fastapi>=0.110.0
+uvicorn>=0.29.0
+# 注意：mcp 2.x 移除了 mcp.server.fastmcp（FastMCP 被改名），
+# 与 modes/mcp/server.py 的导入方式不兼容，这里必须锁在 1.x
+mcp>=1.2.0,<2
+pydantic>=2.6.0
+# 以下仅用于自动截图与年报下载，非 Agent 运行必需
+playwright>=1.40.0
+pymupdf>=1.24.0

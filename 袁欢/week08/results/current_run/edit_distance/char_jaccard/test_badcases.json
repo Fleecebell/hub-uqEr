@@ -1,0 +1,182 @@
+[
+  {
+    "row_id": 6411,
+    "error_type": "FP",
+    "sentence1": "身份认证",
+    "sentence2": "身份证认证",
+    "label": 0,
+    "score": 1.0,
+    "prediction": 1
+  },
+  {
+    "row_id": 1023,
+    "error_type": "FP",
+    "sentence1": "为什么我不能还款",
+    "sentence2": "为什么我不能提前还款",
+    "label": 0,
+    "score": 0.8,
+    "prediction": 1
+  },
+  {
+    "row_id": 7419,
+    "error_type": "FP",
+    "sentence1": "一万元35天多少利息",
+    "sentence2": "一万元钱一天利息多少钱",
+    "label": 0,
+    "score": 0.7272727272727273,
+    "prediction": 1
+  },
+  {
+    "row_id": 363,
+    "error_type": "FP",
+    "sentence1": "查看本人还款记录",
+    "sentence2": "查看借款还款记录",
+    "label": 0,
+    "score": 0.6666666666666666,
+    "prediction": 1
+  },
+  {
+    "row_id": 2552,
+    "error_type": "FP",
+    "sentence1": "一次最多4万？",
+    "sentence2": "一次4万！最多几次",
+    "label": 0,
+    "score": 0.6666666666666666,
+    "prediction": 1
+  },
+  {
+    "row_id": 8309,
+    "error_type": "FP",
+    "sentence1": "什么时候可以再借款呢",
+    "sentence2": "什么时候可以借款成功",
+    "label": 0,
+    "score": 0.6666666666666666,
+    "prediction": 1
+  },
+  {
+    "row_id": 3834,
+    "error_type": "FP",
+    "sentence1": "你好，我手机号码换了，收不到验证码了怎么办",
+    "sentence2": "你好，手机怎么收不到验证码的？",
+    "label": 0,
+    "score": 0.65,
+    "prediction": 1
+  },
+  {
+    "row_id": 4932,
+    "error_type": "FP",
+    "sentence1": "微粒贷怎么还不开通呢？",
+    "sentence2": "微粒贷怎么开通",
+    "label": 0,
+    "score": 0.6363636363636364,
+    "prediction": 1
+  },
+  {
+    "row_id": 5995,
+    "error_type": "FP",
+    "sentence1": "为什么还不来",
+    "sentence2": "为什么还不了钱",
+    "label": 0,
+    "score": 0.625,
+    "prediction": 1
+  },
+  {
+    "row_id": 7880,
+    "error_type": "FP",
+    "sentence1": "现在为什么我不能还款",
+    "sentence2": "为什么我按时还款，现在还完了不能借了",
+    "label": 0,
+    "score": 0.625,
+    "prediction": 1
+  },
+  {
+    "row_id": 17,
+    "error_type": "FN",
+    "sentence1": "没借款，怎样关闭微粒贷",
+    "sentence2": "注销账户",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 24,
+    "error_type": "FN",
+    "sentence1": "钱可以取出来吗",
+    "sentence2": "借的款是否能提现",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 93,
+    "error_type": "FN",
+    "sentence1": "支持信用卡吗",
+    "sentence2": "那家银行",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 115,
+    "error_type": "FN",
+    "sentence1": "官网有吗",
+    "sentence2": "主页",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 141,
+    "error_type": "FN",
+    "sentence1": "10000怎么算",
+    "sentence2": "微借利息不懂",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 200,
+    "error_type": "FN",
+    "sentence1": "条件不满足",
+    "sentence2": "他说我未通过微众审批",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 275,
+    "error_type": "FN",
+    "sentence1": "想了解你们",
+    "sentence2": "什么公司",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 336,
+    "error_type": "FN",
+    "sentence1": "开通w",
+    "sentence2": "#反馈#我想办理微粒贷",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 341,
+    "error_type": "FN",
+    "sentence1": "登陆方式",
+    "sentence2": "微众银行怎样具体操作",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 343,
+    "error_type": "FN",
+    "sentence1": "取消卡",
+    "sentence2": "不要微粒贷怎么办",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  }
+]

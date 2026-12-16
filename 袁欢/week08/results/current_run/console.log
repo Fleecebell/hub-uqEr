@@ -1,0 +1,47 @@
+START bm25
+  validation: n=8620 Acc=0.6828 F1(w)=0.6828 F1(pos)=0.6847
+  test: n=8620 Acc=0.6788 F1(w)=0.6788 F1(pos)=0.6848
+DONE bm25, 0.7s
+START edit_distance
+  scoring levenshtein
+  validation: n=8620 Acc=0.6718 F1(w)=0.6716 F1(pos)=0.6814
+  test: n=8620 Acc=0.6744 F1(w)=0.6739 F1(pos)=0.6886
+  scoring char_jaccard
+  validation: n=8620 Acc=0.6885 F1(w)=0.6881 F1(pos)=0.6769
+  test: n=8620 Acc=0.6912 F1(w)=0.6909 F1(pos)=0.6838
+DONE edit_distance, 2.4s
+START tfidf_svm
+  validation: n=8620 Acc=0.6998 F1(w)=0.6997 F1(pos)=0.7047
+  test: n=8620 Acc=0.6889 F1(w)=0.6888 F1(pos)=0.6956
+DONE tfidf_svm, 2.6s
+START biencoder_cosine
+模型: BiEncoder (pool=mean, layers=4)
+参数量: 45.6M  (BERT 骨干: 45.6M)
+  validation: start inference, device=cuda
+  validation: n=8620 Acc=0.7744 F1(w)=0.7739 F1(pos)=0.7842
+  test: start inference, device=cuda
+  test: n=8620 Acc=0.7690 F1(w)=0.7685 F1(pos)=0.7818
+DONE biencoder_cosine, 75.7s
+START biencoder_triplet
+模型: BiEncoder (pool=mean, layers=4)
+参数量: 45.6M  (BERT 骨干: 45.6M)
+  validation: start inference, device=cuda
+  validation: n=8620 Acc=0.7586 F1(w)=0.7584 F1(pos)=0.7663
+  test: start inference, device=cuda
+  test: n=8620 Acc=0.7515 F1(w)=0.7513 F1(pos)=0.7613
+DONE biencoder_triplet, 63.3s
+START crossencoder
+模型: CrossEncoder (layers=4)
+参数量: 45.6M  (BERT 骨干: 45.6M)
+  validation: start inference, device=cuda
+Be aware, overflowing tokens are not returned for the setting you have chosen, i.e. sequence pairs with the 'longest_first' truncation strategy. So the returned list will always be empty even if some tokens have been removed.
+Be aware, overflowing tokens are not returned for the setting you have chosen, i.e. sequence pairs with the 'longest_first' truncation strategy. So the returned list will always be empty even if some tokens have been removed.
+  validation: n=8620 Acc=0.7816 F1(w)=0.7814 F1(pos)=0.7769
+  test: start inference, device=cuda
+Be aware, overflowing tokens are not returned for the setting you have chosen, i.e. sequence pairs with the 'longest_first' truncation strategy. So the returned list will always be empty even if some tokens have been removed.
+Be aware, overflowing tokens are not returned for the setting you have chosen, i.e. sequence pairs with the 'longest_first' truncation strategy. So the returned list will always be empty even if some tokens have been removed.
+Be aware, overflowing tokens are not returned for the setting you have chosen, i.e. sequence pairs with the 'longest_first' truncation strategy. So the returned list will always be empty even if some tokens have been removed.
+Be aware, overflowing tokens are not returned for the setting you have chosen, i.e. sequence pairs with the 'longest_first' truncation strategy. So the returned list will always be empty even if some tokens have been removed.
+  test: n=8620 Acc=0.7852 F1(w)=0.7850 F1(pos)=0.7817
+DONE crossencoder, 68.9s
+ALL COMPLETED: C:\Users\79230\PycharmProjects\AIClass\week8-文本匹配\code\outputs\bq_six_methods_20261202

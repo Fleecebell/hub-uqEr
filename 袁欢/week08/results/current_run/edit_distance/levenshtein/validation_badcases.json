@@ -1,0 +1,182 @@
+[
+  {
+    "row_id": 1454,
+    "error_type": "FP",
+    "sentence1": "需绑定银行卡",
+    "sentence2": "绑定银行卡",
+    "label": 0,
+    "score": 0.8333333333333334,
+    "prediction": 1
+  },
+  {
+    "row_id": 5481,
+    "error_type": "FP",
+    "sentence1": "怎么获得优惠卷",
+    "sentence2": "怎么获得免息优惠卷",
+    "label": 0,
+    "score": 0.7777777777777778,
+    "prediction": 1
+  },
+  {
+    "row_id": 8223,
+    "error_type": "FP",
+    "sentence1": "下载微众银行APP",
+    "sentence2": "微众银行APP",
+    "label": 0,
+    "score": 0.7777777777777778,
+    "prediction": 1
+  },
+  {
+    "row_id": 529,
+    "error_type": "FP",
+    "sentence1": "这个没有违约金是什么意思",
+    "sentence2": "那个违约金是什么意思",
+    "label": 0,
+    "score": 0.75,
+    "prediction": 1
+  },
+  {
+    "row_id": 4405,
+    "error_type": "FP",
+    "sentence1": "为什么我账号没有额度",
+    "sentence2": "为什么我还完没有额度了",
+    "label": 0,
+    "score": 0.7272727272727273,
+    "prediction": 1
+  },
+  {
+    "row_id": 6005,
+    "error_type": "FP",
+    "sentence1": "什么时候可以开通借钱",
+    "sentence2": "什么时候可以在借钱啊",
+    "label": 0,
+    "score": 0.7,
+    "prediction": 1
+  },
+  {
+    "row_id": 454,
+    "error_type": "FP",
+    "sentence1": "什么时候可以开通微信借款",
+    "sentence2": "什么时候可以开始第二次借款",
+    "label": 0,
+    "score": 0.6923076923076923,
+    "prediction": 1
+  },
+  {
+    "row_id": 263,
+    "error_type": "FP",
+    "sentence1": "为什么综合评估未能通过",
+    "sentence2": "为什么都是综合评估为通过",
+    "label": 0,
+    "score": 0.6666666666666667,
+    "prediction": 1
+  },
+  {
+    "row_id": 1304,
+    "error_type": "FP",
+    "sentence1": "可以申请修改还款日期吗？",
+    "sentence2": "可以申请延迟还款日吗",
+    "label": 0,
+    "score": 0.6666666666666667,
+    "prediction": 1
+  },
+  {
+    "row_id": 1342,
+    "error_type": "FP",
+    "sentence1": "1000元五期利息是多少",
+    "sentence2": "1000元的利息是几多",
+    "label": 0,
+    "score": 0.6666666666666667,
+    "prediction": 1
+  },
+  {
+    "row_id": 26,
+    "error_type": "FN",
+    "sentence1": "已申请未接到确认电话",
+    "sentence2": "刚才电话确认没有接到",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 27,
+    "error_type": "FN",
+    "sentence1": "刚才手机没有信号",
+    "sentence2": "不好意思，错过了审核电话",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 37,
+    "error_type": "FN",
+    "sentence1": "款没到帐",
+    "sentence2": "资金未到",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 50,
+    "error_type": "FN",
+    "sentence1": "无法查到",
+    "sentence2": "钱包没显示",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 54,
+    "error_type": "FN",
+    "sentence1": "如何更改绑定电话号码",
+    "sentence2": "手机号码验证是以前的手机，怎么更改",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 56,
+    "error_type": "FN",
+    "sentence1": "为什么一部分的人有这个微粒贷，一部分人又没有",
+    "sentence2": "'为啥我不能袋",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 69,
+    "error_type": "FN",
+    "sentence1": "我根本就没有接到任何电话！",
+    "sentence2": "刚才没接到电话，请重新打过来，谢谢",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 97,
+    "error_type": "FN",
+    "sentence1": "还款期限多久",
+    "sentence2": "每月必须还款？",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 106,
+    "error_type": "FN",
+    "sentence1": "关闭微粒贷",
+    "sentence2": "取消吧",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 124,
+    "error_type": "FN",
+    "sentence1": "更改联系电话",
+    "sentence2": "怎样换手机号绑定",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  }
+]

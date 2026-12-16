@@ -1,0 +1,6 @@
+# Week9 作业依赖
+# 只在本机课程虚拟环境安装：~/ai-course/.venv/bin/python -m pip install -r requirements.txt
+# --backend mock / --self-check 不需要装任何东西；只有 --backend real 需要 openai。
+openai>=1.40.0
+
+# torch 已在 ~/ai-course/.venv 中（2.6.0，MPS 可用），加载 week05/sft_model.pt 直接复用，勿重装。

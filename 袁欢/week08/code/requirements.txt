@@ -1,0 +1,8 @@
+# 本次实测：Python 3.10.11；CUDA版torch请按README安装。
+torch==2.6.0
+transformers==4.51.3
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.5.1
+matplotlib==3.9.2
+tqdm==4.70.1

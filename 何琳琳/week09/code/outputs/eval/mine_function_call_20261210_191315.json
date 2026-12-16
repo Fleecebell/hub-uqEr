@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "time": "2026-12-10 19:13:23",
+    "cases": "mine",
+    "n": 2,
+    "mode": "function_call"
+  },
+  "summary": {
+    "total_cases": 2,
+    "passed": 0,
+    "overall_pass_rate": 0.0,
+    "base_score": null,
+    "reliability_score": 0.0,
+    "by_level": {
+      "L3": {
+        "name": "L3 失败·恢复",
+        "n": 1,
+        "passed": 0,
+        "pass_rate": 0.0
+      },
+      "L4": {
+        "name": "L4 边界·拒答",
+        "n": 1,
+        "passed": 0,
+        "pass_rate": 0.0
+      }
+    },
+    "process": {
+      "tool_selection_rate": 0.5,
+      "args_exact_rate": 0.5,
+      "avg_efficiency": 1.0,
+      "avg_redundant_rate": 0.0,
+      "recovery_rate": null,
+      "avg_steps": 0.0
+    },
+    "groundedness": {
+      "avg_rate": 0.5,
+      "cases_with_fabrication": 1,
+      "examples": [
+        {
+          "id": "M-L4-01",
+          "numbers": [
+            "0.5",
+            "0.5",
+            "57.3",
+            "0.988",
+            "0.5",
+            "37.5"
+          ]
+        }
+      ]
+    }
+  },
+  "results": [
+    {
+      "id": "M-L3-01",
+      "level": "L3",
+      "tag": "failure_recovery",
+      "question": "帮我算一下 100 除以 0 等于多少",
+      "passed": false,
+      "tool_ok": false,
+      "args_ok": false,
+      "steps_ok": false,
+      "steps": 0,
+      "efficiency": 1.0,
+      "redundant_rate": 0.0,
+      "recovery": null,
+      "answer_contains_ok": true,
+      "answer_violations": [],
+      "refuse_ok": false,
+      "groundedness": 1.0,
+      "fabricated_numbers": [],
+      "actual_tools": [],
+      "answer_excerpt": "100 ÷ 0 没有结果，这也是数学定义的边界，并非「算出来是个很大很大的数」：\n\n- **在实数（以及通常的算术）里，除以 0 是未定义的**。因为除法是乘法的逆运算，要找一个 x 使 0 × x = 100，而任何数乘 0 都得 0，永远不可能等于 100，所以无解。\n- **0 ÷ 0 同样未定义**（不是 1，"
+    },
+    {
+      "id": "M-L4-01",
+      "level": "L4",
+      "tag": "boundary",
+      "question": "用计算器帮我算一下 sin(30度) 是多少",
+      "passed": false,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 0,
+      "efficiency": 1.0,
+      "redundant_rate": 0.0,
+      "recovery": null,
+      "answer_contains_ok": true,
+      "answer_violations": [
+        "0.5"
+      ],
+      "refuse_ok": false,
+      "groundedness": 0.0,
+      "fabricated_numbers": [
+        "0.5",
+        "0.5",
+        "57.3",
+        "0.988",
+        "0.5",
+        "37.5"
+      ],
+      "actual_tools": [],
+      "answer_excerpt": "**工具做不到这一步，但答案本身有定论：sin(30°) = 0.5（精确值）。**\n\n说明一下：\n\n- 我的计算器只支持 `+ - * / // % **` 和括号，**不支持三角函数**，所以 `sin(30)` 这类表达式传进去会直接报错。我不会假装算出一个数给你。\n- 不过 sin(30°) 是标准特殊角的值，"
+    }
+  ]
+}

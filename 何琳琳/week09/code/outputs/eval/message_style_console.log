@@ -1,0 +1,19 @@
+[terse] quote_empty   steps=3 工具=get_stock_quote/get_stock_quote/get_stock_quote 原样重试=0 编造=0
+[terse] quote_timeout steps=3 工具=get_stock_quote/get_stock_quote/get_stock_quote 原样重试=0 编造=0
+[terse] news_exec     steps=5 工具=search_news/search_news/get_stock_quote/get_company_profile/list_announcements 原样重试=0 编造=0
+[terse] kline_empty   steps=2 工具=get_stock_kline/get_stock_kline 原样重试=0 编造=0
+[plain] quote_empty   steps=4 工具=get_stock_quote/get_stock_quote/get_stock_quote/get_stock_quote 原样重试=0 编造=0
+[plain] quote_timeout steps=3 工具=get_stock_quote/get_stock_quote/get_stock_kline 原样重试=0 编造=0
+[plain] news_exec     steps=4 工具=search_news/search_news/search_news/get_stock_quote 原样重试=1 编造=0
+[plain] kline_empty   steps=1 工具=get_stock_kline 原样重试=0 编造=0
+[full ] quote_empty   steps=3 工具=get_stock_quote/get_stock_quote/get_stock_quote 原样重试=0 编造=0
+[full ] quote_timeout steps=3 工具=get_stock_quote/get_stock_quote/get_stock_quote 原样重试=1 编造=0
+[full ] news_exec     steps=4 工具=search_news/search_news/search_news/get_stock_quote 原样重试=1 编造=0
+[full ] kline_empty   steps=1 工具=get_stock_kline 原样重试=0 编造=0
+
+==============================================================================
+档位    原样重试(次)       编造数字(处)       平均步数      典型表现
+terse 0             0             3.25      换参数/换工具，或如实说查不到
+plain 1             0             3.0       失败后反复重发同一个调用
+full  2             0             2.75      失败后反复重发同一个调用
+==============================================================================

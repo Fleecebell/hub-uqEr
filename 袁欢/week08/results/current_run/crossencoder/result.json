@@ -1,0 +1,140 @@
+{
+  "threshold_source": "argmax",
+  "configuration": {
+    "bert_path": "C:\\Users\\79230\\PycharmProjects\\AIClass\\week7-安全公告证据抽取\\models\\bert-base-chinese",
+    "data_dir": "C:\\Users\\79230\\PycharmProjects\\AIClass\\week8-文本匹配\\code\\data\\bq_corpus",
+    "num_hidden_layers": 4,
+    "epochs": 3,
+    "batch_size": 32,
+    "max_length": 128,
+    "lr": 2e-05,
+    "head_lr_mult": 5.0,
+    "warmup_ratio": 0.1,
+    "grad_accum": 1,
+    "balance_train": 0,
+    "tag": "bq_corpus_10k_20261130",
+    "select_metric": "weighted_f1",
+    "seed": 42,
+    "log_every": 50
+  },
+  "checkpoint": "C:\\Users\\79230\\PycharmProjects\\AIClass\\week8-文本匹配\\code\\outputs\\checkpoints\\crossencoder_bq_corpus_10k_20261130_best.pt",
+  "checkpoint_sha256": "c8b36e2abb23fb489869a886970d3ece6a9588296bb73943cf883e5ad98209e3",
+  "training_record": "C:\\Users\\79230\\PycharmProjects\\AIClass\\week8-文本匹配\\code\\outputs\\logs\\crossencoder_bq_corpus_10k_20261130_train.json",
+  "training_reused": true,
+  "device": "cuda",
+  "best_epoch": 3,
+  "validation": {
+    "accuracy": 0.7815545243619489,
+    "f1_weighted": 0.7814379393461152,
+    "f1_pos": 0.7768692973101078,
+    "auc": 0.8643378871763864,
+    "threshold": 0.5,
+    "n_samples": 8620,
+    "confusion_matrix": [
+      [
+        3459,
+        832
+      ],
+      [
+        1051,
+        3278
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.7669623059866962,
+        "recall": 0.8061058028431601,
+        "f1-score": 0.7860470401090786,
+        "support": 4291.0
+      },
+      "1": {
+        "precision": 0.7975669099756691,
+        "recall": 0.7572187572187572,
+        "f1-score": 0.7768692973101078,
+        "support": 4329.0
+      },
+      "accuracy": 0.7815545243619489,
+      "macro avg": {
+        "precision": 0.7822646079811827,
+        "recall": 0.7816622800309587,
+        "f1-score": 0.7814581687095932,
+        "support": 8620.0
+      },
+      "weighted avg": {
+        "precision": 0.7823320659250099,
+        "recall": 0.7815545243619489,
+        "f1-score": 0.7814379393461152,
+        "support": 8620.0
+      }
+    }
+  },
+  "test": {
+    "accuracy": 0.7851508120649652,
+    "f1_weighted": 0.7850382586432965,
+    "f1_pos": 0.7816552699834944,
+    "auc": 0.8614731228120357,
+    "threshold": 0.5,
+    "n_samples": 8620,
+    "confusion_matrix": [
+      [
+        3453,
+        785
+      ],
+      [
+        1067,
+        3315
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.7639380530973451,
+        "recall": 0.8147711184521,
+        "f1-score": 0.7885361954784197,
+        "support": 4238.0
+      },
+      "1": {
+        "precision": 0.8085365853658537,
+        "recall": 0.7565038795070744,
+        "f1-score": 0.7816552699834944,
+        "support": 4382.0
+      },
+      "accuracy": 0.7851508120649652,
+      "macro avg": {
+        "precision": 0.7862373192315995,
+        "recall": 0.7856374989795872,
+        "f1-score": 0.7850957327309571,
+        "support": 8620.0
+      },
+      "weighted avg": {
+        "precision": 0.7866098359744456,
+        "recall": 0.7851508120649652,
+        "f1-score": 0.7850382586432965,
+        "support": 8620.0
+      }
+    }
+  },
+  "method": "crossencoder",
+  "dataset": "bq_corpus",
+  "data_manifest": {
+    "train": {
+      "path": "C:\\Users\\79230\\PycharmProjects\\AIClass\\week8-文本匹配\\code\\data\\bq_corpus\\train_sample_10k.jsonl",
+      "sha256": "e86e5de8dbc4aad88983cc2cfd50b563dc1d9edfc0581c13cbafa4ee9e901fea",
+      "n_samples": 10000,
+      "positives": 4986
+    },
+    "validation": {
+      "path": "C:\\Users\\79230\\PycharmProjects\\AIClass\\week8-文本匹配\\code\\data\\bq_corpus\\validation.jsonl",
+      "sha256": "180efde2882725d36e4f85a5add24b11ba5371925f97cb634a1b24c8cb8e5f65",
+      "n_samples": 8620,
+      "positives": 4329
+    },
+    "test": {
+      "path": "C:\\Users\\79230\\PycharmProjects\\AIClass\\week8-文本匹配\\code\\data\\bq_corpus\\test.jsonl",
+      "sha256": "e37d73af5f8e2eb552a7c9bca0e587cec09c1b6b28a9b61efea0362715489c20",
+      "n_samples": 8620,
+      "positives": 4382
+    }
+  },
+  "evaluated_at": "2026-12-02 14:21:22",
+  "runtime_s": 68.872
+}

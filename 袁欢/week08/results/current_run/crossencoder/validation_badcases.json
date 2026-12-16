@@ -1,0 +1,182 @@
+[
+  {
+    "row_id": 4165,
+    "error_type": "FP",
+    "sentence1": "免息",
+    "sentence2": "免息吗",
+    "label": 0,
+    "score": 0.9877451478407828,
+    "prediction": 1
+  },
+  {
+    "row_id": 7037,
+    "error_type": "FP",
+    "sentence1": "能申请延期还款吗？",
+    "sentence2": "申请延期还款",
+    "label": 0,
+    "score": 0.986762651901661,
+    "prediction": 1
+  },
+  {
+    "row_id": 1439,
+    "error_type": "FP",
+    "sentence1": "我的微众银行为何登陆不了",
+    "sentence2": "银行下载了，怎么不能登陆",
+    "label": 0,
+    "score": 0.9860266948763216,
+    "prediction": 1
+  },
+  {
+    "row_id": 4692,
+    "error_type": "FP",
+    "sentence1": "电话没接到，去卫生间了啊",
+    "sentence2": "没接到电话",
+    "label": 0,
+    "score": 0.9855155084758588,
+    "prediction": 1
+  },
+  {
+    "row_id": 6878,
+    "error_type": "FP",
+    "sentence1": "前面打电话没接到",
+    "sentence2": "没接到电话",
+    "label": 0,
+    "score": 0.9854465211363973,
+    "prediction": 1
+  },
+  {
+    "row_id": 2903,
+    "error_type": "FP",
+    "sentence1": "怎么更改手机号",
+    "sentence2": "能否换个手机号",
+    "label": 0,
+    "score": 0.9850611544831411,
+    "prediction": 1
+  },
+  {
+    "row_id": 3403,
+    "error_type": "FP",
+    "sentence1": "请问提示未满足微众银行审批要求是什么意思",
+    "sentence2": "未满足审批怎么办",
+    "label": 0,
+    "score": 0.9846604387866535,
+    "prediction": 1
+  },
+  {
+    "row_id": 7165,
+    "error_type": "FP",
+    "sentence1": "为满足银行审批要求是怎么回事",
+    "sentence2": "怎么满足审批要求",
+    "label": 0,
+    "score": 0.9834565700690034,
+    "prediction": 1
+  },
+  {
+    "row_id": 1342,
+    "error_type": "FP",
+    "sentence1": "1000元五期利息是多少",
+    "sentence2": "1000元的利息是几多",
+    "label": 0,
+    "score": 0.9829381610023011,
+    "prediction": 1
+  },
+  {
+    "row_id": 529,
+    "error_type": "FP",
+    "sentence1": "这个没有违约金是什么意思",
+    "sentence2": "那个违约金是什么意思",
+    "label": 0,
+    "score": 0.9824112970503885,
+    "prediction": 1
+  },
+  {
+    "row_id": 3297,
+    "error_type": "FN",
+    "sentence1": "我只借几天可以吗",
+    "sentence2": "能不分期，一次性还款吗",
+    "label": 1,
+    "score": 0.0034893607810241077,
+    "prediction": 0
+  },
+  {
+    "row_id": 5137,
+    "error_type": "FN",
+    "sentence1": "单笔最多贷几万一天最多货几万",
+    "sentence2": "一次性代最高额度会通过吗",
+    "label": 1,
+    "score": 0.004598525624829422,
+    "prediction": 0
+  },
+  {
+    "row_id": 971,
+    "error_type": "FN",
+    "sentence1": "什么事到帐",
+    "sentence2": "24点之后不能放款吗",
+    "label": 1,
+    "score": 0.007099765413790047,
+    "prediction": 0
+  },
+  {
+    "row_id": 1260,
+    "error_type": "FN",
+    "sentence1": "延迟一天还款有什么后果",
+    "sentence2": "有逾期对信用有影响吗？",
+    "label": 1,
+    "score": 0.0072273953859862215,
+    "prediction": 0
+  },
+  {
+    "row_id": 148,
+    "error_type": "FN",
+    "sentence1": "为什么我没满足审批要求？",
+    "sentence2": "不通过怎么办",
+    "label": 1,
+    "score": 0.007993097304026961,
+    "prediction": 0
+  },
+  {
+    "row_id": 4979,
+    "error_type": "FN",
+    "sentence1": "你好、我卡里面有钱的。",
+    "sentence2": "你好为什么还没扣出还款",
+    "label": 1,
+    "score": 0.008894665268141358,
+    "prediction": 0
+  },
+  {
+    "row_id": 7481,
+    "error_type": "FN",
+    "sentence1": "17点之前没转入怎么办",
+    "sentence2": "12号当天还款算不算逾期？",
+    "label": 1,
+    "score": 0.011552983432767755,
+    "prediction": 0
+  },
+  {
+    "row_id": 6210,
+    "error_type": "FN",
+    "sentence1": "我的信息会不会泄露",
+    "sentence2": "想了解有风险不",
+    "label": 1,
+    "score": 0.012108168915140402,
+    "prediction": 0
+  },
+  {
+    "row_id": 1223,
+    "error_type": "FN",
+    "sentence1": "不得、不会操作、拆不了",
+    "sentence2": "下载好了怎么用呀",
+    "label": 1,
+    "score": 0.012260856446476518,
+    "prediction": 0
+  },
+  {
+    "row_id": 929,
+    "error_type": "FN",
+    "sentence1": "21日还款",
+    "sentence2": "一次还清怎么还",
+    "label": 1,
+    "score": 0.01319879931151407,
+    "prediction": 0
+  }
+]

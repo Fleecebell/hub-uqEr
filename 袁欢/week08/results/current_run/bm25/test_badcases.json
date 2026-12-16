@@ -1,0 +1,182 @@
+[
+  {
+    "row_id": 2199,
+    "error_type": "FP",
+    "sentence1": "提示身份信息填写错误次数过多，无法继续借钱，但是没填写错误啊，之前也没借过，如何解决！",
+    "sentence2": "身份证信息填写错误次数过多，无法继续借钱",
+    "label": 0,
+    "score": 126.74812066322033,
+    "prediction": 1
+  },
+  {
+    "row_id": 1683,
+    "error_type": "FP",
+    "sentence1": "抢购的iphone7有没有发票",
+    "sentence2": "iphone7支付",
+    "label": 0,
+    "score": 90.76061405431204,
+    "prediction": 1
+  },
+  {
+    "row_id": 2792,
+    "error_type": "FP",
+    "sentence1": "你好，我的贷款提前还了，我买房需要一份贷款结清证明，你能提供给我吗",
+    "sentence2": "你好，我需要提供结清证明",
+    "label": 0,
+    "score": 72.41661839296621,
+    "prediction": 1
+  },
+  {
+    "row_id": 7658,
+    "error_type": "FP",
+    "sentence1": "我持有齐鲁稳固21是6000元明天到期，怎么微众发的短信和微信提示我是3000元到期，不对呀！",
+    "sentence2": "齐鲁稳固21有保障吗？",
+    "label": 0,
+    "score": 71.83433803485099,
+    "prediction": 1
+  },
+  {
+    "row_id": 45,
+    "error_type": "FP",
+    "sentence1": "为什么显示说身份信息输入多次错误？无法借款？我的身份证后四位并没有输入错误啊",
+    "sentence2": "怎么老是显示身份证输入错误啊",
+    "label": 0,
+    "score": 68.25941544447936,
+    "prediction": 1
+  },
+  {
+    "row_id": 7360,
+    "error_type": "FP",
+    "sentence1": "您好，请问招商银行日提现限额是多少？",
+    "sentence2": "活期提现限额是多少？",
+    "label": 0,
+    "score": 64.46818412712841,
+    "prediction": 1
+  },
+  {
+    "row_id": 3834,
+    "error_type": "FP",
+    "sentence1": "你好，我手机号码换了，收不到验证码了怎么办",
+    "sentence2": "你好，手机怎么收不到验证码的？",
+    "label": 0,
+    "score": 62.88710496181812,
+    "prediction": 1
+  },
+  {
+    "row_id": 236,
+    "error_type": "FP",
+    "sentence1": "iphone7的抢购",
+    "sentence2": "Iphone7有其他颜色吗？",
+    "label": 0,
+    "score": 62.24012744802318,
+    "prediction": 1
+  },
+  {
+    "row_id": 693,
+    "error_type": "FP",
+    "sentence1": "众享太平90知道什么时候会有售吗",
+    "sentence2": "众享太平90是否是5万起购",
+    "label": 0,
+    "score": 60.841041246122195,
+    "prediction": 1
+  },
+  {
+    "row_id": 4175,
+    "error_type": "FP",
+    "sentence1": "iphone7抢购",
+    "sentence2": "抢iPhone7的活动怎么报价",
+    "label": 0,
+    "score": 60.134348539104224,
+    "prediction": 1
+  },
+  {
+    "row_id": 17,
+    "error_type": "FN",
+    "sentence1": "没借款，怎样关闭微粒贷",
+    "sentence2": "注销账户",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 24,
+    "error_type": "FN",
+    "sentence1": "钱可以取出来吗",
+    "sentence2": "借的款是否能提现",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 93,
+    "error_type": "FN",
+    "sentence1": "支持信用卡吗",
+    "sentence2": "那家银行",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 115,
+    "error_type": "FN",
+    "sentence1": "官网有吗",
+    "sentence2": "主页",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 141,
+    "error_type": "FN",
+    "sentence1": "10000怎么算",
+    "sentence2": "微借利息不懂",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 200,
+    "error_type": "FN",
+    "sentence1": "条件不满足",
+    "sentence2": "他说我未通过微众审批",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 275,
+    "error_type": "FN",
+    "sentence1": "想了解你们",
+    "sentence2": "什么公司",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 336,
+    "error_type": "FN",
+    "sentence1": "开通w",
+    "sentence2": "#反馈#我想办理微粒贷",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 341,
+    "error_type": "FN",
+    "sentence1": "登陆方式",
+    "sentence2": "微众银行怎样具体操作",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 343,
+    "error_type": "FN",
+    "sentence1": "取消卡",
+    "sentence2": "不要微粒贷怎么办",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  }
+]

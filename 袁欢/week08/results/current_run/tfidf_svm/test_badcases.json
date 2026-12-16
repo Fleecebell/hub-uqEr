@@ -1,0 +1,182 @@
+[
+  {
+    "row_id": 719,
+    "error_type": "FP",
+    "sentence1": "一般申请后多久会来电话",
+    "sentence2": "我一直在等待电话确认",
+    "label": 0,
+    "score": 1.7579791213357887,
+    "prediction": 1
+  },
+  {
+    "row_id": 1549,
+    "error_type": "FP",
+    "sentence1": "我一直在等待电话确认",
+    "sentence2": "a错过了两个电话，什么时候来电话",
+    "label": 0,
+    "score": 1.5754830687163033,
+    "prediction": 1
+  },
+  {
+    "row_id": 266,
+    "error_type": "FP",
+    "sentence1": "一搬什么时候打电话",
+    "sentence2": "我一直在等待电话确认",
+    "label": 0,
+    "score": 1.5152488996403106,
+    "prediction": 1
+  },
+  {
+    "row_id": 1117,
+    "error_type": "FP",
+    "sentence1": "为何没人员联系？",
+    "sentence2": "多久联系我",
+    "label": 0,
+    "score": 1.4048328558529497,
+    "prediction": 1
+  },
+  {
+    "row_id": 5803,
+    "error_type": "FP",
+    "sentence1": "我微信里没有微粒贷。这么搞得",
+    "sentence2": "为什么不满足微粒贷的申请要求？",
+    "label": 0,
+    "score": 1.3575226107838845,
+    "prediction": 1
+  },
+  {
+    "row_id": 8450,
+    "error_type": "FP",
+    "sentence1": "为什么我无法借贷？显示未满足条件呢",
+    "sentence2": "不符合标准",
+    "label": 0,
+    "score": 1.3477195293544915,
+    "prediction": 1
+  },
+  {
+    "row_id": 8534,
+    "error_type": "FP",
+    "sentence1": "4:怎么计息",
+    "sentence2": "利率优惠",
+    "label": 0,
+    "score": 1.3365489667951131,
+    "prediction": 1
+  },
+  {
+    "row_id": 4860,
+    "error_type": "FP",
+    "sentence1": "修改绑定卡",
+    "sentence2": "修改收款账户",
+    "label": 0,
+    "score": 1.3145541124938425,
+    "prediction": 1
+  },
+  {
+    "row_id": 5845,
+    "error_type": "FP",
+    "sentence1": "好的，我试试，怎么换卡呢？",
+    "sentence2": "不是，银行卡绑定手机号更改",
+    "label": 0,
+    "score": 1.2998390001619182,
+    "prediction": 1
+  },
+  {
+    "row_id": 3544,
+    "error_type": "FP",
+    "sentence1": "不满足要求什么意思",
+    "sentence2": "不符合标准",
+    "label": 0,
+    "score": 1.2669550517722703,
+    "prediction": 1
+  },
+  {
+    "row_id": 8541,
+    "error_type": "FN",
+    "sentence1": "延期还款会不会影响征信",
+    "sentence2": "我要咨询问题自己办的分期怎么还超过一天会影响什么",
+    "label": 1,
+    "score": -1.8970275466962765,
+    "prediction": 0
+  },
+  {
+    "row_id": 5872,
+    "error_type": "FN",
+    "sentence1": "请问还款成功，为什么又收到逾期通知？",
+    "sentence2": "我已经按照提示存款了，也说我还款成功。为什么还是说我逾期",
+    "label": 1,
+    "score": -1.735787526271048,
+    "prediction": 0
+  },
+  {
+    "row_id": 2266,
+    "error_type": "FN",
+    "sentence1": "人脸识别为什么老是失败",
+    "sentence2": "头像验证不成功为什么",
+    "label": 1,
+    "score": -1.728785420522586,
+    "prediction": 0
+  },
+  {
+    "row_id": 1174,
+    "error_type": "FN",
+    "sentence1": "微粒贷需要信用卡吗？",
+    "sentence2": "微粒贷绑定银行卡还是信用卡",
+    "label": 1,
+    "score": -1.6551727670491043,
+    "prediction": 0
+  },
+  {
+    "row_id": 329,
+    "error_type": "FN",
+    "sentence1": "今天是我的还款日，今天忘存上钱了，明天我给存上会影响我的信用吗？",
+    "sentence2": "如果到还款日，不能及时到账，会有滞纳金吗，会有不良信用记录吗",
+    "label": 1,
+    "score": -1.5915023866212457,
+    "prediction": 0
+  },
+  {
+    "row_id": 3651,
+    "error_type": "FN",
+    "sentence1": "微信绑",
+    "sentence2": "微信绑。怎么还在维护中。",
+    "label": 1,
+    "score": -1.5780641407491551,
+    "prediction": 0
+  },
+  {
+    "row_id": 196,
+    "error_type": "FN",
+    "sentence1": "为什么额度没有提高",
+    "sentence2": "为什么一次性还款，额度没有提高呢？",
+    "label": 1,
+    "score": -1.552954316468541,
+    "prediction": 0
+  },
+  {
+    "row_id": 8189,
+    "error_type": "FN",
+    "sentence1": "为什么微粒货不对我开放",
+    "sentence2": "不能提前开通吗？",
+    "label": 1,
+    "score": -1.548409409103255,
+    "prediction": 0
+  },
+  {
+    "row_id": 7623,
+    "error_type": "FN",
+    "sentence1": "图片给你看了。哪里可以提前还款啊",
+    "sentence2": "请问我本是一月3号的还款日我想今天就还本期的欠款如何操作",
+    "label": 1,
+    "score": -1.530923545623572,
+    "prediction": 0
+  },
+  {
+    "row_id": 8226,
+    "error_type": "FN",
+    "sentence1": "都是没用的，要咋打开，光闪退",
+    "sentence2": "小米系统基本上都是闪退",
+    "label": 1,
+    "score": -1.5272630505820561,
+    "prediction": 0
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.053,
+      "in_batch_acc": 0.9609,
+      "auc": 0.8026,
+      "acc@best_thr": 0.724
+    }
+  ],
+  "best_epoch": 1,
+  "best_val_auc": 0.8026,
+  "train_s": 34.0,
+  "run_id": "bi_cosine",
+  "kind": "bi",
+  "loss": "cosine",
+  "config": {
+    "epochs": 1,
+    "batch_size": 32,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_grad_norm": 1.0,
+    "tau": 0.05,
+    "margin": 0.3,
+    "max_len": 64,
+    "seed": 42,
+    "eval_batch_size": 64
+  },
+  "train_n": 400,
+  "before": {
+    "auc": 0.8003,
+    "acc@best_thr": 0.7243
+  },
+  "device": "mps · fp32"
+}

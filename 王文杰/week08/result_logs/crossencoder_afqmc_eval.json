@@ -1,0 +1,40 @@
+{
+  "method": "crossencoder_afqmc",
+  "argv": [
+    "crossencoder/evaluate.py",
+    "--ckpt",
+    "outputs/checkpoints/crossencoder_best.pt",
+    "--data_dir",
+    "data/afqmc",
+    "--tag",
+    "afqmc"
+  ],
+  "args": {
+    "ckpt": "outputs/checkpoints/crossencoder_best.pt",
+    "data_dir": "data/afqmc",
+    "bert_path": "/root/week8/code/pretrain_models/bert-base-chinese",
+    "batch_size": 64,
+    "max_length": 128,
+    "split": "validation",
+    "tag": "afqmc"
+  },
+  "env": {
+    "python": "3.12.11",
+    "platform": "Linux-5.15.0-113-generic-x86_64-with-glibc2.35",
+    "time": "2026-12-05 11:53:18",
+    "torch": "2.13.0+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "transformers": "5.5.3"
+  },
+  "runtime_s": 2.57,
+  "metrics": {
+    "accuracy": 0.656395,
+    "f1_weighted": 0.62624,
+    "f1_pos": 0.30146,
+    "n_samples": 4316
+  },
+  "split": "validation",
+  "ckpt": "/root/week8/code/outputs/checkpoints/crossencoder_best.pt",
+  "decision": "argmax"
+}

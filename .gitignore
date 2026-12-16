@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.local
+.env.bak.*
+*.tar.gz
+*.log
+.vscode/
+侯博渊/week06/experiments_thucnews/outputs/*.pt

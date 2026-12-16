@@ -1,0 +1,182 @@
+[
+  {
+    "row_id": 1023,
+    "error_type": "FP",
+    "sentence1": "为什么我不能还款",
+    "sentence2": "为什么我不能提前还款",
+    "label": 0,
+    "score": 0.8,
+    "prediction": 1
+  },
+  {
+    "row_id": 6411,
+    "error_type": "FP",
+    "sentence1": "身份认证",
+    "sentence2": "身份证认证",
+    "label": 0,
+    "score": 0.8,
+    "prediction": 1
+  },
+  {
+    "row_id": 363,
+    "error_type": "FP",
+    "sentence1": "查看本人还款记录",
+    "sentence2": "查看借款还款记录",
+    "label": 0,
+    "score": 0.75,
+    "prediction": 1
+  },
+  {
+    "row_id": 342,
+    "error_type": "FP",
+    "sentence1": "为什么我申请不了微粒贷",
+    "sentence2": "为什么我申请不了额度呢",
+    "label": 0,
+    "score": 0.7272727272727273,
+    "prediction": 1
+  },
+  {
+    "row_id": 5995,
+    "error_type": "FP",
+    "sentence1": "为什么还不来",
+    "sentence2": "为什么还不了钱",
+    "label": 0,
+    "score": 0.7142857142857143,
+    "prediction": 1
+  },
+  {
+    "row_id": 8307,
+    "error_type": "FP",
+    "sentence1": "怎么看我的额度",
+    "sentence2": "怎么我没额度",
+    "label": 0,
+    "score": 0.7142857142857143,
+    "prediction": 1
+  },
+  {
+    "row_id": 1415,
+    "error_type": "FP",
+    "sentence1": "不满足要求什么意思",
+    "sentence2": "不满足条件是什么意思",
+    "label": 0,
+    "score": 0.7,
+    "prediction": 1
+  },
+  {
+    "row_id": 8309,
+    "error_type": "FP",
+    "sentence1": "什么时候可以再借款呢",
+    "sentence2": "什么时候可以借款成功",
+    "label": 0,
+    "score": 0.7,
+    "prediction": 1
+  },
+  {
+    "row_id": 1184,
+    "error_type": "FP",
+    "sentence1": "开个结清证明",
+    "sentence2": "如何结清证明",
+    "label": 0,
+    "score": 0.6666666666666667,
+    "prediction": 1
+  },
+  {
+    "row_id": 6632,
+    "error_type": "FP",
+    "sentence1": "再次还款失败",
+    "sentence2": "有钱还款失败",
+    "label": 0,
+    "score": 0.6666666666666667,
+    "prediction": 1
+  },
+  {
+    "row_id": 5,
+    "error_type": "FN",
+    "sentence1": "能重新使用吗？",
+    "sentence2": "我微粒贷可以恢复正常吗",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 17,
+    "error_type": "FN",
+    "sentence1": "没借款，怎样关闭微粒贷",
+    "sentence2": "注销账户",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 24,
+    "error_type": "FN",
+    "sentence1": "钱可以取出来吗",
+    "sentence2": "借的款是否能提现",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 49,
+    "error_type": "FN",
+    "sentence1": "邮政银行卡不可以绑定的吗",
+    "sentence2": "问什么我绑定卡老是失败",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 93,
+    "error_type": "FN",
+    "sentence1": "支持信用卡吗",
+    "sentence2": "那家银行",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 108,
+    "error_type": "FN",
+    "sentence1": "你好我想取消刚才那笔借款怎么操作",
+    "sentence2": "一直没有受到确认电话，如何取消借款？",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 109,
+    "error_type": "FN",
+    "sentence1": "我的电话号码改为",
+    "sentence2": "修改验证码接收电话",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 115,
+    "error_type": "FN",
+    "sentence1": "官网有吗",
+    "sentence2": "主页",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 141,
+    "error_type": "FN",
+    "sentence1": "10000怎么算",
+    "sentence2": "微借利息不懂",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 150,
+    "error_type": "FN",
+    "sentence1": "你好…电话确认要等待多久",
+    "sentence2": "一般会在多久会来电话？",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  }
+]

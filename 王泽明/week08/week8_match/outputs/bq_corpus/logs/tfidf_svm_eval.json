@@ -1,0 +1,41 @@
+{
+  "method": "tfidf_svm",
+  "argv": [
+    "baseline/tfidf_svm.py"
+  ],
+  "args": {
+    "data_dir": "E:\\Miku\\homework\\week8_match\\data\\bq_corpus",
+    "split": "test",
+    "C": 1.0,
+    "ngram_min": 1,
+    "ngram_max": 3,
+    "max_features": 300000
+  },
+  "env": {
+    "python": "3.12.4",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "time": "2026-11-30 16:41:31",
+    "torch": "2.6.0+cu124",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "transformers": "4.55.0"
+  },
+  "runtime_s": 4.36,
+  "metrics": {
+    "accuracy": 0.7852169877001625,
+    "f1": 0.7845999863299646,
+    "f1_pos": 0.7748996716526815,
+    "threshold": 0.13196153326689997
+  },
+  "n_samples": 8618,
+  "split": "test",
+  "C": 1.0,
+  "ngram": "1-3",
+  "n_features": 103057,
+  "fit_s": 0.9,
+  "metrics_at_default_threshold": {
+    "accuracy": 0.7738454397772105,
+    "f1": 0.7738440965257029,
+    "f1_pos": 0.7776383342840845
+  }
+}

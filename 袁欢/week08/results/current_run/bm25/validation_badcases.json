@@ -1,0 +1,182 @@
+[
+  {
+    "row_id": 3996,
+    "error_type": "FP",
+    "sentence1": "什么时候有众享太平90？",
+    "sentence2": "众享太平90",
+    "label": 0,
+    "score": 82.69773445564978,
+    "prediction": 1
+  },
+  {
+    "row_id": 7236,
+    "error_type": "FP",
+    "sentence1": "刚才我买了齐鲁稳固21我选的本金滚入下期现在我想本金到期后进入微众卡怎么办？",
+    "sentence2": "齐鲁稳固21的到期方式？",
+    "label": 0,
+    "score": 81.46008377345369,
+    "prediction": 1
+  },
+  {
+    "row_id": 333,
+    "error_type": "FP",
+    "sentence1": "短期(齐鲁稳固21),到期自动续存至下一期，该怎么预约提取？",
+    "sentence2": "齐鲁稳固21的到期方式？",
+    "label": 0,
+    "score": 79.63761326382287,
+    "prediction": 1
+  },
+  {
+    "row_id": 3997,
+    "error_type": "FP",
+    "sentence1": "App里看不见众享太平90",
+    "sentence2": "众享太平90预告",
+    "label": 0,
+    "score": 74.99970884879176,
+    "prediction": 1
+  },
+  {
+    "row_id": 529,
+    "error_type": "FP",
+    "sentence1": "这个没有违约金是什么意思",
+    "sentence2": "那个违约金是什么意思",
+    "label": 0,
+    "score": 73.3924914199095,
+    "prediction": 1
+  },
+  {
+    "row_id": 5135,
+    "error_type": "FP",
+    "sentence1": "借款成功后的钱只能用于日常什么消费",
+    "sentence2": "借款只能用于日常什么意思？",
+    "label": 0,
+    "score": 70.9143633068596,
+    "prediction": 1
+  },
+  {
+    "row_id": 3723,
+    "error_type": "FP",
+    "sentence1": "齐鲁稳固21天",
+    "sentence2": "齐鲁稳固21的到期方式？",
+    "label": 0,
+    "score": 67.08248600153028,
+    "prediction": 1
+  },
+  {
+    "row_id": 8223,
+    "error_type": "FP",
+    "sentence1": "下载微众银行APP",
+    "sentence2": "微众银行APP",
+    "label": 0,
+    "score": 66.40300612181125,
+    "prediction": 1
+  },
+  {
+    "row_id": 5973,
+    "error_type": "FP",
+    "sentence1": "iPhone7是行货还是港版？",
+    "sentence2": "iphone7的抢购",
+    "label": 0,
+    "score": 65.89434755886002,
+    "prediction": 1
+  },
+  {
+    "row_id": 7710,
+    "error_type": "FP",
+    "sentence1": "产品本身安全吗？是不是和传统银行的定期存款一样的安全？",
+    "sentence2": "定期存款和实体银行定期存款一样吗",
+    "label": 0,
+    "score": 65.67567250533112,
+    "prediction": 1
+  },
+  {
+    "row_id": 27,
+    "error_type": "FN",
+    "sentence1": "刚才手机没有信号",
+    "sentence2": "不好意思，错过了审核电话",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 50,
+    "error_type": "FN",
+    "sentence1": "无法查到",
+    "sentence2": "钱包没显示",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 106,
+    "error_type": "FN",
+    "sentence1": "关闭微粒贷",
+    "sentence2": "取消吧",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 124,
+    "error_type": "FN",
+    "sentence1": "更改联系电话",
+    "sentence2": "怎样换手机号绑定",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 142,
+    "error_type": "FN",
+    "sentence1": "要退",
+    "sentence2": "微粒贷没用过，怎么关闭",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 144,
+    "error_type": "FN",
+    "sentence1": "/睡什么时候有资格",
+    "sentence2": "合适才能邀请我使用微粒贷",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 157,
+    "error_type": "FN",
+    "sentence1": "多久放贷",
+    "sentence2": "、申请几天到账",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 246,
+    "error_type": "FN",
+    "sentence1": "怎么样更改号码",
+    "sentence2": "换手机",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 282,
+    "error_type": "FN",
+    "sentence1": "微贷的资格",
+    "sentence2": "想成为会员呢",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  },
+  {
+    "row_id": 358,
+    "error_type": "FN",
+    "sentence1": "不符合借钱要求",
+    "sentence2": "一直显示未满足微众银行申请条件",
+    "label": 1,
+    "score": 0.0,
+    "prediction": 0
+  }
+]

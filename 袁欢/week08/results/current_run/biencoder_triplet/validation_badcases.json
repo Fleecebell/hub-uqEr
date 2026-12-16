@@ -1,0 +1,182 @@
+[
+  {
+    "row_id": 1454,
+    "error_type": "FP",
+    "sentence1": "需绑定银行卡",
+    "sentence2": "绑定银行卡",
+    "label": 0,
+    "score": 0.972285270690918,
+    "prediction": 1
+  },
+  {
+    "row_id": 6878,
+    "error_type": "FP",
+    "sentence1": "前面打电话没接到",
+    "sentence2": "没接到电话",
+    "label": 0,
+    "score": 0.9675368070602417,
+    "prediction": 1
+  },
+  {
+    "row_id": 902,
+    "error_type": "FP",
+    "sentence1": "一万日息多少",
+    "sentence2": "一万十天息多少？",
+    "label": 0,
+    "score": 0.9582170844078064,
+    "prediction": 1
+  },
+  {
+    "row_id": 7037,
+    "error_type": "FP",
+    "sentence1": "能申请延期还款吗？",
+    "sentence2": "申请延期还款",
+    "label": 0,
+    "score": 0.9556984305381775,
+    "prediction": 1
+  },
+  {
+    "row_id": 7582,
+    "error_type": "FP",
+    "sentence1": "一千元一天多少息",
+    "sentence2": "一万十天息多少？",
+    "label": 0,
+    "score": 0.9487534761428833,
+    "prediction": 1
+  },
+  {
+    "row_id": 2213,
+    "error_type": "FP",
+    "sentence1": "20000块钱5个月是多少",
+    "sentence2": "一万块十个月多还多少钱？",
+    "label": 0,
+    "score": 0.9429475665092468,
+    "prediction": 1
+  },
+  {
+    "row_id": 7413,
+    "error_type": "FP",
+    "sentence1": "怎样去取消借款",
+    "sentence2": "借款申请中如何取消借款",
+    "label": 0,
+    "score": 0.9416701793670654,
+    "prediction": 1
+  },
+  {
+    "row_id": 593,
+    "error_type": "FP",
+    "sentence1": "怎么绑定新的银行卡",
+    "sentence2": "怎样查找绑定的银行卡",
+    "label": 0,
+    "score": 0.9392955899238586,
+    "prediction": 1
+  },
+  {
+    "row_id": 4165,
+    "error_type": "FP",
+    "sentence1": "免息",
+    "sentence2": "免息吗",
+    "label": 0,
+    "score": 0.9354435205459595,
+    "prediction": 1
+  },
+  {
+    "row_id": 3138,
+    "error_type": "FP",
+    "sentence1": "为什么我没有呢？",
+    "sentence2": "为什么我没",
+    "label": 0,
+    "score": 0.9325400590896606,
+    "prediction": 1
+  },
+  {
+    "row_id": 3639,
+    "error_type": "FN",
+    "sentence1": "你好，我申请了贷款，什么时候能下来",
+    "sentence2": "为何还没有入账。",
+    "label": 1,
+    "score": -0.13404279947280884,
+    "prediction": 0
+  },
+  {
+    "row_id": 8567,
+    "error_type": "FN",
+    "sentence1": "可以给我资格么？",
+    "sentence2": "/微笑，我怎么还是没有微粒贷",
+    "label": 1,
+    "score": -0.07636820524930954,
+    "prediction": 0
+  },
+  {
+    "row_id": 11,
+    "error_type": "FN",
+    "sentence1": "为什么我微粒贷说未达到要求？请问需要什么要求？",
+    "sentence2": "可以借贷么",
+    "label": 1,
+    "score": -0.06508666276931763,
+    "prediction": 0
+  },
+  {
+    "row_id": 3321,
+    "error_type": "FN",
+    "sentence1": "为什么借款一定要输入期数？",
+    "sentence2": "一定要分期还吗",
+    "label": 1,
+    "score": -0.024377016350626945,
+    "prediction": 0
+  },
+  {
+    "row_id": 3342,
+    "error_type": "FN",
+    "sentence1": "还清以后可以注销吗",
+    "sentence2": "如何取消钱包里的微粒贷？",
+    "label": 1,
+    "score": -0.015489904209971428,
+    "prediction": 0
+  },
+  {
+    "row_id": 8271,
+    "error_type": "FN",
+    "sentence1": "不满足银行审批资格",
+    "sentence2": "不能借款是什么问题？",
+    "label": 1,
+    "score": -0.0037765149027109146,
+    "prediction": 0
+  },
+  {
+    "row_id": 8611,
+    "error_type": "FN",
+    "sentence1": "我的电子借据",
+    "sentence2": "我要一下对帐单明细",
+    "label": 1,
+    "score": 0.001176305115222931,
+    "prediction": 0
+  },
+  {
+    "row_id": 2756,
+    "error_type": "FN",
+    "sentence1": "什么人可以申请",
+    "sentence2": "为什么我无法开通",
+    "label": 1,
+    "score": 0.004964924417436123,
+    "prediction": 0
+  },
+  {
+    "row_id": 5575,
+    "error_type": "FN",
+    "sentence1": "怎样关闭微粒",
+    "sentence2": "您好，对不起暂时不需要借款了。前几天需要。不好意思！",
+    "label": 1,
+    "score": 0.0216547641903162,
+    "prediction": 0
+  },
+  {
+    "row_id": 1433,
+    "error_type": "FN",
+    "sentence1": "QQ微粒贷如何关闭",
+    "sentence2": "5个月还款完的话就自动取消吧",
+    "label": 1,
+    "score": 0.031974658370018005,
+    "prediction": 0
+  }
+]

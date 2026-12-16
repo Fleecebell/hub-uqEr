@@ -1,0 +1,4 @@
+split,行数,字段,label取值,sentence1_缺失,sentence1_非字符串,sentence1_空串,sentence2_缺失,sentence2_非字符串,sentence2_空串,label缺失,label非0/1,正例(label=1),正例占比
+train,238766,"sentence1,sentence2,label","0,1",0,0,0,0,0,0,0,0,138574,0.5804
+validation,8802,"sentence1,sentence2,label","0,1",0,0,0,0,0,0,0,0,4402,0.5001
+test,12500,"sentence1,sentence2,label","0,1",0,0,0,0,0,0,0,0,6250,0.5

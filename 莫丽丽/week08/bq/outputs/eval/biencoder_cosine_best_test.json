@@ -1,0 +1,14 @@
+{
+  "model_type": "biencoder",
+  "loss": "cosine",
+  "split": "test",
+  "n_samples": 8620,
+  "accuracy": 0.7679814385150812,
+  "f1_weighted": 0.7678918299753426,
+  "f1_pos": 0.7746732762505634,
+  "auc": 0.8384908154234287,
+  "threshold": 0.68,
+  "threshold_source": "checkpoint_validation",
+  "checkpoint": "F:\\ML\\Learning\\NLP_learn\\code\\bq\\outputs\\checkpoints\\biencoder_cosine_best.pt",
+  "model_name_or_path": "bert-base-chinese"
+}

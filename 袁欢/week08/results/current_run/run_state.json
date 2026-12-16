@@ -1,0 +1,68 @@
+{
+  "status": "completed",
+  "started_at": "2026-12-02 14:17:47",
+  "argv": [
+    "C:/Users/79230/PycharmProjects/AIClass/week8-文本匹配/code/tools/run_bq_six_methods.py",
+    "--data_dir",
+    "C:/Users/79230/PycharmProjects/AIClass/week8-文本匹配/code/data/bq_corpus",
+    "--bert_path",
+    "C:/Users/79230/PycharmProjects/AIClass/week7-安全公告证据抽取/models/bert-base-chinese",
+    "--methods",
+    "bm25",
+    "edit_distance",
+    "tfidf_svm",
+    "biencoder_cosine",
+    "biencoder_triplet",
+    "crossencoder",
+    "--output_dir",
+    "C:/Users/79230/PycharmProjects/AIClass/week8-文本匹配/code/outputs/bq_six_methods_20261202"
+  ],
+  "environment": {
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "time": "2026-12-02 14:17:47",
+    "torch": "2.6.0+cu118",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce GTX 1660 Ti",
+    "transformers": "4.51.3"
+  },
+  "tasks": [
+    {
+      "method": "bm25",
+      "status": "completed",
+      "started_at": "2026-12-02 14:17:48",
+      "runtime_s": 0.692
+    },
+    {
+      "method": "edit_distance",
+      "status": "completed",
+      "started_at": "2026-12-02 14:17:49",
+      "runtime_s": 2.401
+    },
+    {
+      "method": "tfidf_svm",
+      "status": "completed",
+      "started_at": "2026-12-02 14:17:51",
+      "runtime_s": 2.557
+    },
+    {
+      "method": "biencoder_cosine",
+      "status": "completed",
+      "started_at": "2026-12-02 14:17:54",
+      "runtime_s": 75.67
+    },
+    {
+      "method": "biencoder_triplet",
+      "status": "completed",
+      "started_at": "2026-12-02 14:19:09",
+      "runtime_s": 63.298
+    },
+    {
+      "method": "crossencoder",
+      "status": "completed",
+      "started_at": "2026-12-02 14:20:13",
+      "runtime_s": 68.872
+    }
+  ],
+  "finished_at": "2026-12-02 14:21:23"
+}

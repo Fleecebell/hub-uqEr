@@ -1,0 +1,142 @@
+{
+  "threshold_source": "training_validation_checkpoint",
+  "configuration": {
+    "bert_path": "C:\\Users\\79230\\PycharmProjects\\AIClass\\week7-安全公告证据抽取\\models\\bert-base-chinese",
+    "data_dir": "C:\\Users\\79230\\PycharmProjects\\AIClass\\week8-文本匹配\\code\\data\\bq_corpus",
+    "loss": "cosine",
+    "pool": "mean",
+    "num_hidden_layers": 4,
+    "epochs": 3,
+    "batch_size": 32,
+    "max_length": 64,
+    "lr": 2e-05,
+    "head_lr_mult": 5.0,
+    "warmup_ratio": 0.1,
+    "grad_accum": 1,
+    "margin": 0.3,
+    "balance_train": 0,
+    "tag": "bq_corpus_10k_20261130",
+    "seed": 42,
+    "log_every": 50
+  },
+  "checkpoint": "C:\\Users\\79230\\PycharmProjects\\AIClass\\week8-文本匹配\\code\\outputs\\checkpoints\\biencoder_cosine_bq_corpus_10k_20261130_best.pt",
+  "checkpoint_sha256": "979042fd45d1c7bb434221b8457387b912895339afbfa9b659ab9d91c8311aa4",
+  "training_record": "C:\\Users\\79230\\PycharmProjects\\AIClass\\week8-文本匹配\\code\\outputs\\logs\\biencoder_cosine_bq_corpus_10k_20261130_train.json",
+  "training_reused": true,
+  "device": "cuda",
+  "best_epoch": 3,
+  "validation": {
+    "accuracy": 0.7743619489559165,
+    "f1_weighted": 0.7739328316655109,
+    "f1_pos": 0.7842484747642817,
+    "auc": 0.84605974491782,
+    "threshold": 0.66,
+    "n_samples": 8620,
+    "confusion_matrix": [
+      [
+        3140,
+        1151
+      ],
+      [
+        794,
+        3535
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.7981698017285206,
+        "recall": 0.7317641575390352,
+        "f1-score": 0.7635258358662614,
+        "support": 4291.0
+      },
+      "1": {
+        "precision": 0.7543747332479727,
+        "recall": 0.8165858165858166,
+        "f1-score": 0.7842484747642817,
+        "support": 4329.0
+      },
+      "accuracy": 0.7743619489559165,
+      "macro avg": {
+        "precision": 0.7762722674882466,
+        "recall": 0.7741749870624259,
+        "f1-score": 0.7738871553152715,
+        "support": 8620.0
+      },
+      "weighted avg": {
+        "precision": 0.7761757354347512,
+        "recall": 0.7743619489559165,
+        "f1-score": 0.7739328316655109,
+        "support": 8620.0
+      }
+    }
+  },
+  "test": {
+    "accuracy": 0.7690255220417633,
+    "f1_weighted": 0.7684568771044606,
+    "f1_pos": 0.7818082191780822,
+    "auc": 0.8392528133776491,
+    "threshold": 0.66,
+    "n_samples": 8620,
+    "confusion_matrix": [
+      [
+        3062,
+        1176
+      ],
+      [
+        815,
+        3567
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.7897859169460923,
+        "recall": 0.7225106182161397,
+        "f1-score": 0.7546518792359828,
+        "support": 4238.0
+      },
+      "1": {
+        "precision": 0.7520556609740671,
+        "recall": 0.8140118667275217,
+        "f1-score": 0.7818082191780822,
+        "support": 4382.0
+      },
+      "accuracy": 0.7690255220417633,
+      "macro avg": {
+        "precision": 0.7709207889600798,
+        "recall": 0.7682612424718307,
+        "f1-score": 0.7682300492070324,
+        "support": 8620.0
+      },
+      "weighted avg": {
+        "precision": 0.7706056406503365,
+        "recall": 0.7690255220417633,
+        "f1-score": 0.7684568771044606,
+        "support": 8620.0
+      }
+    }
+  },
+  "method": "biencoder_cosine",
+  "dataset": "bq_corpus",
+  "data_manifest": {
+    "train": {
+      "path": "C:\\Users\\79230\\PycharmProjects\\AIClass\\week8-文本匹配\\code\\data\\bq_corpus\\train_sample_10k.jsonl",
+      "sha256": "e86e5de8dbc4aad88983cc2cfd50b563dc1d9edfc0581c13cbafa4ee9e901fea",
+      "n_samples": 10000,
+      "positives": 4986
+    },
+    "validation": {
+      "path": "C:\\Users\\79230\\PycharmProjects\\AIClass\\week8-文本匹配\\code\\data\\bq_corpus\\validation.jsonl",
+      "sha256": "180efde2882725d36e4f85a5add24b11ba5371925f97cb634a1b24c8cb8e5f65",
+      "n_samples": 8620,
+      "positives": 4329
+    },
+    "test": {
+      "path": "C:\\Users\\79230\\PycharmProjects\\AIClass\\week8-文本匹配\\code\\data\\bq_corpus\\test.jsonl",
+      "sha256": "e37d73af5f8e2eb552a7c9bca0e587cec09c1b6b28a9b61efea0362715489c20",
+      "n_samples": 8620,
+      "positives": 4382
+    }
+  },
+  "evaluated_at": "2026-12-02 14:19:09",
+  "runtime_s": 75.67
+}

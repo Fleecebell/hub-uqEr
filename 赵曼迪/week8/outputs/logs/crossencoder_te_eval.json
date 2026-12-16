@@ -1,0 +1,38 @@
+{
+  "method": "crossencoder_te",
+  "argv": [
+    "crossencoder_evaluate.py",
+    "--tag",
+    "te",
+    "--ckpt",
+    "outputs/checkpoints/crossencoder_tr_best.pt"
+  ],
+  "args": {
+    "ckpt": "outputs/checkpoints/crossencoder_tr_best.pt",
+    "data_dir": "/root/autodl-tmp/week8/week8/data/afqmc",
+    "bert_path": "/root/autodl-tmp/week8/week8/models/bert-base-chinese",
+    "batch_size": 64,
+    "max_length": 128,
+    "split": "validation",
+    "tag": "te"
+  },
+  "env": {
+    "python": "3.10.8",
+    "platform": "Linux-5.15.0-94-generic-x86_64-with-glibc2.35",
+    "time": "2026-12-03 10:52:06",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4090 D",
+    "transformers": "5.20.2"
+  },
+  "runtime_s": 4.47,
+  "metrics": {
+    "accuracy": 0.732391,
+    "f1_weighted": 0.735844,
+    "f1_pos": 0.589989,
+    "n_samples": 4316
+  },
+  "split": "validation",
+  "ckpt": "/root/autodl-tmp/week8/week8/outputs/checkpoints/crossencoder_tr_best.pt",
+  "decision": "argmax"
+}

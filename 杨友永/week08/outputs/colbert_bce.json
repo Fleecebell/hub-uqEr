@@ -1,0 +1,36 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6645,
+      "in_batch_acc": 0.5859,
+      "auc": 0.7505,
+      "acc@best_thr": 0.6811
+    }
+  ],
+  "best_epoch": 1,
+  "best_val_auc": 0.7505,
+  "train_s": 35.6,
+  "run_id": "colbert_bce",
+  "kind": "colbert",
+  "loss": "bce",
+  "config": {
+    "epochs": 1,
+    "batch_size": 32,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_grad_norm": 1.0,
+    "tau": 0.05,
+    "margin": 0.3,
+    "max_len": 64,
+    "seed": 42,
+    "eval_batch_size": 64
+  },
+  "train_n": 400,
+  "before": {
+    "auc": 0.7623,
+    "acc@best_thr": 0.6912
+  },
+  "device": "mps · fp32"
+}

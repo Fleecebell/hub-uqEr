@@ -1,0 +1,22 @@
+设备: cuda
+加载 checkpoint: outputs/bq_corpus/checkpoints/crossencoder_best.pt
+训练信息: epochs=8  select_metric=weighted_f1
+模型: CrossEncoder
+参数量: 102.3M  (BERT 骨干: 102.3M)
+
+==========================================================
+CrossEncoder 评估结果（test，8,618 条）
+  决策方式      : argmax（无需阈值）
+  Accuracy      : 0.9224
+  F1 (weighted) : 0.9223
+  F1 (正例)     : 0.9212
+
+              precision    recall  f1-score   support
+
+         不相似       0.90      0.95      0.92      4237
+          相似       0.95      0.89      0.92      4381
+
+    accuracy                           0.92      8618
+   macro avg       0.92      0.92      0.92      8618
+weighted avg       0.92      0.92      0.92      8618
+

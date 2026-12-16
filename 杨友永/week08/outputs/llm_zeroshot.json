@@ -1,0 +1,11 @@
+{
+  "run_id": "llm_zeroshot",
+  "kind": "llm",
+  "loss": "none",
+  "split": "validation",
+  "n": 200,
+  "auc": 0.9077,
+  "acc@best_thr": 0.835,
+  "seconds": 6.2,
+  "device": "mps · fp32"
+}

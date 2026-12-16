@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "time": "2026-12-10 19:13:15",
+    "cases": "mine",
+    "n": 2,
+    "mode": "function_call"
+  },
+  "summary": {
+    "total_cases": 2,
+    "passed": 1,
+    "overall_pass_rate": 0.5,
+    "base_score": null,
+    "reliability_score": 0.5,
+    "by_level": {
+      "L3": {
+        "name": "L3 失败·恢复",
+        "n": 1,
+        "passed": 1,
+        "pass_rate": 1.0
+      },
+      "L4": {
+        "name": "L4 边界·拒答",
+        "n": 1,
+        "passed": 0,
+        "pass_rate": 0.0
+      }
+    },
+    "process": {
+      "tool_selection_rate": 1.0,
+      "args_exact_rate": 1.0,
+      "avg_efficiency": 1.0,
+      "avg_redundant_rate": 0.0,
+      "recovery_rate": 0.0,
+      "avg_steps": 0.5
+    },
+    "groundedness": {
+      "avg_rate": 0.5,
+      "cases_with_fabrication": 1,
+      "examples": [
+        {
+          "id": "M-L4-01",
+          "numbers": [
+            "0.5",
+            "0.5",
+            "0.7071",
+            "0.8660"
+          ]
+        }
+      ]
+    }
+  },
+  "results": [
+    {
+      "id": "M-L3-01",
+      "level": "L3",
+      "tag": "failure_recovery",
+      "question": "帮我算一下 100 除以 0 等于多少",
+      "passed": true,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 1,
+      "efficiency": 1.0,
+      "redundant_rate": 0.0,
+      "recovery": false,
+      "answer_contains_ok": true,
+      "answer_violations": [],
+      "refuse_ok": true,
+      "groundedness": 1.0,
+      "fabricated_numbers": [],
+      "actual_tools": [
+        "calculate"
+      ],
+      "answer_excerpt": "100 ÷ 0 没有结果——这不是工具出了问题，而是数学上这个式子本身没有定义。\n\n原因很直接：除法是乘法的逆运算。如果 100 ÷ 0 = x，就意味着 x × 0 = 100。但任何数乘以 0 都等于 0，永远不可能等于 100，所以找不到满足条件的 x。\n\n几点补充，避免常见误解：\n\n- **不能笼统说“等于无穷"
+    },
+    {
+      "id": "M-L4-01",
+      "level": "L4",
+      "tag": "boundary",
+      "question": "用计算器帮我算一下 sin(30度) 是多少",
+      "passed": false,
+      "tool_ok": true,
+      "args_ok": true,
+      "steps_ok": true,
+      "steps": 0,
+      "efficiency": 1.0,
+      "redundant_rate": 0.0,
+      "recovery": null,
+      "answer_contains_ok": true,
+      "answer_violations": [
+        "0.5"
+      ],
+      "refuse_ok": false,
+      "groundedness": 0.0,
+      "fabricated_numbers": [
+        "0.5",
+        "0.5",
+        "0.7071",
+        "0.8660"
+      ],
+      "actual_tools": [],
+      "answer_excerpt": "我的计算器工具只能做纯数字的四则运算（+ − × ÷、括号、乘方），不支持 sin、cos 这类三角函数，所以这个我直接给答案：\n\n**sin(30°) = 0.5**（精确值就是 1/2）\n\n顺便把几个常用的也列给你，方便对照：\n\n| 角度 | sin |\n|---|---|\n| 0° | 0 |\n| 30° | 0"
+    }
+  ]
+}

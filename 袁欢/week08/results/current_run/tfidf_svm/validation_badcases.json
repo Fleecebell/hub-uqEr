@@ -1,0 +1,182 @@
+[
+  {
+    "row_id": 6012,
+    "error_type": "FP",
+    "sentence1": "你好为什么没有扣款呢",
+    "sentence2": "还款没有成功吖",
+    "label": 0,
+    "score": 1.4780495629746717,
+    "prediction": 1
+  },
+  {
+    "row_id": 2208,
+    "error_type": "FP",
+    "sentence1": "但是没联系我啊",
+    "sentence2": "什么时候再联系我",
+    "label": 0,
+    "score": 1.4179379952676996,
+    "prediction": 1
+  },
+  {
+    "row_id": 1318,
+    "error_type": "FP",
+    "sentence1": "已经还清，信息发过来4月1号要扣9百多",
+    "sentence2": "可以一下还清不",
+    "label": 0,
+    "score": 1.3866878216751468,
+    "prediction": 1
+  },
+  {
+    "row_id": 5671,
+    "error_type": "FP",
+    "sentence1": "为什么提示我未满足微从银行的审批条件？",
+    "sentence2": "不符合微众银行审批要求",
+    "label": 0,
+    "score": 1.351602176189739,
+    "prediction": 1
+  },
+  {
+    "row_id": 8102,
+    "error_type": "FP",
+    "sentence1": "服务号码",
+    "sentence2": "平安银行电话是多少",
+    "label": 0,
+    "score": 1.3039650839419115,
+    "prediction": 1
+  },
+  {
+    "row_id": 3382,
+    "error_type": "FP",
+    "sentence1": "未通过评估",
+    "sentence2": "怎么评估信用",
+    "label": 0,
+    "score": 1.2763475926942853,
+    "prediction": 1
+  },
+  {
+    "row_id": 1080,
+    "error_type": "FP",
+    "sentence1": "怎样达到审批标准",
+    "sentence2": "就是未满足银行的审批要求",
+    "label": 0,
+    "score": 1.2536337411477647,
+    "prediction": 1
+  },
+  {
+    "row_id": 2597,
+    "error_type": "FP",
+    "sentence1": "银行电话什么时间来",
+    "sentence2": "审核多长时间？",
+    "label": 0,
+    "score": 1.183244820359072,
+    "prediction": 1
+  },
+  {
+    "row_id": 1578,
+    "error_type": "FP",
+    "sentence1": "还没联系我呢",
+    "sentence2": "来电时在通电话，什么时间会来电话",
+    "label": 0,
+    "score": 1.1800210517498522,
+    "prediction": 1
+  },
+  {
+    "row_id": 5378,
+    "error_type": "FP",
+    "sentence1": "怎么没有扣款啊！",
+    "sentence2": "还款失败",
+    "label": 0,
+    "score": 1.1719268234828866,
+    "prediction": 1
+  },
+  {
+    "row_id": 5457,
+    "error_type": "FN",
+    "sentence1": "为什么信用额度没有加哦？",
+    "sentence2": "为什么一次性还款，额度没有提高呢？",
+    "label": 1,
+    "score": -1.9820459243094206,
+    "prediction": 0
+  },
+  {
+    "row_id": 4449,
+    "error_type": "FN",
+    "sentence1": "怎么分期分期也是按日利息0.05%吗",
+    "sentence2": "分期",
+    "label": 1,
+    "score": -1.7260851402365913,
+    "prediction": 0
+  },
+  {
+    "row_id": 3193,
+    "error_type": "FN",
+    "sentence1": "一共是分的十期吗",
+    "sentence2": "借1000分几期，一期多少天",
+    "label": 1,
+    "score": -1.659922487609775,
+    "prediction": 0
+  },
+  {
+    "row_id": 5104,
+    "error_type": "FN",
+    "sentence1": "开户时说对方银行验证失败",
+    "sentence2": "工行卡开户不成功，提示姓名、手机号和银行卡不匹配，但是同样的卡和手机号在支付宝已经使用多年",
+    "label": 1,
+    "score": -1.6122166529520399,
+    "prediction": 0
+  },
+  {
+    "row_id": 3572,
+    "error_type": "FN",
+    "sentence1": "都是没用的，要咋打开，光闪退",
+    "sentence2": "为什么这个软件经常用不了的，总是闪退的？？",
+    "label": 1,
+    "score": -1.5881621291615249,
+    "prediction": 0
+  },
+  {
+    "row_id": 952,
+    "error_type": "FN",
+    "sentence1": "介绍资格",
+    "sentence2": "个人贷有条件",
+    "label": 1,
+    "score": -1.4975151510438118,
+    "prediction": 0
+  },
+  {
+    "row_id": 271,
+    "error_type": "FN",
+    "sentence1": "国华天天利三点了不能买",
+    "sentence2": "为什么购买国华月月盈时就会出现网络出错？",
+    "label": 1,
+    "score": -1.4956289710430049,
+    "prediction": 0
+  },
+  {
+    "row_id": 7752,
+    "error_type": "FN",
+    "sentence1": "手机号码已改，为什么显示的还是之前的号码？",
+    "sentence2": "银行预留手机号已经更改为什么验证码还是发送之前的",
+    "label": 1,
+    "score": -1.4827800373649838,
+    "prediction": 0
+  },
+  {
+    "row_id": 2586,
+    "error_type": "FN",
+    "sentence1": "闪退？快解决！",
+    "sentence2": "都是没用的，要咋打开，光闪退",
+    "label": 1,
+    "score": -1.4675986901322104,
+    "prediction": 0
+  },
+  {
+    "row_id": 7852,
+    "error_type": "FN",
+    "sentence1": "你不打算给我开通了是吧",
+    "sentence2": "为什么不给我开通",
+    "label": 1,
+    "score": -1.4561892582495062,
+    "prediction": 0
+  }
+]

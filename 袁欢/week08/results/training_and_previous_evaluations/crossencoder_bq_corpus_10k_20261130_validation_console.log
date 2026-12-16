@@ -1,0 +1,22 @@
+设备: cuda
+加载 checkpoint: C:\Users\79230\PycharmProjects\AIClass\week8-文本匹配\code\outputs\checkpoints\crossencoder_bq_corpus_10k_20261130_best.pt
+训练信息: {'bert_path': 'C:\\Users\\79230\\PycharmProjects\\AIClass\\week7-安全公告证据抽取\\models\\bert-base-chinese', 'data_dir': 'C:\\Users\\79230\\PycharmProjects\\AIClass\\week8-文本匹配\\code\\data\\bq_corpus', 'num_hidden_layers': 4, 'epochs': 3, 'batch_size': 32, 'max_length': 128, 'lr': 2e-05, 'head_lr_mult': 5.0, 'warmup_ratio': 0.1, 'grad_accum': 1, 'balance_train': 0, 'tag': 'bq_corpus_10k_20261130', 'select_metric': 'weighted_f1', 'seed': 42, 'log_every': 50}
+模型: CrossEncoder (layers=4)
+参数量: 45.6M  (BERT 骨干: 45.6M)
+
+==========================================================
+CrossEncoder 评估结果（validation，8,620 条）
+  决策方式      : argmax（无需阈值）
+  Accuracy      : 0.7816
+  F1 (weighted) : 0.7814
+  F1 (正例)     : 0.7769
+
+              precision    recall  f1-score   support
+
+         不相似       0.77      0.81      0.79      4291
+          相似       0.80      0.76      0.78      4329
+
+    accuracy                           0.78      8620
+   macro avg       0.78      0.78      0.78      8620
+weighted avg       0.78      0.78      0.78      8620
+

@@ -1,0 +1,30 @@
+nohup: ignoring input
+/usr/local/miniconda3/envs/py312/lib/python3.12/site-packages/peft/import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 5.5.3. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+设备: cuda
+Loss 类型: cosine  池化策略: mean  BERT 层数: 4  Epochs: 3
+
+DataLoader 构建中...
+  train :  30,000 条,   938 batch
+  val   :   8,802 条,   276 batch
+  test  :  12,500 条,   391 batch  (AFQMC test 无正样本，仅供参考)
+
+构建模型...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|##########| 71/71 [00:00<00:00, 8661.38it/s]
+模型: BiEncoder (pool=mean, layers=4)
+参数量: 45.6M  (BERT 骨干: 45.6M)
+总训练步数: 2814  Warmup 步数: 281
+Epoch 1/3 | train_loss=0.2450 | val_acc=0.7299 val_f1=0.7297 val_f1_pos=0.7383 threshold=0.89 | 46s
+  ✓ 新最优模型已保存 → /root/week8/code/outputs/checkpoints/biencoder_cosine_best.pt  (val_f1=0.7297)
+Epoch 2/3 | train_loss=0.1919 | val_acc=0.7311 val_f1=0.7307 val_f1_pos=0.7411 threshold=0.87 | 43s
+  ✓ 新最优模型已保存 → /root/week8/code/outputs/checkpoints/biencoder_cosine_best.pt  (val_f1=0.7307)
+Epoch 3/3 | train_loss=0.1754 | val_acc=0.7351 val_f1=0.7339 val_f1_pos=0.7517 threshold=0.84 | 43s
+  ✓ 新最优模型已保存 → /root/week8/code/outputs/checkpoints/biencoder_cosine_best.pt  (val_f1=0.7339)
+[log] 训练总结 → outputs/logs/biencoder_cosine_train.json
+[log] 逐步曲线 → outputs/logs/biencoder_cosine_steps.jsonl
+[log] 控制台日志 → outputs/logs/biencoder_cosine_console.log
+
+训练完成。最优 val_f1=0.7339（epoch 3）
+最优 checkpoint → /root/week8/code/outputs/checkpoints/biencoder_cosine_best.pt
+
+运行评估：python biencoder/evaluate.py --ckpt /root/week8/code/outputs/checkpoints/biencoder_cosine_best.pt

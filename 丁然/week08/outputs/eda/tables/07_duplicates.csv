@@ -1,0 +1,12 @@
+split,类型,条数
+train,完全重复行,569
+train,重复句对(无视顺序),1497
+train,同句对不同label(矛盾/噪声),134
+train,矛盾组: 只同序,66
+train,矛盾组: 含正反序,68
+validation,完全重复行,0
+validation,重复句对(无视顺序),2
+validation,同句对不同label(矛盾/噪声),0
+test,完全重复行,0
+test,重复句对(无视顺序),0
+test,同句对不同label(矛盾/噪声),0

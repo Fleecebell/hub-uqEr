@@ -1,0 +1,88 @@
+{
+  "method": "LCQMC_crossencoder",
+  "argv": [
+    "F:\\ML\\Learning\\NLP_learn\\code\\lcqmc\\train_crossencoder.py",
+    "--max_length",
+    "128",
+    "--epochs",
+    "3",
+    "--batch_size",
+    "32",
+    "--num_hidden_layers",
+    "4",
+    "--seed",
+    "42"
+  ],
+  "args": {
+    "data_dir": "F:\\ML\\Learning\\NLP_learn\\code\\data\\lcqmc",
+    "train_file": "train_sample_30k.jsonl",
+    "validation_file": "validation.jsonl",
+    "model_name_or_path": "bert-base-chinese",
+    "num_hidden_layers": 4,
+    "epochs": 3,
+    "batch_size": 32,
+    "max_length": 128,
+    "lr": 2e-05,
+    "head_lr_mult": 5.0,
+    "dropout": 0.1,
+    "warmup_ratio": 0.1,
+    "grad_accum": 1,
+    "balance_train": 0,
+    "select_metric": "weighted_f1",
+    "seed": 42,
+    "log_every": 50,
+    "tag": "",
+    "trust_remote_code": false
+  },
+  "env": {
+    "python": "3.12.7",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "time": "2026-12-04 21:03:02",
+    "torch": "2.10.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "transformers": "5.21.1"
+  },
+  "params": 45566210,
+  "log_every": 50,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.38919,
+      "epoch_time_s": 169.4,
+      "val_acc": 0.772665,
+      "val_f1_weighted": 0.772624,
+      "val_f1_pos": 0.769603,
+      "train_acc": 0.8149248747913188,
+      "select_metric": "weighted_f1"
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.239383,
+      "epoch_time_s": 169.8,
+      "val_acc": 0.785731,
+      "val_f1_weighted": 0.784645,
+      "val_f1_pos": 0.799958,
+      "train_acc": 0.9029048414023372,
+      "select_metric": "weighted_f1"
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.188794,
+      "epoch_time_s": 170.0,
+      "val_acc": 0.792206,
+      "val_f1_weighted": 0.7913,
+      "val_f1_pos": 0.805073,
+      "train_acc": 0.9253756260434057,
+      "select_metric": "weighted_f1"
+    }
+  ],
+  "total_elapsed_s": 510.0,
+  "finished": true,
+  "best_epoch": 3,
+  "best_select_metric": "weighted_f1",
+  "best_value": 0.7913,
+  "ckpt": "F:\\ML\\Learning\\NLP_learn\\code\\lcqmc\\outputs\\checkpoints\\crossencoder_best.pt",
+  "peak_gpu_mb": 1448.6,
+  "model_name_or_path": "bert-base-chinese"
+}

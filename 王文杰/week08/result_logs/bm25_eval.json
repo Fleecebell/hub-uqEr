@@ -1,0 +1,36 @@
+{
+  "method": "bm25",
+  "argv": [
+    "baseline/bm25.py"
+  ],
+  "args": {
+    "data_dir": "/root/week8/code/data/afqmc",
+    "split": "validation",
+    "k1": 1.5,
+    "b": 0.75,
+    "limit": 0
+  },
+  "env": {
+    "python": "3.12.11",
+    "platform": "Linux-5.15.0-113-generic-x86_64-with-glibc2.35",
+    "time": "2026-12-05 11:58:25",
+    "torch": "2.13.0+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "transformers": "5.5.3"
+  },
+  "runtime_s": 2.72,
+  "metrics": {
+    "accuracy": 0.6306765523632993,
+    "f1": 0.6251921014683626,
+    "f1_pos": 0.3739198743126473,
+    "threshold": 30.5355308418751,
+    "score_min": 0.9354,
+    "score_max": 198.2693
+  },
+  "n_samples": 4316,
+  "split": "validation",
+  "k1": 1.5,
+  "b": 0.75,
+  "score_ms_per_pair": 0.015
+}
