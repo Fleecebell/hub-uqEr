@@ -1,0 +1,590 @@
+{
+  "turns": [
+    {
+      "question": "萤石网络的间接控股股东是谁？请给出完整控股链。",
+      "mode": "agent",
+      "model": "deepseek-flash",
+      "steps": [
+        {
+          "step": 1,
+          "thought": "",
+          "tool": "query_kg",
+          "args": {
+            "op": "chain",
+            "company": "萤石网络"
+          },
+          "observation": "【年报图谱 · 控股链】「萤石网络」向上共有 4 条路径，最长 3 跳：\n1. 海康威视 -[CONTROL]-> 萤石网络（2025，第5页）；原文：杭州海康威视数字技术股份有限公司（002415.SZ）， 系本公司直接控股股东\n2. 中电海康集团 -[CONTROL]-> 海康威视（2025，第7页）；原文：中电海康集团有限公司，是本公司的控股股东\n3. 中国电子科技集团 -[ULTIMATE_CONTROL]-> 中电海康集团（年份未标注，页码未定位）；原文：人工核对（年报「控股股东/实际控制人」章节）\n另有 3 条更短的走法（例如 ULTIMATE_CONTROL 跳过中间层），回答时以最长完整链为主，必要时说明存在直接穿透关系。\n引用要求：写明年份与页码；页码为 0 的边来自名单/人工核对，需说明页码未定位。",
+          "ok": true,
+          "error_type": null,
+          "latency_ms": 1,
+          "tokens": {
+            "prompt": 1996,
+            "completion": 115
+          },
+          "data": {
+            "paths": [
+              [
+                {
+                  "src": "杭州海康威视数字技术股份有限公司",
+                  "rel": "CONTROL",
+                  "dst": "杭州萤石网络股份有限公司",
+                  "year": "2025",
+                  "page": 5,
+                  "doc": "萤石网络",
+                  "evidence": "杭州海康威视数字技术股份有限公司（002415.SZ）， 系本公司直接控股股东",
+                  "source": "rule"
+                },
+                {
+                  "src": "中电海康集团有限公司",
+                  "rel": "CONTROL",
+                  "dst": "杭州海康威视数字技术股份有限公司",
+                  "year": "2025",
+                  "page": 7,
+                  "doc": "海康威视",
+                  "evidence": "中电海康集团有限公司，是本公司的控股股东",
+                  "source": "rule"
+                },
+                {
+                  "src": "中国电子科技集团有限公司",
+                  "rel": "ULTIMATE_CONTROL",
+                  "dst": "中电海康集团有限公司",
+                  "year": "",
+                  "page": 0,
+                  "doc": "中电海康集团有限公司",
+                  "evidence": "人工核对（年报「控股股东/实际控制人」章节）",
+                  "source": "curated"
+                }
+              ],
+              [
+                {
+                  "src": "杭州海康威视数字技术股份有限公司",
+                  "rel": "CONTROL",
+                  "dst": "杭州萤石网络股份有限公司",
+                  "year": "2025",
+                  "page": 5,
+                  "doc": "萤石网络",
+                  "evidence": "杭州海康威视数字技术股份有限公司（002415.SZ）， 系本公司直接控股股东",
+                  "source": "rule"
+                },
+                {
+                  "src": "中国电子科技集团有限公司",
+                  "rel": "ULTIMATE_CONTROL",
+                  "dst": "杭州海康威视数字技术股份有限公司",
+                  "year": "2025",
+                  "page": 7,
+                  "doc": "海康威视",
+                  "evidence": "中国电子科技集团有限公司，是本公司的实际控制人",
+                  "source": "rule"
+                }
+              ],
+              [
+                {
+                  "src": "中电海康集团有限公司",
+                  "rel": "INDIRECT_CONTROL",
+                  "dst": "杭州萤石网络股份有限公司",
+                  "year": "2025",
+                  "page": 5,
+                  "doc": "萤石网络",
+                  "evidence": "中电海康集团有限公司，系本公司间接控股股东",
+                  "source": "rule"
+                },
+                {
+                  "src": "中国电子科技集团有限公司",
+                  "rel": "ULTIMATE_CONTROL",
+                  "dst": "中电海康集团有限公司",
+                  "year": "",
+                  "page": 0,
+                  "doc": "中电海康集团有限公司",
+                  "evidence": "人工核对（年报「控股股东/实际控制人」章节）",
+                  "source": "curated"
+                }
+              ],
+              [
+                {
+                  "src": "中国电子科技集团有限公司",
+                  "rel": "ULTIMATE_CONTROL",
+                  "dst": "杭州萤石网络股份有限公司",
+                  "year": "2025",
+                  "page": 5,
+                  "doc": "萤石网络",
+                  "evidence": "中国电子科技集团有限公司，系本公司实际控制人",
+                  "source": "rule"
+                }
+              ]
+            ],
+            "best": [
+              {
+                "src": "杭州海康威视数字技术股份有限公司",
+                "rel": "CONTROL",
+                "dst": "杭州萤石网络股份有限公司",
+                "year": "2025",
+                "page": 5,
+                "doc": "萤石网络",
+                "evidence": "杭州海康威视数字技术股份有限公司（002415.SZ）， 系本公司直接控股股东",
+                "source": "rule"
+              },
+              {
+                "src": "中电海康集团有限公司",
+                "rel": "CONTROL",
+                "dst": "杭州海康威视数字技术股份有限公司",
+                "year": "2025",
+                "page": 7,
+                "doc": "海康威视",
+                "evidence": "中电海康集团有限公司，是本公司的控股股东",
+                "source": "rule"
+              },
+              {
+                "src": "中国电子科技集团有限公司",
+                "rel": "ULTIMATE_CONTROL",
+                "dst": "中电海康集团有限公司",
+                "year": "",
+                "page": 0,
+                "doc": "中电海康集团有限公司",
+                "evidence": "人工核对（年报「控股股东/实际控制人」章节）",
+                "source": "curated"
+              }
+            ],
+            "edges": [
+              {
+                "src": "杭州海康威视数字技术股份有限公司",
+                "rel": "CONTROL",
+                "dst": "杭州萤石网络股份有限公司",
+                "year": "2025",
+                "page": 5,
+                "doc": "萤石网络",
+                "evidence": "杭州海康威视数字技术股份有限公司（002415.SZ）， 系本公司直接控股股东",
+                "source": "rule"
+              },
+              {
+                "src": "中电海康集团有限公司",
+                "rel": "CONTROL",
+                "dst": "杭州海康威视数字技术股份有限公司",
+                "year": "2025",
+                "page": 7,
+                "doc": "海康威视",
+                "evidence": "中电海康集团有限公司，是本公司的控股股东",
+                "source": "rule"
+              },
+              {
+                "src": "中国电子科技集团有限公司",
+                "rel": "ULTIMATE_CONTROL",
+                "dst": "中电海康集团有限公司",
+                "year": "",
+                "page": 0,
+                "doc": "中电海康集团有限公司",
+                "evidence": "人工核对（年报「控股股东/实际控制人」章节）",
+                "source": "curated"
+              }
+            ],
+            "coverage": {
+              "total": 3,
+              "with_page": 2,
+              "with_year": 2,
+              "page_rate": 0.667,
+              "year_rate": 0.667
+            },
+            "query": {
+              "op": "chain",
+              "company": "杭州萤石网络股份有限公司"
+            }
+          }
+        },
+        {
+          "step": 2,
+          "thought": "",
+          "tool": "web_search",
+          "args": {
+            "query": "萤石网络 招股说明书 间接控股股东 中电海康集团 实际控制人 中国电子科技集团",
+            "max_results": 4
+          },
+          "observation": "【联网搜索 · Bing RSS】查询「萤石网络 招股说明书 间接控股股东 中电海康集团 实际控制人 中国电子科技集团」返回 4 条结果：\n注意：首选搜索源未成功（360 搜索=exec_error），本次已自动降级到 Bing RSS。降级结果相关性可能下降；如果结果明显跑题，请缩短关键词、去掉过窄限定或换 `site:` 再搜，不要硬用。\n[S1] 萤石官方网站 - 智慧生活守护者 - EZVIZ\n    来源：ezviz.com\n    链接：https://www.ezviz.com/cn\n    摘要：萤石构建“2+5+N”产品生态体系，聚焦智能视频及视觉技术，以萤石云+AI双核驱动，搭载智能家居摄像机、智能入户、智能控制、智能服务机器人、智能穿戴五类自研硬件，开放接入环境控制等子系统，实现家居及周边场景的全屋智能化。\n[S2] 下载中心 - 萤石服务中心 - 萤石官网 - EZVIZ\n    来源：service.ezviz.com\n    链接：https://service.ezviz.com/download\n    摘要：萤石服务中心提供维修政策、维修进度、售后服务网点等查询，查看产品使用指南、常见问题、客户端下载、设备升级程序。\n[S3] 萤石（矿物）_百度百科\n    来源：baike.baidu.com\n    链接：https://baike.baidu.com/item/%E8%90%A4%E7%9F%B3/258531\n    摘要：萤石（Fluorite）又称氟石，等轴晶系，结晶为八面体和立方体。 主要成分是氟化钙（CaF₂）。 晶体呈玻璃光泽，纯净的萤石为无色，常见的颜色有浅绿色至深绿色、蓝、绿蓝、黄、酒黄、紫、紫罗兰色、灰、褐、玫瑰红、深红等。\n[S4] 产品中心 - 萤石官网 - EZVIZ\n    来源：ezviz.com\n    链接：https://www.ezviz.com/cn/products.html\n    摘要：萤石官网提供C8W室外云台摄像机、DL31FVS人脸视频锁、C6系列摄像头、萤宝RK2、DP2C智能猫眼，以及最新萤石智能家居摄像机、智能入户、智能控制、智能服务机器人、智能穿戴等产品及相关参数配置详细介绍。\n提示：摘要可能被搜索页截断。涉及关键数字、日期、引语或结论时，请调用 open_url(url=\"[S#]\") 打开原文核对。最终引用写 [S#]；不得引用未出现在结果中的编号。",
+          "ok": true,
+          "error_type": null,
+          "latency_ms": 6519,
+          "tokens": {
+            "prompt": 2346,
+            "completion": 337
+          },
+          "data": {
+            "results": [
+              {
+                "source_id": "S1",
+                "title": "萤石官方网站 - 智慧生活守护者 - EZVIZ",
+                "url": "https://www.ezviz.com/cn",
+                "snippet": "萤石构建“2+5+N”产品生态体系，聚焦智能视频及视觉技术，以萤石云+AI双核驱动，搭载智能家居摄像机、智能入户、智能控制、智能服务机器人、智能穿戴五类自研硬件，开放接入环境控制等子系统，实现家居及周边场景的全屋智能化。",
+                "provider": "bing",
+                "date": "",
+                "source": "ezviz.com"
+              },
+              {
+                "source_id": "S2",
+                "title": "下载中心 - 萤石服务中心 - 萤石官网 - EZVIZ",
+                "url": "https://service.ezviz.com/download",
+                "snippet": "萤石服务中心提供维修政策、维修进度、售后服务网点等查询，查看产品使用指南、常见问题、客户端下载、设备升级程序。",
+                "provider": "bing",
+                "date": "",
+                "source": "service.ezviz.com"
+              },
+              {
+                "source_id": "S3",
+                "title": "萤石（矿物）_百度百科",
+                "url": "https://baike.baidu.com/item/%E8%90%A4%E7%9F%B3/258531",
+                "snippet": "萤石（Fluorite）又称氟石，等轴晶系，结晶为八面体和立方体。 主要成分是氟化钙（CaF₂）。 晶体呈玻璃光泽，纯净的萤石为无色，常见的颜色有浅绿色至深绿色、蓝、绿蓝、黄、酒黄、紫、紫罗兰色、灰、褐、玫瑰红、深红等。",
+                "provider": "bing",
+                "date": "",
+                "source": "baike.baidu.com"
+              },
+              {
+                "source_id": "S4",
+                "title": "产品中心 - 萤石官网 - EZVIZ",
+                "url": "https://www.ezviz.com/cn/products.html",
+                "snippet": "萤石官网提供C8W室外云台摄像机、DL31FVS人脸视频锁、C6系列摄像头、萤宝RK2、DP2C智能猫眼，以及最新萤石智能家居摄像机、智能入户、智能控制、智能服务机器人、智能穿戴等产品及相关参数配置详细介绍。",
+                "provider": "bing",
+                "date": "",
+                "source": "ezviz.com"
+              }
+            ],
+            "provider": "bing",
+            "attempts": [
+              {
+                "provider": "so360",
+                "status": "exec_error",
+                "query": "萤石网络 招股说明书 间接控股股东 中电海康集团 实际控制人 中国电子科技集团",
+                "detail": "360 搜索跳出验证码，当前被限频",
+                "latency_ms": 3318
+              },
+              {
+                "provider": "bing",
+                "status": "ok",
+                "query": "萤石网络 招股说明书 间接控股股东 中电海康集团 实际控制人 中国电子科技集团",
+                "detail": "4 条结果",
+                "latency_ms": 3199
+              }
+            ],
+            "fallback_used": true,
+            "query": "萤石网络 招股说明书 间接控股股东 中电海康集团 实际控制人 中国电子科技集团",
+            "effective_query": "萤石网络 招股说明书 间接控股股东 中电海康集团 实际控制人 中国电子科技集团",
+            "query_simplified": false,
+            "requested": 4
+          }
+        },
+        {
+          "step": 3,
+          "thought": "",
+          "tool": "web_search",
+          "args": {
+            "query": "萤石网络 控股股东 中电海康 实际控制人 中国电科",
+            "site": "cninfo.com.cn",
+            "max_results": 4
+          },
+          "observation": "【联网搜索 · Bing RSS】查询「萤石网络 控股股东 中电海康 实际控制人 中国电科 site:cninfo.com.cn」返回 4 条结果：\n[S1] 萤石官方网站 - 智慧生活守护者 - EZVIZ\n    来源：ezviz.com\n    链接：https://www.ezviz.com/cn\n    摘要：萤石构建“2+5+N”产品生态体系，聚焦智能视频及视觉技术，以萤石云+AI双核驱动，搭载智能家居摄像机、智能入户、智能控制、智能服务机器人、智能穿戴五类自研硬件，开放接入环境控制等子系统，实现家居及周边场景的全屋智能化。\n[S2] 下载中心 - 萤石服务中心 - 萤石官网 - EZVIZ\n    来源：service.ezviz.com\n    链接：https://service.ezviz.com/download\n    摘要：萤石服务中心提供维修政策、维修进度、售后服务网点等查询，查看产品使用指南、常见问题、客户端下载、设备升级程序。\n[S3] 萤石（矿物）_百度百科\n    来源：baike.baidu.com\n    链接：https://baike.baidu.com/item/%E8%90%A4%E7%9F%B3/258531\n    摘要：萤石（Fluorite）又称氟石，等轴晶系，结晶为八面体和立方体。 主要成分是氟化钙（CaF₂）。 晶体呈玻璃光泽，纯净的萤石为无色，常见的颜色有浅绿色至深绿色、蓝、绿蓝、黄、酒黄、紫、紫罗兰色、灰、褐、玫瑰红、深红等。\n[S4] 产品中心 - 萤石官网 - EZVIZ\n    来源：ezviz.com\n    链接：https://www.ezviz.com/cn/products.html\n    摘要：萤石官网提供C8W室外云台摄像机、DL31FVS人脸视频锁、C6系列摄像头、萤宝RK2、DP2C智能猫眼，以及最新萤石智能家居摄像机、智能入户、智能控制、智能服务机器人、智能穿戴等产品及相关参数配置详细介绍。\n提示：摘要可能被搜索页截断。涉及关键数字、日期、引语或结论时，请调用 open_url(url=\"[S#]\") 打开原文核对。最终引用写 [S#]；不得引用未出现在结果中的编号。",
+          "ok": true,
+          "error_type": null,
+          "latency_ms": 3265,
+          "tokens": {
+            "prompt": 3281,
+            "completion": 165
+          },
+          "data": {
+            "results": [
+              {
+                "source_id": "S1",
+                "title": "萤石官方网站 - 智慧生活守护者 - EZVIZ",
+                "url": "https://www.ezviz.com/cn",
+                "snippet": "萤石构建“2+5+N”产品生态体系，聚焦智能视频及视觉技术，以萤石云+AI双核驱动，搭载智能家居摄像机、智能入户、智能控制、智能服务机器人、智能穿戴五类自研硬件，开放接入环境控制等子系统，实现家居及周边场景的全屋智能化。",
+                "provider": "bing",
+                "date": "",
+                "source": "ezviz.com"
+              },
+              {
+                "source_id": "S2",
+                "title": "下载中心 - 萤石服务中心 - 萤石官网 - EZVIZ",
+                "url": "https://service.ezviz.com/download",
+                "snippet": "萤石服务中心提供维修政策、维修进度、售后服务网点等查询，查看产品使用指南、常见问题、客户端下载、设备升级程序。",
+                "provider": "bing",
+                "date": "",
+                "source": "service.ezviz.com"
+              },
+              {
+                "source_id": "S3",
+                "title": "萤石（矿物）_百度百科",
+                "url": "https://baike.baidu.com/item/%E8%90%A4%E7%9F%B3/258531",
+                "snippet": "萤石（Fluorite）又称氟石，等轴晶系，结晶为八面体和立方体。 主要成分是氟化钙（CaF₂）。 晶体呈玻璃光泽，纯净的萤石为无色，常见的颜色有浅绿色至深绿色、蓝、绿蓝、黄、酒黄、紫、紫罗兰色、灰、褐、玫瑰红、深红等。",
+                "provider": "bing",
+                "date": "",
+                "source": "baike.baidu.com"
+              },
+              {
+                "source_id": "S4",
+                "title": "产品中心 - 萤石官网 - EZVIZ",
+                "url": "https://www.ezviz.com/cn/products.html",
+                "snippet": "萤石官网提供C8W室外云台摄像机、DL31FVS人脸视频锁、C6系列摄像头、萤宝RK2、DP2C智能猫眼，以及最新萤石智能家居摄像机、智能入户、智能控制、智能服务机器人、智能穿戴等产品及相关参数配置详细介绍。",
+                "provider": "bing",
+                "date": "",
+                "source": "ezviz.com"
+              }
+            ],
+            "provider": "bing",
+            "attempts": [
+              {
+                "provider": "bing",
+                "status": "ok",
+                "query": "萤石网络 控股股东 中电海康 实际控制人 中国电科 site:cninfo.com.cn",
+                "detail": "4 条结果",
+                "latency_ms": 3265
+              }
+            ],
+            "fallback_used": false,
+            "query": "萤石网络 控股股东 中电海康 实际控制人 中国电科",
+            "effective_query": "萤石网络 控股股东 中电海康 实际控制人 中国电科 site:cninfo.com.cn",
+            "query_simplified": false,
+            "requested": 4
+          }
+        }
+      ],
+      "final_answer": "## 结论\n\n萤石网络的**间接控股股东是「中电海康集团有限公司」**，最终实际控制人是**中国电子科技集团有限公司（中国电科）**；直接控股股东为**杭州海康威视数字技术股份有限公司（002415.SZ）**。\n\n## 完整控股链（自下而上）\n\n| 层级 | 主体 | 关系 |\n|---|---|---|\n| 上市公司 | 萤石网络 | — |\n| 直接控股股东 | 杭州海康威视数字技术股份有限公司（002415.SZ） | 直接控股 |\n| 间接控股股东 | 中电海康集团有限公司 | 控股海康威视 |\n| 最终实际控制人 | 中国电子科技集团有限公司 | 控制中电海康集团 |\n\n即：**中国电子科技集团 → 中电海康集团 → 海康威视 → 萤石网络**。\n\n## 依据（均来自本课年报知识图谱，属本地结构化数据）\n\n- 萤石网络 2025 年年报第 5 页原文：「杭州海康威视数字技术股份有限公司（002415.SZ），系本公司直接控股股东」——图谱中记为 海康威视 →[CONTROL]→ 萤石网络（2025，第 5 页）。\n- 海康威视 2025 年年报第 7 页原文：「中电海康集团有限公司，是本公司的控股股东」——图谱记为 中电海康集团 →[CONTROL]→ 海康威视（2025，第 7 页）。\n- 中国电子科技集团 →[ULTIMATE_CONTROL]→ 中电海康集团：该条边来自年报「控股股东／实际控制人」章节的人工核对，**年份与页码在图谱中未定位**，属较弱证据。\n- 图谱另提示存在 3 条更短的走法（如中国电子科技集团以 ULTIMATE_CONTROL 直接穿透至下层主体），因此中国电科与萤石网络之间除「经中电海康」的完整链外，还存在年报披露口径下的直接穿透关系。\n\n## 说明与不确定性\n\n- 本次两次网络检索（含限 cninfo.com.cn）均因首选搜索源报错降级到 Bing RSS，返回结果完全跑题（萤石官网产品页、萤石矿物百科），**未能取得公开网页或公告原文做交叉印证**，以上结论仅基于年报图谱。\n- 「中国电子科技集团为最终实际控制人」这一环缺少页码定位，若需引用到具体年报段落，建议后续在萤石网络或海康威视年报「实际控制人情况」章节核对。",
+      "total_ms": 17618,
+      "total_tokens": {
+        "prompt": 7623,
+        "completion": 617
+      },
+      "step_count": 3,
+      "error_count": 0,
+      "sources": [
+        {
+          "id": "S1",
+          "kind": "web",
+          "title": "萤石官方网站 - 智慧生活守护者 - EZVIZ",
+          "url": "https://www.ezviz.com/cn",
+          "domain": "ezviz.com",
+          "snippet": "萤石构建“2+5+N”产品生态体系，聚焦智能视频及视觉技术，以萤石云+AI双核驱动，搭载智能家居摄像机、智能入户、智能控制、智能服务机器人、智能穿戴五类自研硬件，开放接入环境控制等子系统，实现家居及周边场景的全屋智能化。",
+          "provider": "bing",
+          "published": "",
+          "opened": false,
+          "content_chars": 0,
+          "accessed_at": "2026-12-18 02:06:38"
+        },
+        {
+          "id": "S2",
+          "kind": "web",
+          "title": "下载中心 - 萤石服务中心 - 萤石官网 - EZVIZ",
+          "url": "https://service.ezviz.com/download",
+          "domain": "service.ezviz.com",
+          "snippet": "萤石服务中心提供维修政策、维修进度、售后服务网点等查询，查看产品使用指南、常见问题、客户端下载、设备升级程序。",
+          "provider": "bing",
+          "published": "",
+          "opened": false,
+          "content_chars": 0,
+          "accessed_at": "2026-12-18 02:06:38"
+        },
+        {
+          "id": "S3",
+          "kind": "web",
+          "title": "萤石（矿物）_百度百科",
+          "url": "https://baike.baidu.com/item/%E8%90%A4%E7%9F%B3/258531",
+          "domain": "baike.baidu.com",
+          "snippet": "萤石（Fluorite）又称氟石，等轴晶系，结晶为八面体和立方体。 主要成分是氟化钙（CaF₂）。 晶体呈玻璃光泽，纯净的萤石为无色，常见的颜色有浅绿色至深绿色、蓝、绿蓝、黄、酒黄、紫、紫罗兰色、灰、褐、玫瑰红、深红等。",
+          "provider": "bing",
+          "published": "",
+          "opened": false,
+          "content_chars": 0,
+          "accessed_at": "2026-12-18 02:06:38"
+        },
+        {
+          "id": "S4",
+          "kind": "web",
+          "title": "产品中心 - 萤石官网 - EZVIZ",
+          "url": "https://www.ezviz.com/cn/products.html",
+          "domain": "ezviz.com",
+          "snippet": "萤石官网提供C8W室外云台摄像机、DL31FVS人脸视频锁、C6系列摄像头、萤宝RK2、DP2C智能猫眼，以及最新萤石智能家居摄像机、智能入户、智能控制、智能服务机器人、智能穿戴等产品及相关参数配置详细介绍。",
+          "provider": "bing",
+          "published": "",
+          "opened": false,
+          "content_chars": 0,
+          "accessed_at": "2026-12-18 02:06:38"
+        }
+      ],
+      "cited_ids": [],
+      "invalid_citations": [],
+      "stop_reason": "max_steps"
+    },
+    {
+      "question": "它2024年向海康威视的关联采购金额是多少？",
+      "mode": "agent",
+      "model": "deepseek-flash",
+      "steps": [
+        {
+          "step": 1,
+          "thought": "",
+          "tool": "query_kg",
+          "args": {
+            "op": "related",
+            "company": "萤石网络",
+            "party": "海康威视",
+            "years": [
+              "2024",
+              "2025"
+            ]
+          },
+          "observation": "【年报图谱 · 关联交易】共 6 条记录：\n- 萤石网络 -[RELATED_LEASE]-> 海康威视（2024，第113页，金额 31,852,700.61 元，占比 76.42%）；原文：海康威视股份公司及其 下属企业 | LEASE | 31,852,700.61\n- 萤石网络 -[RELATED_PURCHASE]-> 海康威视（2024，第113页，金额 285,904,608.20 元，占比 6.13%）；原文：海康威视股份公司及其 下属企业 | PURCHASE | 285,904,608.20\n- 萤石网络 -[RELATED_SALE]-> 海康威视（2024，第113页，金额 825,092,181.63 元，占比 15.16%）；原文：海康威视股份公司及其 下属企业 | SALE | 825,092,181.63\n- 萤石网络 -[RELATED_LEASE]-> 海康威视（2025，第86页，金额 17,107,411.61 元，占比 76.25%）；原文：海康威视股份 公司及其下属 企业 | LEASE | 17,107,411.61\n- 萤石网络 -[RELATED_PURCHASE]-> 海康威视（2025，第86页，金额 238,145,746.53 元，占比 4.91%）；原文：海康威视股份 公司及其下属 企业 | PURCHASE | 238,145,746.53\n- 萤石网络 -[RELATED_SALE]-> 海康威视（2025，第86页，金额 760,167,648.19 元，占比 12.88%）；原文：海康威视股份 公司及其下属 企业 | SALE | 760,167,648.19\n引用要求：写明年份、页码与金额；区分关联销售、采购、租赁。",
+          "ok": true,
+          "error_type": null,
+          "latency_ms": 0,
+          "tokens": {
+            "prompt": 2582,
+            "completion": 232
+          },
+          "data": {
+            "edges": [
+              {
+                "src": "杭州萤石网络股份有限公司",
+                "rel": "RELATED_SALE",
+                "dst": "杭州海康威视数字技术股份有限公司",
+                "amount_yuan": 825092181.63,
+                "ratio_pct": 15.16,
+                "party_relation": "CONTROL",
+                "year": "2024",
+                "page": 113,
+                "doc": "萤石网络",
+                "evidence": "海康威视股份公司及其 下属企业 | SALE | 825,092,181.63",
+                "source": "rule"
+              },
+              {
+                "src": "杭州萤石网络股份有限公司",
+                "rel": "RELATED_PURCHASE",
+                "dst": "杭州海康威视数字技术股份有限公司",
+                "amount_yuan": 285904608.2,
+                "ratio_pct": 6.13,
+                "party_relation": "CONTROL",
+                "year": "2024",
+                "page": 113,
+                "doc": "萤石网络",
+                "evidence": "海康威视股份公司及其 下属企业 | PURCHASE | 285,904,608.20",
+                "source": "rule"
+              },
+              {
+                "src": "杭州萤石网络股份有限公司",
+                "rel": "RELATED_LEASE",
+                "dst": "杭州海康威视数字技术股份有限公司",
+                "amount_yuan": 31852700.61,
+                "ratio_pct": 76.42,
+                "party_relation": "CONTROL",
+                "year": "2024",
+                "page": 113,
+                "doc": "萤石网络",
+                "evidence": "海康威视股份公司及其 下属企业 | LEASE | 31,852,700.61",
+                "source": "rule"
+              },
+              {
+                "src": "杭州萤石网络股份有限公司",
+                "rel": "RELATED_SALE",
+                "dst": "杭州海康威视数字技术股份有限公司",
+                "amount_yuan": 760167648.19,
+                "ratio_pct": 12.88,
+                "party_relation": "CONTROL",
+                "year": "2025",
+                "page": 86,
+                "doc": "萤石网络",
+                "evidence": "海康威视股份 公司及其下属 企业 | SALE | 760,167,648.19",
+                "source": "rule"
+              },
+              {
+                "src": "杭州萤石网络股份有限公司",
+                "rel": "RELATED_PURCHASE",
+                "dst": "杭州海康威视数字技术股份有限公司",
+                "amount_yuan": 238145746.53,
+                "ratio_pct": 4.91,
+                "party_relation": "CONTROL",
+                "year": "2025",
+                "page": 86,
+                "doc": "萤石网络",
+                "evidence": "海康威视股份 公司及其下属 企业 | PURCHASE | 238,145,746.53",
+                "source": "rule"
+              },
+              {
+                "src": "杭州萤石网络股份有限公司",
+                "rel": "RELATED_LEASE",
+                "dst": "杭州海康威视数字技术股份有限公司",
+                "amount_yuan": 17107411.61,
+                "ratio_pct": 76.25,
+                "party_relation": "CONTROL",
+                "year": "2025",
+                "page": 86,
+                "doc": "萤石网络",
+                "evidence": "海康威视股份 公司及其下属 企业 | LEASE | 17,107,411.61",
+                "source": "rule"
+              }
+            ],
+            "coverage": {
+              "total": 6,
+              "with_page": 6,
+              "with_year": 6,
+              "page_rate": 1.0,
+              "year_rate": 1.0
+            },
+            "query": {
+              "op": "related",
+              "company": "萤石网络",
+              "party": "海康威视",
+              "years": [
+                "2024",
+                "2025"
+              ]
+            }
+          }
+        },
+        {
+          "step": 2,
+          "thought": "",
+          "tool": "query_kg",
+          "args": {
+            "op": "related",
+            "company": "萤石网络",
+            "party": "中电海康集团有限公司",
+            "years": [
+              "2024"
+            ]
+          },
+          "observation": "图里没有 萤石网络 / 中电海康集团有限公司（年份：2024） 的关联交易记录。",
+          "ok": true,
+          "error_type": "empty",
+          "latency_ms": 0,
+          "tokens": {
+            "prompt": 2582,
+            "completion": 232
+          },
+          "data": {
+            "edges": [],
+            "coverage": {
+              "total": 0,
+              "with_page": 0,
+              "with_year": 0,
+              "page_rate": 0.0,
+              "year_rate": 0.0
+            },
+            "query": {
+              "op": "related",
+              "company": "萤石网络",
+              "party": "中电海康集团有限公司",
+              "years": [
+                "2024"
+              ]
+            }
+          }
+        }
+      ],
+      "final_answer": "## 结论\n\n萤石网络 2024 年向海康威视（口径为「海康威视股份公司及其下属企业」）的**关联采购金额为 285,904,608.20 元，约 2.86 亿元**，占该类关联采购总额的 6.13%（数据出自萤石网络 2024 年年报第 113 页）。\n\n## 依据（年报图谱 · 关联交易）\n\n2024 年萤石网络与「海康威视及其下属企业」有三类关联交易，需要区分统计口径：\n\n| 类型 | 金额（元） | 占比 | 出处 |\n|---|---|---|---|\n| **采购（回答所问）** | 285,904,608.20 | 6.13% | 2024 年报，第 113 页 |\n| 销售 | 825,092,181.63 | 15.16% | 2024 年报，第 113 页 |\n| 租赁 | 31,852,700.61 | 76.42% | 2024 年报，第 113 页 |\n\n原文表内表述为「海康威视股份公司及其下属企业 | PURCHASE | 285,904,608.20」，也就是说，这个金额是**合并口径**，包含海康威视母体及其下属企业，并不是仅指母公司的金额。\n\n## 补充对比\n\n- 同口径 2025 年关联采购为 **238,145,746.53 元**（占比 4.91%，2025 年报第 86 页），比 2024 年下降约 4,776 万元，降幅约 16.7%。同期关联销售为 760,167,648.19 元（2025 年报第 86 页），租赁为 17,107,411.61 元（2025 年报第 86 页），这两项也均低于 2024 年。\n- 图谱中**没有**萤石网络与「中电海康集团有限公司」2024 年的关联交易记录，因此 2024 年的关联采购披露对象是海康威视系，而非中电海康集团层面。\n\n## 说明与不确定性\n\n- 以上数据全部来自本课年报知识图谱（本地结构化数据），引用时请标注年份与页码；本次未另行联网检索公告原文做交叉核对，如用于对外报送，建议再核对 2024 年报第 113 页「关联交易情况」表原文。\n- 表中「占比」是各类关联交易在对应类别合计中的占比，并非各项金额占关联交易总额的比例，使用时注意口径。",
+      "total_ms": 3138,
+      "total_tokens": {
+        "prompt": 5897,
+        "completion": 870
+      },
+      "step_count": 2,
+      "error_count": 0,
+      "sources": [],
+      "cited_ids": [],
+      "invalid_citations": [],
+      "stop_reason": "answer"
+    }
+  ]
+}

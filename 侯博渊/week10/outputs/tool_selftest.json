@@ -1,0 +1,126 @@
+{
+  "ran_at": "2026-12-18 02:08:58",
+  "config": {
+    "search_provider": "auto",
+    "search_label": "自动：360 → Bing → Bing 网页（失败自动降级）",
+    "llm_configured": true
+  },
+  "search_news": {
+    "ok": true,
+    "error_type": null,
+    "latency_ms": 6662,
+    "content_preview": "【联网搜索 · Bing RSS】查询「海康威视 2025 年报」返回 3 条结果：\n注意：首选搜索源未成功（360 搜索=exec_error），本次已自动降级到 Bing RSS。降级结果相关性可能下降；如果结果明显跑题，请缩短关键词、去掉过窄限定或换 `site:` 再搜，不要硬用。\n[S1] 杭州海康威视数字技术股份有限公司2025年年度报告\n    来源：static.cninfo.com.cn\n    链接：https://static.cninfo.com.cn/finalpage/2026-04-18/1225123062.PDF\n    摘要：2025年,公司持续推进分布式与点式光纤传感业务协同发展。在分布式光纤方面,通过突破空间分辨率关键技术瓶颈,成功推出高空分振动光纤与高空分测温光纤,实现检测精度从米级到厘米级的跨越,进一步满足高精度场景的监测需求。同时,点式光纤光栅产品已在风机 ...\n[S2] 海康威视 (002415)_公司公告_海康威视：2025年年度报告 ...\n    来源：money.finance.sina.com.cn\n    链接：https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002415&id=12113888\n    摘要：20",
+    "provider": "bing",
+    "attempts": [
+      {
+        "provider": "so360",
+        "status": "exec_error",
+        "query": "海康威视 2025 年报",
+        "detail": "360 搜索跳出验证码，当前被限频",
+        "latency_ms": 3310
+      },
+      {
+        "provider": "bing",
+        "status": "ok",
+        "query": "海康威视 2025 年报",
+        "detail": "3 条结果",
+        "latency_ms": 3348
+      }
+    ],
+    "fallback_used": true,
+    "n_results": 3,
+    "content_type": null,
+    "pages_read": null,
+    "page_count": null
+  },
+  "search_pdf": {
+    "ok": true,
+    "error_type": null,
+    "latency_ms": 3387,
+    "content_preview": "【联网搜索 · Bing RSS】查询「海康威视 2025 年报 site:cninfo.com.cn」返回 5 条结果：\n注意：site=cninfo.com.cn 是交给搜索源的站点限制，但搜索引擎不保证严格过滤；实测会混入其他域名，请逐条核对结果来源，不要把非目标站点的内容当作该站点证据。\n[S1] 杭州海康威视数字技术股份有限公司2025年年度报告\n    来源：static.cninfo.com.cn\n    链接：https://static.cninfo.com.cn/finalpage/2026-04-18/1225123062.PDF\n    摘要：2025年,公司持续推进分布式与点式光纤传感业务协同发展。在分布式光纤方面,通过突破空间分辨率关键技术瓶颈,成功推出高空分振动光纤与高空分测温光纤,实现检测精度从米级到厘米级的跨越,进一步满足高精度场景的监测需求。同时,点式光纤光栅产品已在风机 ...\n[S2] 海康威视 (002415)_公司公告_海康威视：2025年年度报告 ...\n    来源：money.finance.sina.com.cn\n    链接：https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002415&id=12113888\n    摘要",
+    "provider": "bing",
+    "attempts": [
+      {
+        "provider": "bing",
+        "status": "ok",
+        "query": "海康威视 2025 年报 site:cninfo.com.cn",
+        "detail": "5 条结果",
+        "latency_ms": 3387
+      }
+    ],
+    "fallback_used": false,
+    "n_results": 5,
+    "content_type": null,
+    "pages_read": null,
+    "page_count": null
+  },
+  "fetch_pdf": {
+    "ok": true,
+    "error_type": null,
+    "latency_ms": 4768,
+    "content_preview": "【网页阅读】杭州海康威视数字技术股份有限公司2025年年度报告\n来源编号：S1　类型：PDF　域名：static.cninfo.com.cn\nURL：https://static.cninfo.com.cn/finalpage/2026-04-18/1225123062.PDF\n发布时间：2026-04-18\nPDF：共 263 页，已读取前 80 页\n注意：PDF 共 263 页，只读取了前 80 页。\n范围：按 focus 抽取的相关段落（原文 56036 字，返回 3920 字）；已截断，可用更具体的 focus 再读\n--- 正文开始 ---\n[第1页] 杭州海康威视数字技术股份有限公司 2025 年年度报告 二〇二六年四月十八日\n\n[第2页] 今年，公司会进一步丰富 AI 大模型产品的品类，加强 AI 大模型产品的营 销，争取取得很好的业绩。 AI 大模型技术的快速发展，对公司运营也将带来深远的影响。过去 5 年，我们在研发、 供应链、营销和服务等以流程驱动为主的各种运营活动中，经历了从初步摸索到逐步导入\n\n[第3页] 杭州海康威视数字技术股份有限公司 2025 年年度报告全文 2 AI 技术的过程，有效提升了公司的运营效率和运营能力。2025 年，公司凭借“数智质量” 管理模式荣获第五届“中国质量奖”，打造的“物联感知产品大规模个性化定制智能工厂” 入选工信部《2025",
+    "provider": null,
+    "attempts": null,
+    "fallback_used": null,
+    "n_results": 0,
+    "content_type": "pdf",
+    "pages_read": 80,
+    "page_count": 263,
+    "published": "2026-04-18",
+    "has_revenue": true
+  },
+  "kg": {
+    "chain": {
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 1,
+      "content_preview": "【年报图谱 · 控股链】「萤石网络」向上共有 4 条路径，最长 3 跳：\n1. 海康威视 -[CONTROL]-> 萤石网络（2025，第5页）；原文：杭州海康威视数字技术股份有限公司（002415.SZ）， 系本公司直接控股股东\n2. 中电海康集团 -[CONTROL]-> 海康威视（2025，第7页）；原文：中电海康集团有限公司，是本公司的控股股东\n3. 中国电子科技集团 -[ULTIMATE_CONTROL]-> 中电海康集团（年份未标注，页码未定位）；原文：人工核对（年报「控股股东/实际控制人」章节）\n另有 3 条更短的走法（例如 ULTIMATE_CONTROL 跳过中间层），回答时以最长完整链为主，必要时说明存在直接穿透关系。\n引用要求：写明年份与页码；页码为 0 的边来自名单/人工核对，需说明页码未定位。",
+      "provider": null,
+      "attempts": null,
+      "fallback_used": null,
+      "n_results": 3,
+      "content_type": null,
+      "pages_read": null,
+      "page_count": null
+    },
+    "listed": {
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 0,
+      "content_preview": "【年报图谱 · 上市公司名单】「中国电子科技集团」控制的上市公司（按年，共 54 条边）：\n- 2023 年（18 家）：东信和平科技股份有限公司、东方通信股份有限公司、中电科数字技术股份有限公司、中电科普天科技股份有限公司、中电科网络安全科技股份有限公司、中电科芯片技术股份有限公司、凤凰光学股份有限公司、北京易华录信息技术股份有限公司、南京国博电子股份有限公司、南京普天通信股份有限公司、南京莱斯信息技术股份有限公司、四创电子、国睿科技、成都四威科技股份有限公司、成都天奥电子股份有限公司、河北中瓷电子科技股份有限公司、海康威视、萤石网络\n- 2024 年（18 家）：东信和平科技股份有限公司、东方通信股份有限公司、中电科数字技术股份有限公司、中电科普天科技股份有限公司、中电科网络安全科技股份有限公司、中电科芯片技术股份有限公司、凤凰光学股份有限公司、北京易华录信息技术股份有限公司、南京国博",
+      "provider": null,
+      "attempts": null,
+      "fallback_used": null,
+      "n_results": 54,
+      "content_type": null,
+      "pages_read": null,
+      "page_count": null
+    },
+    "related": {
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 0,
+      "content_preview": "【年报图谱 · 关联交易】共 3 条记录：\n- 萤石网络 -[RELATED_LEASE]-> 海康威视（2024，第113页，金额 31,852,700.61 元，占比 76.42%）；原文：海康威视股份公司及其 下属企业 | LEASE | 31,852,700.61\n- 萤石网络 -[RELATED_PURCHASE]-> 海康威视（2024，第113页，金额 285,904,608.20 元，占比 6.13%）；原文：海康威视股份公司及其 下属企业 | PURCHASE | 285,904,608.20\n- 萤石网络 -[RELATED_SALE]-> 海康威视（2024，第113页，金额 825,092,181.63 元，占比 15.16%）；原文：海康威视股份公司及其 下属企业 | SALE | 825,092,181.63\n引用要求：写明年份、页码与金额；区分关联销售、采购、",
+      "provider": null,
+      "attempts": null,
+      "fallback_used": null,
+      "n_results": 3,
+      "content_type": null,
+      "pages_read": null,
+      "page_count": null
+    },
+    "exists": {
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 0,
+      "content_preview": "【年报图谱 · 关系否证】没有：图谱里「国睿科技」与「四创电子」之间不存在任何方向的直接边（控股或关联交易）。\n这是基于结构化图谱的「没有」，不等于两家公司完全不相关；如需确认更广的关系，请补充证据或改用其他数据源。",
+      "provider": null,
+      "attempts": null,
+      "fallback_used": null,
+      "n_results": 0,
+      "content_type": null,
+      "pages_read": null,
+      "page_count": null
+    }
+  }
+}
