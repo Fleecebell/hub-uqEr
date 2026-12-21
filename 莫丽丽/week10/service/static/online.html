@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>联网年报投研工作台</title>
+<style>
+* { box-sizing: border-box }
+body { margin: 0; background: #f3f6f7; color: #172b33; font: 15px/1.6 "DM Sans", "Microsoft YaHei", sans-serif }
+header { padding: 26px max(5vw, 20px); background: #153741; color: #fff }
+h1, h2, p { margin: 0 }
+h1 { font-size: clamp(24px, 4vw, 34px) }
+h2 { font-size: 19px; margin-bottom: 12px }
+main { display: grid; grid-template-columns: minmax(300px, 1fr) minmax(280px, .75fr); gap: 20px;
+       max-width: 1220px; margin: 24px auto; padding: 0 18px }
+section { min-width: 0 }
+form, article { padding: 20px; background: white; border: 1px solid #d7e3e7; border-radius: 12px; margin-bottom: 16px }
+label { display: block; font-weight: 600; margin-bottom: 6px }
+textarea, input, select { width: 100%; border: 1px solid #a7bdc5; border-radius: 6px; padding: 9px;
+                          background: #fff; color: inherit; font: inherit }
+textarea { resize: vertical; min-height: 96px }
+.options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 12px 0 }
+button { font: inherit; border: 0; border-radius: 6px; padding: 9px 18px; background: #14675d; color: #fff; cursor: pointer }
+button:disabled { opacity: .65; cursor: wait }
+input[type=checkbox] { width: auto }
+a { color: #11645c; overflow-wrap: anywhere }
+small, .secondary { color: #49636b }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; font: inherit }
+ol, ul { margin: 0; padding-left: 24px }
+li { margin: 8px 0 }
+details { margin-top: 8px }
+#status { margin-top: 12px }
+@media (max-width: 710px) { main { display: block } }
+</style>
+</head>
+<body>
+<header><h1>联网年报投研工作台</h1></header>
+<main>
+<section>
+<form id="query">
+  <label for="question">研究问题</label>
+  <textarea id="question" required maxlength="1000" placeholder="萤石网络 2024 年的营业收入是多少？"></textarea>
+  <div class="options">
+    <div><label for="mode">查询方式</label>
+      <select id="mode"><option value="auto">自动选择</option><option value="text">年报文本</option>
+      <option value="graph">年报图谱</option><option value="both">文本和图谱</option><option value="web">只搜网页</option></select>
+    </div>
+    <div><label for="graph-op">图谱查询</label>
+      <select id="graph-op"><option value="">自动识别</option><option value="chain">控股链</option>
+      <option value="listed">披露名单</option><option value="related">关联交易</option><option value="exists">检查直接关系</option></select>
+    </div>
+    <div><label for="codes">股票代码</label><input id="codes" placeholder="可选，如 688475 002415"></div>
+    <div><label for="years">报告年度</label><input id="years" placeholder="可选，如 2024 2025"></div>
+  </div>
+  <label><input id="evidence-only" type="checkbox"> 只看证据</label>
+  <button id="submit">查询</button>
+  <p id="status" role="status" aria-live="polite"></p>
+</form>
+<article id="answer-panel" hidden><h2>回答</h2><pre id="answer"></pre></article>
+<article id="scope-panel" hidden><h2>本次年报范围</h2><p id="scope-meta" class="secondary"></p><ul id="scope"></ul><ul id="warnings"></ul></article>
+</section>
+<section>
+<article><h2>证据与来源</h2><p id="empty" class="secondary">提交问题后显示引用和证据原文。</p><ol id="sources"></ol></article>
+</section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const words = id => $(id).value.trim().split(/[\s,，]+/).filter(Boolean);
+
+function addItem(parent, text, url) {
+  const item = document.createElement('li');
+  if (url) {
+    const link = document.createElement('a');
+    link.href = url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.textContent = text;
+    item.append(link);
+  } else {
+    item.textContent = text;
+  }
+  $(parent).append(item);
+  return item;
+}
+
+$('query').addEventListener('submit', async event => {
+  event.preventDefault();
+  $('submit').disabled = true;
+  $('status').textContent = '正在联网取证。首次建立年报索引可能需要几分钟。';
+  $('answer-panel').hidden = true;
+  $('scope-panel').hidden = true;
+  for (const id of ['sources', 'scope', 'warnings']) $(id).replaceChildren();
+  $('empty').hidden = true;
+  try {
+    const response = await fetch('/ask', {
+      method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({question: $('question').value, mode: $('mode').value, codes: words('codes'),
+                            years: words('years'), graph_op: $('graph-op').value,
+                            evidence_only: $('evidence-only').checked})
+    });
+    const result = await response.json();
+    if (!response.ok) throw new Error(typeof result.detail === 'string' ? result.detail : '请检查查询参数。');
+    $('status').textContent = '查询完成，搜索来源为 ' + result.provider + '。';
+    $('answer-panel').hidden = !result.answer;
+    $('answer').textContent = result.answer;
+    $('scope-panel').hidden = !(result.snapshot || result.warnings.length || result.missing_reports.length || result.graph.status);
+    const snapshot = result.snapshot;
+    $('scope-meta').textContent = snapshot ? snapshot.chunks + ' 个文本块 · ' + snapshot.edges + ' 条关系边 · ' + snapshot.id : '';
+    for (const report of snapshot?.reports || []) addItem('scope', report.title, report.source_url);
+    if (result.graph.status === 'no_evidence') addItem('warnings', '已查图谱中未抽到符合条件的边。');
+    if (result.graph.status === 'unresolved') addItem('warnings', '图谱查询需要明确公司名称或股票代码。');
+    for (const item of result.missing_reports) addItem('warnings', item.stock_code + ' ' + item.year + ' · ' + item.reason);
+    for (const warning of result.warnings) addItem('warnings', warning);
+    for (const evidence of result.evidence) {
+      const item = addItem('sources', evidence.title + (evidence.page ? ' · PDF 第 ' + evidence.page + ' 页' : ''), evidence.url);
+      const details = document.createElement('details');
+      const summary = document.createElement('summary');
+      summary.textContent = {report: '年报片段', graph: '图谱证据', web: '网页摘要'}[evidence.kind];
+      const content = document.createElement('pre');
+      content.textContent = evidence.text;
+      details.append(summary, content);
+      item.append(details);
+    }
+    if (!result.evidence.length) {
+      $('empty').hidden = false;
+      $('empty').textContent = '本次没有取得可展示的证据。';
+    }
+  } catch (error) {
+    $('status').textContent = error.message;
+  } finally {
+    $('submit').disabled = false;
+  }
+});
+</script>
+</body>
+</html>
