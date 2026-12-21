@@ -1,0 +1,96 @@
+{
+  "question": "先搜到 CrewAI 的官方文档，再读正文，用两句话说明它怎么定义一个 Crew。",
+  "mode": "function_call",
+  "steps": [
+    {
+      "step": 1,
+      "thought": "",
+      "tool": "web_search",
+      "args": {
+        "query": "CrewAI 官方文档 Crew",
+        "limit": 5
+      },
+      "observation": "【联网搜索】「CrewAI 官方文档 Crew」的前 5 条结果（整页共 10 条）\n1. CrewAI - CrewAI 框架\n   http://crewai.com.cn/\n   2026年6月2日 · CrewAI 为 AI 智能体提供了数百种现成的开源工具——搜索互联网、与网站交互、查询向量数据库、运行代码等。 通 …阅读更多\n2. CrewAI\n   https://crewai.com/\n   For enterprise engineering teams that build in code and want agents on infrastructure they control, not rented from a la\n3. CrewAI - 多智能体协作与流程编排框架\n   https://crewai.aiproducthub.cn/\n   2026年9月30日 · CrewAI 是 MIT 许可的开源 Python 多智能体框架：用 Crews 让带角色与目标的智能体自主协作，用 Flows 做事件驱 …阅读更多\n4. GitHub - crewAIInc/crewAI: Framework for orchestrating role …\n   https://github.com/crewAIInc/crewAI\n   With over 100,000 developers certified through our community courses at learn.crewai.com, CrewAI is rapidly becoming the\n5. 从零入门 CrewAI：多智能体协作框架实战指南（附完整源码）\n   https://blog.csdn.net/m0_74488469/article/details/153327821\n   2025年10月15日 · 本文介绍CrewAI这一开源多智能体协作框架，基于LangChain构建，支持角色驱动的AI团队协作。 通过PDF成绩查 …阅读更多\n来源：cn.bing.com · 时间：2026-12-17 22:27\n这里只有标题与摘要：摘要可能不是答案，要原文细节请对 URL 再抓一次正文；这些不是权威数据源，涉及数字要交叉核对。",
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 1229,
+      "tokens": {
+        "prompt": 1482,
+        "completion": 131
+      }
+    },
+    {
+      "step": 2,
+      "thought": "",
+      "tool": "web_search",
+      "args": {
+        "query": "docs.crewai.com crews concept",
+        "limit": 5
+      },
+      "observation": "【联网搜索】「docs.crewai.com crews concept」的前 3 条结果（整页共 3 条）\n1. 腾讯文档-官方网站-支持多人在线编辑Word、Excel和PPT文档\n   https://docs.qq.com/\n   腾讯文档是一款可多人协作的在线文档，可同时编辑Word、Excel和PPT文档，云端实时保存。可针对QQ、微信好友设置文档访问、 …阅读更多\n2. Sign in - Google Accounts\n   https://app.docs.google.com/\n   Not your computer? Use a private browsing window to sign in. Learn more about using Guest mode\n3. Google 文档：在线文档编辑器 | Google Workspace\n   https://www.about.google/intl/zh-CN/docs/about/\n   2024年9月17日 · Google Docs 可巧妙地连接到您喜欢的其他 Google 应用，为您节省时间。 您可以直接在 Gmail 中回复评论，嵌入 …阅读更多\n来源：cn.bing.com · 时间：2026-12-17 22:27\n这里只有标题与摘要：摘要可能不是答案，要原文细节请对 URL 再抓一次正文；这些不是权威数据源，涉及数字要交叉核对。",
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 125,
+      "tokens": {
+        "prompt": 2025,
+        "completion": 159
+      }
+    },
+    {
+      "step": 3,
+      "thought": "",
+      "tool": "web_search",
+      "args": {
+        "query": "CrewAI Crews 智能体团队 协作 概念",
+        "limit": 6
+      },
+      "observation": "【联网搜索】「CrewAI Crews 智能体团队 协作 概念」的前 6 条结果（整页共 10 条）\n1. CrewAI - CrewAI 框架\n   http://crewai.com.cn/\n   2026年6月2日 · CrewAI 为 AI 智能体提供了数百种现成的开源工具——搜索互联网、与网站交互、查询向量数据库、运行代码等。 通 …阅读更多\n2. CrewAI\n   https://crewai.com/\n   For enterprise engineering teams that build in code and want agents on infrastructure they control, not rented from a la\n3. CrewAI - 多智能体协作与流程编排框架\n   https://crewai.aiproducthub.cn/\n   2026年9月30日 · CrewAI 是 MIT 许可的开源 Python 多智能体框架：用 Crews 让带角色与目标的智能体自主协作，用 Flows 做事件驱 …阅读更多\n4. GitHub - crewAIInc/crewAI: Framework for orchestrating role …\n   https://github.com/crewAIInc/crewAI\n   With over 100,000 developers certified through our community courses at learn.crewai.com, CrewAI is rapidly becoming the\n5. 从零入门 CrewAI：多智能体协作框架实战指南（附完整源码）\n   https://blog.csdn.net/m0_74488469/article/details/153327821\n   2025年10月15日 · 本文介绍CrewAI这一开源多智能体协作框架，基于LangChain构建，支持角色驱动的AI团队协作。 通过PDF成绩查 …阅读更多\n6. CrewAI 构建智能体 | 菜鸟教程\n   https://www.runoob.com/ai-agent/crewai-agent.html\n   CrewAI 制作智能体 CrewAI 是一个多智能体协作的开源框架，专门用于编排和协调多个 AI Agent 进行协作。 CrewAI 可以把一个复杂 …阅读更多\n来源：cn.bing.com · 时间：2026-12-17 22:28\n这里只有标题与摘要：摘要可能不是答案，要原文细节请对 URL 再抓一次正文；这些不是权威数据源，涉及数字要交叉核对。",
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 136,
+      "tokens": {
+        "prompt": 2456,
+        "completion": 216
+      }
+    },
+    {
+      "step": 4,
+      "thought": "",
+      "tool": "fetch_page",
+      "args": {
+        "url": "https://docs.crewai.com/en/concepts/crews",
+        "max_chars": 6000
+      },
+      "observation": "【网页正文】Crews - CrewAI\nFetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. { \"name\" : \"Market Research Crew\" , \"agents\" : [ \"researcher\" , \"analyst\" ], \"tasks\" : [ { \"name\" : \"research\" , \"description\" : \"Research {topic} and collect the most relevant facts.\" , \"expected_output\" : \"Structured research notes about {topic}.\" , \"agent\" : \"researcher\" }, { \"name\" : \"analysis\" , \"description\" : \"Analyze the research and write a concise report.\" , \"expected_output\" : \"A markdown report with findings and recommendations.\" , \"agent\" : \"analyst\" , \"context\" : [ \"research\" ], \"output_file\" : \"output/report.md\" } ], \"process\" : \"sequential\" , \"verbose\" : true , \"memory\" : true , \"inputs\" : { \"topic\" : \"AI Agents\" } } Each string in agents resolves to agents/ .jsonc first, then agents/ .json . agents/researcher.jsonc { \"role\" : \"{topic} Senior Researcher\" , \"goal\" : \"Find accurate and current information about {topic}.\" , \"backstory\" : \"You are a careful researcher who cites clear evidence.\" , \"llm\" : \"openai/gpt-4o\" , \"tools\" : [ \"SerperDevTool\" ] } Tasks run in the order they appear in tasks when process is \"sequential\" . For hierarchical crews, set \"process\": \"hierarchical\" and provide either manager_llm or manager_agent . A manager_agent can reference an agents/ .jsonc file that is not included in the top-level agents list. JSON crew definitions support crew-level fields such as process , verbose , memory , cache , max_rpm , planning , planning_llm , manager_llm , manager_agent , function_calling_llm , output_log_file , stream , tracing , before_kickoff_callbacks , and after_kickoff_callbacks . Python callbacks and custom classes use {\"python\": \"module.attribute\"} . Custom tools use \"custom: \" and load tools/ .py at runtime. Only run JSON crew projects from sources you trust. custom: tools and {\"python\": \"module.attribute\"} references execute local Python code when the crew loads. Classic Python/YAML Configuration Classic projects created with crewai create crew --classic use crew.py , config/agents.yaml , config/tasks.yaml , and the @CrewBase , @agent , @task , and @crew decorators. That pattern remains supported and is documented in Using Annotations . Direct Code Definition (Alternative) Alternatively, you can define the crew directly in code without using YAML configuration files. code from crewai import Agent, Crew, Task, Process from crewai_tools import YourCustomTool class YourCrewName : def agent_one ( self ) -> Agent: return Agent( role = \"Data Analyst\" , goal = \"Analyze data trends in the market\" , backstory = \"An experienced data analyst with a background in economics\" , verbose = True , tools = [YourCustomTool()] ) def agent_two ( self ) -> Agent: return Agent( role = \"Market Researcher\" , goal = \"Gather information on market dynamics\" , backstory = \"A diligent researcher with a keen eye for detail\" , verbose = True ) def task_one ( self ) -> Task: return Task( description = \"Collect recent market data and identify trends.\" , expected_output = \"A report summarizing key trends in the market.\" , agent = self .agent_one() ) def task_two ( self ) -> Task: return Task( description = \"Research factors affecting market dynamics.\" , expected_output = \"An analysis of factors influencing the market.\" , agent = self .agent_two() ) def crew ( self ) -> Crew: return Crew( agents = [ self .agent_one(), self .agent_two()], tasks = [ self .task_one(), self .task_two()], process = Process.sequential, verbose = True ) How to run the above code: code YourCrewName().crew().kickoff( inputs = {}) In this example: Agents and tasks are defined directly within the class without decorators. We manually create and manage the list of agents and tasks. This approach provides more control but can be less maintainable for larger projects. Crew Output The output of a crew in the CrewAI framework is encapsulated within the CrewOutput class. This class provides a structured way to access results of the crew’s execution, including various formats such as raw strings, JSON, and Pydantic models. The CrewOutput includes the results from the final task output, token usage, and individual task outputs. Crew Output Attributes Attribute Parameters Type Description Raw raw str The raw output of the crew. This is the default format for the output. Pydantic pydantic Optional[BaseModel] A Pydantic model object representing the structured output of the crew. JSON Dict json_dict Optional[Dict[str, Any]] A dictionary representing the JSON output of the crew. Tasks Output tasks_output List[TaskOutput] A list of TaskOutput objects, each representing the output of a task in the crew. Token Usage token_usage Dict[str, Any] A summary of token usage, providing insights into the language model’s performance during execution. Crew Output Methods and Properties Method/Property Description json Returns the JSON string representation of the crew output if the output format is JSON, or None if the output could not be converted. to_dict Converts the JSON and Pydantic outputs to a dictionary. * *str** Returns the string representation of the crew output, prioritizing Pydantic, then JSON, then raw. Accessing Crew Outputs Once a crew has been executed, its output can be accessed through the output attribute of the Crew object. The CrewOutput class provides various ways to interact with and present this output. Example Code # Example crew execution crew = Crew( agents = [research_agent, writer_agent], tasks = [research_task, write_article_task], verbose = True ) crew_output = crew.kickoff() # Accessing the crew output print ( f \"Raw Output: { crew_output.raw } \" ) if crew_output.json_dict: print ( f \"JSON Output: { json.dumps(crew_output.json_dict, indent = 2 ) } \" ) if crew_output.pydantic: print ( f \"Pydantic Output: { crew_output.pydantic } \" ) print ( f \"Tasks Output: { crew_output.tasks_output } \" ) print ( f \"Token Usage: { crew_output.token_usage } \" ) Accessing Crew Logs You can see real tim\n来源：https://docs.crewai.com/en/concepts/crews · 时间：2026-12-17 22:28\n（已截断：本页正文共 14472 字，这里只给前 6000 字） 这是抓到的原文，不是摘要；引用时给出来源 URL。",
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 1163,
+      "tokens": {
+        "prompt": 3162,
+        "completion": 551
+      }
+    },
+    {
+      "step": 5,
+      "thought": "",
+      "tool": "fetch_page",
+      "args": {
+        "url": "https://github.com/crewAIInc/crewAI",
+        "max_chars": 6000
+      },
+      "observation": "【网页正文】GitHub - crewAIInc/crewAI: Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks. · GitHub\nHomepage · Open Source · Docs · Start Cloud Trial · Blog · Forum CrewAI is an open-source Python framework with high-level abstractions and low-level APIs for building production-ready multi-agent workflows. It gives developers autonomous agent collaboration through Crews and precise, event-driven control through Flows. With over 100,000 developers certified through our community courses at learn.crewai.com , CrewAI is rapidly becoming the standard for production-ready agentic automation. For organizations that need a commercial control plane around CrewAI, CrewAI AMP Suite adds managed deployment, observability, governance, security, and enterprise support. You can try one part of the suite, the Crew Control Plane, for free . CrewAI AMP is designed for enterprises seeking a powerful, reliable solution to transform complex business processes into efficient, intelligent automations. Using an AI coding agent? Teach it CrewAI best practices in one command: /plugin marketplace add crewAIInc/skills /plugin install crewai-skills@crewai-plugins /reload-plugins Four skills that activate automatically when you ask relevant CrewAI questions: Cursor, Codex, Windsurf, and others ( skills.sh ): npx skills add crewaiinc/skills This installs the official CrewAI Skills — structured instructions that teach coding agents how to scaffold Flows, configure Crews, design agents and tasks, and follow CrewAI patterns. CrewAI unlocks the true potential of multi-agent automation, delivering speed, flexibility, and control through Crews of AI agents and event-driven Flows: CrewAI empowers developers and teams to build intelligent automations that balance simplicity, flexibility, and production-grade control. Setup and run your first CrewAI agents by following this tutorial. Learn CrewAI through our comprehensive courses: CrewAI offers two powerful, complementary approaches that work seamlessly together to build sophisticated AI applications: Crews : Teams of AI agents with true autonomy and agency, working together to accomplish complex tasks through role-based collaboration. Crews enable: Flows : Production-ready, event-driven workflows that deliver precise control over complex automations. Flows provide: The true power of CrewAI emerges when combining Crews and Flows. This synergy allows you to: To get started with CrewAI, follow these simple steps. The full walkthrough lives in the installation guide . CrewAI requires Python >=3.10 and . Check your version with: python3 --version CrewAI uses UV for dependency management and package handling. If you haven't installed uv yet, install it first. curl -LsSf https://astral.sh/uv/install.sh | sh If your system doesn't have curl , you can use wget : wget -qO- https://astral.sh/uv/install.sh | sh Windows: powershell -ExecutionPolicy ByPass -c \" irm https://astral.sh/uv/install.ps1 | iex \" If you run into any issues, refer to UV's installation guide . Then install the CrewAI CLI: uv tool install crewai If you encounter a PATH warning, run: uv tool update-shell Verify the install: uv tool list You should see something like: crewai v0.102.0 - crewai To upgrade the global CLI later: uv tool install crewai --upgrade This upgrades the global crewai CLI tool only. To upgrade the crewai version inside a project's virtual environment, see Upgrading CrewAI in a project . crewai create crew creates a JSON-first crew project. Agents live in agents/*.jsonc , tasks and crew-level settings live in crew.jsonc , and crewai run loads that JSON definition directly. crewai create crew project_name > This command creates a new project folder with the following structure: my_project/ ├── .gitignore ├── .env ├── agents/ │ └── researcher.jsonc ├── crew.jsonc ├── knowledge/ ├── pyproject.toml ├── README.md ├── skills/ └── tools/ If you need the older Python/YAML scaffold with crew.py , config/agents.yaml , and config/tasks.yaml , run: crewai create crew project_name > --classic See Using Annotations for the classic pattern. Use {placeholder} values in agent and task text, then set defaults in crew.jsonc under inputs . When you run crewai run , the CLI prompts for any missing values. crewai create crew latest-ai-development cd latest_ai_development Then edit the generated files: agents/researcher.jsonc { \"role\" : \" {topic} Senior Data Researcher \" , \"goal\" : \" Uncover cutting-edge developments in {topic} \" , \"backstory\" : \" You're a seasoned researcher who finds relevant information and presents it clearly. \" , \"llm\" : \" openai/gpt-4o \" , \"tools\" : [ \" SerperDevTool \" ], \"settings\" : { \"verbose\" : true } } agents/reporting_analyst.jsonc { \"role\" : \" {topic} Reporting Analyst \" , \"goal\" : \" Create detailed reports based on {topic} data analysis and research findings \" , \"backstory\" : \" You're a meticulous analyst who turns complex data into clear, concise reports. \" , \"llm\" : \" openai/gpt-4o \" , \"settings\" : { \"verbose\" : true } } crew.jsonc { \"name\" : \" Latest AI Development \" , \"agents\" : [ \" researcher \" , \" reporting_analyst \" ], \"tasks\" : [ { \"name\" : \" research_task \" , \"description\" : \" Conduct thorough research about {topic}. Find recent, relevant information. \" , \"expected_output\" : \" A list with 10 bullet points of the most relevant information about {topic}. \" , \"agent\" : \" researcher \" }, { \"name\" : \" reporting_task \" , \"description\" : \" Review the research and expand each topic into a full section for a report. \" , \"expected_output\" : \" A markdown report with the main topics, each with a full section of information. No fenced code blocks around the whole document. \" , \"agent\" : \" reporting_analyst \" , \"context\" : [ \" research_task \" ], \"output_file\" : \" output/report.md \" , \"markdown\" : true } ], \"process\" : \" sequential \" , \"verbose\" : true , \"inputs\" : { \"topic\" : \" AI Agents \" } } 3. Running Your Crew Before running your crew, set the required keys in your .env file: Then install dependencies and run from the project directory: crewai install crewai run If you need additional pack\n来源：https://github.com/crewAIInc/crewAI · 时间：2026-12-17 22:28\n（已截断：本页正文共 16501 字，这里只给前 6000 字） 这是抓到的原文，不是摘要；引用时给出来源 URL。",
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 2510,
+      "tokens": {
+        "prompt": 3162,
+        "completion": 551
+      }
+    }
+  ],
+  "final_answer": "**两句话说明：**\n\nCrewAI 将 Crew（团队）定义为**由 AI 智能体组成的团队：这些智能体具备真正的自主性和能动性，通过基于角色的协作共同完成复杂任务**（[官方仓库 README](https://github.com/crewAIInc/crewAI)）。在工程上，一个 Crew 由 `agents`、`tasks` 以及决定协作方式的 `process` 等字段构成；`process` 可以是 `sequential`，按顺序执行，或 `hierarchical`，此时需要额外指定 `manager_llm` 或 `manager_agent`。此外还可以配置 `memory`、`verbose` 等 Crew 级设置，最终通过 `kickoff()` 启动，并返回结构化的 `CrewOutput`（[官方文档 Concepts › Crews](https://docs.crewai.com/en/concepts/crews)）。\n\n**需要说明的一点：** 我抓取 [docs.crewai.com/en/concepts/crews](https://docs.crewai.com/en/concepts/crews) 正文时，页面开头部分被截断，只看到配置示例和后续章节；因此，上面那句“团队即定义”的原文措辞取自 CrewAI 官方 GitHub 仓库首页正文，技术细节取自该文档页正文，两者都是官方来源，不是镜像站或转载站。如果你需要文档页自己那句一字不差的开篇定义，我可以再抓取一次该页并放大抓取范围。",
+  "total_ms": 13579,
+  "total_tokens": {},
+  "step_count": 5,
+  "error_count": 0
+}
