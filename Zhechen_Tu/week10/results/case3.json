@@ -1,0 +1,46 @@
+{
+  "question": "论文 Deep Residual Learning for Image Recognition 的 DOI 是什么？",
+  "utc": "2026-12-18T18:34:39.690584+00:00",
+  "events": [
+    {
+      "plan": {
+        "tool": "crossref",
+        "query": "Deep Residual Learning for Image Recognition"
+      }
+    },
+    {
+      "tool": "crossref",
+      "query": "Deep Residual Learning for Image Recognition",
+      "hits": 4
+    },
+    {
+      "synthesis": {
+        "id": 1,
+        "answer": "10.1109/cvpr.2016.90"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Deep Residual Learning for Image Recognition",
+      "text": "出版年 2016，作者 He, Zhang, Ren, Sun，DOI 10.1109/cvpr.2016.90",
+      "url": "https://doi.org/10.1109/cvpr.2016.90"
+    },
+    {
+      "title": "FPGA accelerates deep residual learning for image recognition",
+      "text": "出版年 2017，作者 Li, Ding, Wang, Cao，DOI 10.1109/itnec.2017.8284852",
+      "url": "https://doi.org/10.1109/itnec.2017.8284852"
+    },
+    {
+      "title": "Deep Residual Learning for Image Recognition: A Survey",
+      "text": "出版年 2022，作者 Shafiq, Gu，DOI 10.3390/app12188972",
+      "url": "https://doi.org/10.3390/app12188972"
+    },
+    {
+      "title": "Deep Residual Network for Image Recognition",
+      "text": "出版年 2022，作者 Saini, Rawat，DOI 10.1109/icdcece53908.2022.9792645",
+      "url": "https://doi.org/10.1109/icdcece53908.2022.9792645"
+    }
+  ],
+  "answer": "出版年 2016，作者 He, Zhang, Ren, Sun，DOI 10.1109/cvpr.2016.90 [1]"
+}

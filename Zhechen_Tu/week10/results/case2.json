@@ -1,0 +1,46 @@
+{
+  "question": "Who developed the Python programming language?",
+  "utc": "2026-12-18T18:34:38.014824+00:00",
+  "events": [
+    {
+      "plan": {
+        "tool": "wiki_en",
+        "query": "Python programming language"
+      }
+    },
+    {
+      "tool": "wiki_en",
+      "query": "Python programming language",
+      "hits": 4
+    },
+    {
+      "synthesis": {
+        "id": 1,
+        "answer": "Guido van Rossum"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Python (programming language)",
+      "text": "Python is a high-level, general-purpose programming language that emphasizes code readability, simplicity, and ease-of-writing with the use of significant indentation, an extensive (\"batteries-included\") standard library, and garbage collection. Python supports multiple programming paradigms but with an emphasis on object-oriented programming and dynamic typing.\nGuido van Rossum began working on Python in the late 1980s as a successor to the ABC ",
+      "url": "https://en.wikipedia.org/?curid=23862"
+    },
+    {
+      "title": "Outline of the Python programming language",
+      "text": "The following outline is provided as an overview of and topical guide to Python:\nPython is a general-purpose, interpreted, object-oriented, functional, multi-paradigm, and dynamically typed programming language known for its emphasis on code readability\nand broad standard library. Python was created by Guido van Rossum and first released in 1991. It emphasizes code readability and developer productivity.",
+      "url": "https://en.wikipedia.org/?curid=81118035"
+    },
+    {
+      "title": "Mojo (programming language)",
+      "text": "Mojo is a programming language for Linux and macOS. It is a system programming language with semantics inspired by Rust such as static typing and a borrow checker, but with syntax based on Python (like Nim, Julia). It was originally intended to be a superset of Python, but this goal has been either abandoned or postponed indefinitely as of March 2026. In May 2026, Modular launched a website for the language and in August 2026 Modular released Moj",
+      "url": "https://en.wikipedia.org/?curid=73729965"
+    },
+    {
+      "title": "History of Python",
+      "text": "The programming language Python was conceived in the late 1980s, and its implementation was started in December 1989 by Guido van Rossum at CWI in the Netherlands as a successor to ABC capable of exception handling and interfacing with the Amoeba operating system. Van Rossum was Python's principal author and had a central role in deciding the direction of Python (as reflected in the title given to him by the Python community, Benevolent Dictator ",
+      "url": "https://en.wikipedia.org/?curid=21356332"
+    }
+  ],
+  "answer": "Guido van Rossum [1]"
+}
