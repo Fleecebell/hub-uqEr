@@ -1,0 +1,42 @@
+{
+  "model": "qwen2.5:1.5b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "对单步四则运算必须调用一次 calculate，按原题顺序传入数字。每组数量乘以组数求总数时调用 multiply，平均分配用 divide。应用题也要调用工具。缺少参数时请追问。收到工具结果后只回答结果数值，失败时说明错误。"
+    },
+    {
+      "role": "user",
+      "content": "计算 0.1 + 0.2"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_35ev2fps",
+          "function": {
+            "index": 0,
+            "name": "calculate",
+            "arguments": {
+              "a": 0.1,
+              "b": 0.2,
+              "operation": "add"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_name": "calculate",
+      "content": "{\"ok\": true, \"result\": \"0.3\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "计算结果是 0.3。"
+    }
+  ],
+  "status": "verified",
+  "answer": "0.3"
+}

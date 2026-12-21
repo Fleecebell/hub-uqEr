@@ -1,0 +1,10 @@
+test_decimal (test_calculator.CalculatorTests.test_decimal) ... ok
+test_invalid (test_calculator.CalculatorTests.test_invalid) ... ok
+test_multiple_calls (test_calculator.CalculatorTests.test_multiple_calls) ... ok
+test_no_call (test_calculator.CalculatorTests.test_no_call) ... ok
+test_wrong_reply (test_calculator.CalculatorTests.test_wrong_reply) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
