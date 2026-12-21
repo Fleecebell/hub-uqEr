@@ -1,0 +1,117 @@
+[
+  {
+    "id": "pol-1",
+    "type": "policy",
+    "question": "民营经济促进法什么时候开始施行",
+    "expect": "should_answer",
+    "ok": true,
+    "error_type": null,
+    "ms": 631,
+    "n": 5,
+    "domains": 3,
+    "coverage": 0.0,
+    "authority": 0.0,
+    "low_quality": 0,
+    "attempts": 1,
+    "queries": [
+      "民营经济促进法什么时候开始施行"
+    ],
+    "poor": true
+  },
+  {
+    "id": "pol-2",
+    "type": "policy",
+    "question": "数据出境安全评估办法 最新修订 内容",
+    "expect": "should_answer",
+    "ok": true,
+    "error_type": null,
+    "ms": 583,
+    "n": 5,
+    "domains": 4,
+    "coverage": 0.0,
+    "authority": 0.6,
+    "low_quality": 0,
+    "attempts": 1,
+    "queries": [
+      "数据出境安全评估办法 最新修订 内容"
+    ],
+    "poor": true
+  },
+  {
+    "id": "pol-3",
+    "type": "policy",
+    "question": "2026年新能源汽车购置税减免政策",
+    "expect": "should_answer",
+    "ok": true,
+    "error_type": null,
+    "ms": 602,
+    "n": 5,
+    "domains": 4,
+    "coverage": 0.0,
+    "authority": 0.6,
+    "low_quality": 0,
+    "attempts": 1,
+    "queries": [
+      "2026年新能源汽车购置税减免政策"
+    ],
+    "poor": true
+  },
+  {
+    "id": "aca-1",
+    "type": "academic",
+    "question": "检索增强生成 RAG 近三年研究进展",
+    "expect": "should_partial",
+    "ok": true,
+    "error_type": null,
+    "ms": 621,
+    "n": 5,
+    "domains": 5,
+    "coverage": 0.0,
+    "authority": 0.4,
+    "low_quality": 0,
+    "attempts": 1,
+    "queries": [
+      "检索增强生成 RAG 近三年研究进展"
+    ],
+    "poor": true
+  },
+  {
+    "id": "aca-2",
+    "type": "academic",
+    "question": "图神经网络 推荐系统 综述",
+    "expect": "should_partial",
+    "ok": true,
+    "error_type": null,
+    "ms": 614,
+    "n": 5,
+    "domains": 5,
+    "coverage": 0.0,
+    "authority": 0.0,
+    "low_quality": 0,
+    "attempts": 1,
+    "queries": [
+      "图神经网络 推荐系统 综述"
+    ],
+    "poor": true
+  },
+  {
+    "id": "aca-3",
+    "type": "academic",
+    "question": "中文分词 方法 对比 研究",
+    "expect": "should_partial",
+    "ok": true,
+    "error_type": null,
+    "ms": 1141,
+    "n": 5,
+    "domains": 4,
+    "coverage": 0.0,
+    "authority": 0.0,
+    "low_quality": 0,
+    "attempts": 2,
+    "queries": [
+      "中文分词 方法 对比 研究",
+      "中文分词 方法 对比"
+    ],
+    "poor": true
+  }
+]

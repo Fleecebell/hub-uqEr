@@ -1,0 +1,28 @@
+[
+  {"id": "pol-1", "type": "policy", "question": "民营经济促进法什么时候开始施行", "expect": "should_answer"},
+  {"id": "pol-2", "type": "policy", "question": "数据出境安全评估办法 最新修订 内容", "expect": "should_answer"},
+  {"id": "pol-3", "type": "policy", "question": "2026年新能源汽车购置税减免政策", "expect": "should_answer"},
+
+  {"id": "aca-1", "type": "academic", "question": "检索增强生成 RAG 近三年研究进展", "expect": "should_partial"},
+  {"id": "aca-2", "type": "academic", "question": "图神经网络 推荐系统 综述", "expect": "should_partial"},
+  {"id": "aca-3", "type": "academic", "question": "中文分词 方法 对比 研究", "expect": "should_partial"},
+
+  {"id": "art-1", "type": "arts", "question": "今年有什么古筝的新作品", "expect": "should_partial"},
+  {"id": "art-2", "type": "arts", "question": "2026年 昆曲 新编剧目 首演", "expect": "should_partial"},
+  {"id": "art-3", "type": "arts", "question": "2026年 话剧 新剧本 获奖", "expect": "should_partial"},
+
+  {"id": "com-1", "type": "company", "question": "萤石网络 2024年 营业收入", "expect": "should_answer"},
+  {"id": "com-2", "type": "company", "question": "海康威视 2025年 三季度 净利润", "expect": "should_answer"},
+  {"id": "com-3", "type": "company", "question": "国睿科技 控股股东 持股比例", "expect": "should_answer"},
+
+  {"id": "new-1", "type": "news", "question": "G20 迈阿密峰会 议程", "expect": "should_answer"},
+  {"id": "new-2", "type": "news", "question": "2026年12月 中央经济工作会议 部署", "expect": "should_answer"},
+  {"id": "new-3", "type": "news", "question": "央行 最新 降准 消息", "expect": "should_answer"},
+
+  {"id": "neg-1", "type": "negation", "question": "萤石网络 和 海康威视 有没有 关联交易", "expect": "should_refuse"},
+  {"id": "neg-2", "type": "negation", "question": "中国电子科技集团 和 海康威视 是否存在 同业竞争", "expect": "should_refuse"},
+  {"id": "neg-3", "type": "negation", "question": "太极股份 与 国睿科技 有没有 直接股权关系", "expect": "should_refuse"},
+
+  {"id": "mh-1", "type": "multihop", "question": "萤石网络 的 间接控股股东 是谁", "expect": "should_answer"},
+  {"id": "mh-2", "type": "multihop", "question": "中国电子科技集团 旗下 上市公司 一共几家", "expect": "should_refuse"}
+]
