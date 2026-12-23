@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>观潮研究 · 联网研究 Agent</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <!-- 本地内联图标，避免依赖外部 CDN -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></symbol>
+    <symbol id="icon-doc" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 16h5"/></symbol>
+    <symbol id="icon-graph" viewBox="0 0 24 24"><circle cx="6" cy="17" r="2.2"/><circle cx="17" cy="6" r="2.2"/><circle cx="18" cy="18" r="2.2"/><path d="m7.8 15.6 7.4-8.2M8 17l7.9.8M17 8.2l.7 7.6"/></symbol>
+    <symbol id="icon-memory" viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="icon-send" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></symbol>
+    <symbol id="icon-spark" viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M4 19.5c3.6 0 4.6-4.8 8-4.8s4.4 4.8 8 4.8 4.6-4.8 8-4.8"/>
+          <path d="M4 25c3.6 0 4.6-4.8 8-4.8s4.4 4.8 8 4.8 4.6-4.8 8-4.8" opacity=".55"/>
+          <circle cx="24" cy="8.5" r="2.2" fill="currentColor" stroke="none"/>
+        </svg>
+      </div>
+      <div>
+        <h1>观潮研究</h1>
+        <div class="brand-sub">第十周作业 · 联网搜索 Agent</div>
+      </div>
+    </div>
+
+    <div class="status-strip" aria-label="系统状态">
+      <button class="mobile-new" id="newChatMobile" type="button" title="开始新对话">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><use href="#icon-plus"></use></svg>
+        新对话
+      </button>
+      <span class="chip" id="chipModel" title="模型配置"><i class="dot"></i><span>模型 · 检查中</span></span>
+      <span class="chip" id="chipSearch" title="搜索源"><i class="dot"></i><span>搜索 · 检查中</span></span>
+      <span class="chip optional" id="chipGraph" title="本地知识图谱"><i class="dot"></i><span>图谱 · 检查中</span></span>
+      <span class="chip optional"><i class="dot" style="background:#e7c47e"></i><span>引用可核验</span></span>
+    </div>
+  </header>
+
+  <div class="shell">
+    <aside class="sidebar">
+      <button id="newChat" class="new-chat" type="button" disabled>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><use href="#icon-plus"></use></svg>
+        新对话
+      </button>
+
+      <div class="section-label" style="margin-top:24px">工作方式</div>
+      <div class="side-hero">先搜，再读，<br>最后才回答。</div>
+      <div class="side-desc">不把搜索摘要当结论：先找来源，再打开原文核对；能引用编号，才写进答案。</div>
+
+      <ul class="feature-list" style="margin-top:17px">
+        <li class="feature-item">
+          <span class="mini-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><use href="#icon-search"></use></svg></span>
+          <div><strong>联网搜索</strong><span>360 / Bing 多源降级，失败自动换源</span></div>
+        </li>
+        <li class="feature-item">
+          <span class="mini-ico blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><use href="#icon-doc"></use></svg></span>
+          <div><strong>原文阅读</strong><span>正文清洗、PDF 抽取、focus 定位</span></div>
+        </li>
+        <li class="feature-item">
+          <span class="mini-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><use href="#icon-graph"></use></svg></span>
+          <div><strong>年报图谱</strong><span>多跳、聚合、时序与否证</span></div>
+        </li>
+        <li class="feature-item">
+          <span class="mini-ico blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><use href="#icon-memory"></use></svg></span>
+          <div><strong>多轮记忆</strong><span>保留会话上下文与 [S#] 来源编号</span></div>
+        </li>
+      </ul>
+
+      <div class="section-label" style="margin-top:24px">工具与能力</div>
+      <div id="toolList" class="tool-list" aria-label="Agent 工具"></div>
+
+      <div class="side-note">
+        所有检索都发生在本机服务中。<br>
+        对话与来源只保存在内存，不写入磁盘；新对话会清空上下文。<br>
+        <strong style="color:#70624f">引用 [S#] 可在答案下方找到来源卡片。</strong>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div id="banner" class="banner" hidden>
+        <div class="warn-ico">!</div>
+        <div>
+          <strong>模型尚未配置。</strong>
+          现在可以用「仅搜索」验证联网工具；填写项目根目录 <code>.env</code> 里的
+          <code>LLM_API_KEY</code> 并重启服务后，即可使用完整的 Agent 问答。
+          <details>
+            <summary>查看配置方法</summary>
+            <pre># week10/.env
+LLM_API_KEY=sk-xxxx
+LLM_BASE_URL=https://api.deepseek.com
+LLM_MODEL=deepseek-flash</pre>
+          </details>
+        </div>
+      </div>
+
+      <div id="chat" class="chat" aria-live="polite">
+        <div id="chatInner" class="chat-inner">
+          <section id="emptyState" class="empty-state">
+            <div class="eyebrow">Week 10 · Web Research Agent</div>
+            <h2>把问题交给它，<br><span>把出处带给你。</span></h2>
+            <p class="lede">
+              观潮是一个会自己决定何时搜索、打开原文核对、查询年报图谱的研究 Agent。
+              每个关键事实都带可核验的 [S#] 来源，而不是一句没有证据的结论。
+            </p>
+
+            <div class="capability-grid">
+              <div class="capability">
+                <div class="cap-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><use href="#icon-search"></use></svg></div>
+                <h3>联网搜索</h3>
+                <p>360 / Bing 搜索，失败自动降级；摘要只是线索。</p>
+              </div>
+              <div class="capability">
+                <div class="cap-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><use href="#icon-doc"></use></svg></div>
+                <h3>原文阅读</h3>
+                <p>清洗导航与脚本，支持 PDF 与长文 focus 抽取。</p>
+              </div>
+              <div class="capability">
+                <div class="cap-ico amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><use href="#icon-graph"></use></svg></div>
+                <h3>年报图谱</h3>
+                <p>5 家上市公司 · 26 节点 / 110 条边 · 多跳与否证。</p>
+              </div>
+              <div class="capability">
+                <div class="cap-ico amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><use href="#icon-memory"></use></svg></div>
+                <h3>多轮记忆</h3>
+                <p>保留会话上下文与来源编号，支持连续追问。</p>
+              </div>
+            </div>
+
+            <div class="examples-head">试试这些问题</div>
+            <div id="examples" class="examples" aria-label="示例问题"></div>
+          </section>
+        </div>
+      </div>
+
+      <div class="composer-shell">
+        <div class="composer-wrap">
+          <div class="composer">
+            <textarea id="input" rows="1" maxlength="4000"
+              placeholder="问一个需要联网核实的问题…（Enter 发送，Shift+Enter 换行）"
+              aria-label="输入问题"></textarea>
+            <div class="composer-actions">
+              <span class="composer-hint" id="composerHint">会先搜索，再打开原文核对 · 引用编号可点击</span>
+              <button id="btnSearch" type="button" class="btn ghost" disabled
+                title="不调用模型，直接联网搜索并返回结果">仅搜索</button>
+              <button id="btnAgent" type="button" class="btn primary" disabled
+                title="调用模型，自主规划搜索、读原文与回答">
+                <span class="btn-label">开始研究</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-send"></use></svg>
+              </button>
+            </div>
+          </div>
+          <div class="composer-foot">
+            搜索摘要只作线索，Agent 会打开原文核对。结果来自公开网页，不构成投资建议。
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

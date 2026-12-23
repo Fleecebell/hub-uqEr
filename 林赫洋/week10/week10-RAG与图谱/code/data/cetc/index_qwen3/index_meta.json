@@ -1,6 +1,0 @@
-{
-  "corpus": "data\\cetc",
-  "chunks_file": "chunks_target500.json",
-  "model": "qwen3",
-  "count": 10997
-}
