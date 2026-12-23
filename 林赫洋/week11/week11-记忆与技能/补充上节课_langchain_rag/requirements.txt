@@ -1,0 +1,27 @@
+# 第 10 周 RAG 部分的 LangChain 实现：依赖
+#
+# 版本按「本机实际安装」写的下限，不锁死小版本。
+# LangChain 1.x 把包拆得很细，装的时候容易漏，这个文件的作用就是一次装齐。
+
+# ── LangChain 本体与拆分出来的子包 ──────────────────────────────────────────
+langchain>=1.0            # 主包（1.x 之后只剩 agent 相关的高层 API）
+langchain-core>=1.0       # Document / Embeddings / Runnable / PromptTemplate
+langchain-community>=0.4  # FAISS 向量库、BM25Retriever、PyPDFLoader
+langchain-classic>=1.0    # EnsembleRetriever / create_retrieval_chain（1.x 挪到了这里）
+langchain-openai>=1.0     # ChatOpenAI（OpenAI 兼容接口）
+langchain-text-splitters>=1.0  # RecursiveCharacterTextSplitter
+
+# ── 向量、检索、分词 ────────────────────────────────────────────────────────
+faiss-cpu>=1.8            # 向量索引；有 GPU 也可换 faiss-gpu
+rank-bm25>=0.2            # BM25Retriever 的底层实现
+jieba>=0.42               # 中文分词，BM25 必须用（默认按空格切词，中文会失效）
+
+# ── 本地 embedding 与 PDF 读取 ───────────────────────────────────────────────
+sentence-transformers>=3.0  # 本地 embedding 推理（Qwen3-Embedding / bge-small）
+torch>=2.0                  # sentence-transformers 的后端；CPU 版即可
+pypdf>=5.0                  # PyPDFLoader 的底层解析
+numpy>=1.26
+
+# 说明：langchain-huggingface 里虽然有现成的 HuggingFaceEmbeddings，
+# 但它不支持「查询侧加指令」的非对称编码，本包自己实现了 Embeddings 子类
+# （见 common/embeddings.py），所以不依赖它。

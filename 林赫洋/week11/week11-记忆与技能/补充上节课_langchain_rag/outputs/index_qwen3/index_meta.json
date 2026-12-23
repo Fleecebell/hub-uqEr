@@ -1,0 +1,16 @@
+{
+  "source": "chunks",
+  "chunks_file": "chunks_target500.json",
+  "pdf": "",
+  "model_key": "qwen3",
+  "dim": 1024,
+  "max_seq_length": 512,
+  "batch": 64,
+  "count": 10997,
+  "normalized": true,
+  "metric": "L2 distance on unit vectors（排序等价于余弦）",
+  "describe": "Qwen3-Embedding-0.6B (1024 维) | dim=1024 | device=cuda | model=Qwen3-Embedding-0.6B",
+  "elapsed_seconds": 477.8,
+  "built_at": "2026-12-14 18:42:26",
+  "note": "embedding 已 L2 归一化；FAISS 默认 L2 索引在单位向量上排序等价于余弦相似度"
+}
