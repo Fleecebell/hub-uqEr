@@ -479,4 +479,316 @@ window.addEventListener('message',event=>{
 })
 })()
 </script>
+<script id="handbook-offline-qa">
+// 独立离线版，使用原书已有目录和跳转方法。
+document.addEventListener('DOMContentLoaded', () => {
+  if (document.querySelector('script[src="/ask.js"]')) return; // week11 的本机版使用原 Qwen 面板
+  const icon = '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-9l-6 4v-4H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M7 8h10M7 13h6"/></svg>';
+  const host = document.createElement('div');
+  document.body.append(host);
+  const root = host.attachShadow({mode:'open'});
+  root.innerHTML = `
+  <style>
+  :host{--pine:#095e50;--mint:#e9f5ef;--ink:#193836;--dim:#526e69;color:var(--ink);font:15px/1.65 'Segoe UI','Microsoft YaHei',sans-serif}
+  *{box-sizing:border-box}
+  button,input,textarea{font:inherit;color:inherit}
+  button,a{cursor:pointer;border:none;text-decoration:none;background:none;padding:0}
+  button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #e6ac46;outline-offset:2px}
+  button:disabled{opacity:.56;cursor:wait}
+  #launch,aside{position:fixed;right:24px;bottom:22px;z-index:50;box-shadow:0 12px 48px #143a3725,0 2px 10px #143a3715}
+  #launch{color:white;border-radius:25px;background:var(--pine);padding:12px 19px;font-weight:600}
+  #launch svg{margin-right:8px;vertical-align:middle}
+  aside{background:#fffefa;border:1px solid #d6e3dc;border-radius:20px;max-height:calc(100dvh - 94px);width:min(420px,calc(100vw - 32px));overflow:auto;overscroll-behavior:contain}
+  header,form,.box{padding:17px 22px}
+  header{background:var(--pine);color:white;display:flex;align-items:center;gap:11px;position:sticky;top:0;z-index:1}
+  #close{font-size:27px;line-height:1;width:32px;color:white}
+  header strong{font-size:18px;flex:1;letter-spacing:.06em}
+  header small{font-size:12px;color:#d8f5e7}
+  form{padding-bottom:0}
+  form>div{border:1px solid #b5cec4;border-radius:13px;background:#fff;display:flex;align-items:flex-end;padding:10px}
+  form>div:focus-within{border-color:#0a735c;box-shadow:0 0 0 3px #e2f3eb}
+  textarea{flex:1;min-width:0;resize:none;border:none;outline:none!important;padding:0 5px;line-height:1.65}
+  #send{height:37px;min-width:58px;padding:0 12px;border-radius:10px;background:var(--pine);color:white;font-weight:bold}
+  p{margin:0 0 11px}
+  .hint,summary,.trace{font-size:13px;color:var(--dim)}
+  .example,.source{display:block;color:var(--pine);text-align:left;width:100%;background:var(--mint);border-radius:10px;margin:8px 0;padding:10px 14px}
+  .example:hover,.source:hover{background:#d7efe3}
+  .example:after,.source:after{content:'↗';float:right;font-weight:600}
+  .source b{display:block;font-size:15px;padding-right:15px}
+  .source small{font-size:12px;color:#43675d}
+  .source:after{margin-top:-24px}
+  details{margin-top:14px}
+  summary{cursor:pointer}
+  .trace{padding-left:20px}
+  #answer{white-space:pre-line;overflow-wrap:anywhere;line-height:1.85}
+  #reset{float:right;color:var(--pine);font-size:13px}
+  @media(max-width:540px){aside,#launch{right:12px;bottom:12px}aside{width:calc(100vw - 24px);max-height:calc(100dvh - 40px)}}
+  @media print{:host{display:none}}
+  </style>
+  <button id="launch" hidden>问手册</button>
+  <aside aria-label="手册问答">
+   <header><strong>问手册</strong><small>离线 · 原文问答</small><button id="close" aria-label="收起问答">×</button></header>
+   <form><div><textarea rows="2" aria-label="手册问题" placeholder="想查哪个知识点？" maxlength="240" required></textarea><button id="send">提问</button></div></form>
+   <div class="box" id="examples">
+     <p class="hint">试试下方问题，点击出处就能回到原文。</p>
+     <button class="example">双塔为什么能提前编码文档？</button>
+     <button class="example">模型、工具和 Harness 各负责什么？</button>
+     <button class="example">第八周的作业是什么？</button>
+   </div>
+   <div class="box" id="reply" aria-live="polite" hidden>
+     <button id="reset">查看示例</button><p class="hint" id="state"></p>
+     <p id="answer"></p><div id="refs"></div>
+     <details><summary>查看技能调用过程</summary><ol class="trace"></ol></details>
+   </div>
+  </aside>`;
+  const el = sel => root.querySelector(sel);
+  el('header').insertAdjacentHTML('afterbegin',icon);
+  el('#launch').insertAdjacentHTML('afterbegin',icon);
+  const input = el('textarea'), panel = el('aside');
+  function show(open) {
+    panel.hidden = !open;
+    el('#launch').hidden = open;
+    if (open) {input.focus({preventScroll:true});input.select();}
+  }
+  el('#launch').onclick = () => show(true);
+  el('#close').onclick = () => show(false);
+  panel.onkeydown = e => {if(e.key==='Escape')show(false)};
+  panel.hidden=!!location.hash;
+  el('#launch').hidden=!panel.hidden;
+  function reset() {
+    el('#examples').hidden = false;
+    el('#reply').hidden = true;
+    input.value = '';
+    input.focus();
+  }
+  el('#reset').onclick = reset;
+  input.oninput=()=>{
+    if (!el('#reply').hidden) {
+      el('#reply').hidden=true;
+      el('#examples').hidden=false;
+    }
+  };
+  // 来自 week11/作业/handbook-qa/SKILL.md 的内嵌版本。打开手册时不读取正文，不连接本机服务。
+  const skill = {"name": "handbook-qa", "rules": {"候选数": 4, "最低覆盖率": 0.5, "最低相关分": 0.035, "展示数": 3, "未找到": "当前手册中没找到足够依据。可以换个课程术语，或补充周次再问。", "同义写法": {"biencoder": "双塔", "双编码器": "双塔", "crossencoder": "交叉编码器", "交叉熵损失": "交叉熵", "困惑度": "ppl", "因果遮罩": "因果掩码", "智能体": "agent", "检索增强生成": "rag", "开卷问答": "rag", "宏平均f1": "macrof1", "查全率": "召回率", "查准率": "精确率", "指令微调": "sft", "重排": "精排", "命名实体识别": "实体识别", "语言识别": "语种识别", "胡编乱造": "幻觉", "胡说八道": "幻觉", "监督微调": "sft", "查错资料": "检索", "找错资料": "检索", "读错资料": "生成"}}};
+  let corpus;
+  function normal(s) {
+    s = s.toLowerCase().replace(/[\s_-]+/g, '').replace(/第([一二三四五六七八九十])题/g,
+      (_,n) => '第'+'零一二三四五六七八九十'.indexOf(n)+'题');
+    for (const [key,v] of Object.entries(skill.rules['同义写法'])) s=s.replaceAll(key,v);
+    return s;
+  }
+  function frequencies(s) {
+    const tf=new Map();
+    for (let n=2;n<=3;n++) for (let i=0;i<=s.length-n;i++){
+      const term=s.slice(i,i+n);
+      tf.set(term,(tf.get(term)||0)+1);
+    }
+    return tf;
+  }
+  function pieces(text) {
+    const parts=[];
+    for(let start=0;start<text.length;){
+      let end=Math.min(start+205,text.length);
+      if(text.length-end<55) end=text.length;
+      function lastStop(begin,finish){
+        for(let i=finish-1;i>=begin;i--) if('。！？；\n'.includes(text[i]))return i;
+        return -1;
+      }
+      if(end<text.length)end=lastStop(start+105,end)+1||end;
+      const part=text.slice(start,end).trim();
+      if(part.length>=5)parts.push(part);
+      if(end===text.length)break;
+      start=lastStop(start+65,end-1)+1||end-45;
+    }
+    return parts;
+  }
+  function makeIndex(){
+    if(!index)buildIndex();
+    const sections=new Map(), chunks=[], idf=new Map();
+    for(const [course,j,id,title,text] of index){
+      if(!id || /^f\d+$/.test(id))continue;
+      // 原书的每课实测记录在“作业拆解”页签。
+      const tab=id==='record'?1:j, route=[course,tab,id].join('/');
+      const label=course===13 ? '项目面试' : '第 '+pad(course)+' 课'+
+        (course>=3?' · week'+pad(course-2):'')+' · '+labels[tab];
+      const src={course,tab,route,title,label,text,heading:normal(title)};
+      sections.set(route,src);
+      for(const quote of pieces(text)){
+        const body=normal(quote), doc=src.heading+body;
+        chunks.push({src,quote,doc,body});
+        for(const key of frequencies(doc).keys())idf.set(key,(idf.get(key)||0)+1);
+      }
+    }
+    for(const [k,n] of idf)idf.set(k,Math.log((chunks.length+1)/(n+1))+1);
+    return {sections,chunks,idf};
+  }
+  function cosineVector(s,idf){
+    const tf=frequencies(s);
+    let norm=0;
+    for(const [term,freq] of tf){
+      const v=(1+Math.log(freq))*(idf.get(term)||0);
+      norm+=v*v;
+      tf.set(term,v);
+    }
+    return {tf,norm:Math.sqrt(norm)||1};
+  }
+  function queryParts(q) {
+    const digits='零一二三四五六七八九十';
+    q=q.replace(/请问|我想知道|帮我找一下|手册里|(?:在)?哪(?:一|几)?(?:节课|周|课|节|里|儿)|第几[课周]|讲(?:了|过|到)|怎么找|在哪[？?]?$/g,' ');
+    let lesson=null;
+    q=q.replace(/week\s*(\d+)|第?\s*(\d+|十[一二三四五六七八九]?|[一二三四五六七八九])\s*(周|课)/i,
+      (_,w,n,unit)=>{
+        let x=w?Number(w):/^\d+$/.test(n)?Number(n):n.length===2?10+digits.indexOf(n[1]):digits.indexOf(n);
+        lesson=x+(x&&(w||unit==='周')?2:0);
+        if(lesson>12)lesson=-1;
+        return ' ';
+      });
+    const query=normal(q.replace(/\btest\s*集/gi,'测试集').replace(/(?:不参与|屏蔽|不计算)(?=提问|问题)/g,'').replace(/提问段/g,'问题'));
+    const words=query.replace(/请问|能不能|帮我|找一下|为什么|什么是|是什么|有哪些|怎么办|怎么|如何|怎样|哪里|哪一节|哪一课|手册|讲解|一下|什么|区别|不同|关系|会不会|能否|可以|需要|应该|要看哪个|到底|知道|分别|负责|意思|微调时|的|和|与|了|吗|呢|是|在|有没有|技术|请帮忙|哪个|先|再|完|把|当/g,' ');
+    const terms=new Set(words.match(/[a-z]+[0-9]*|\d+/g)||[]);
+    for(const m of words.matchAll(/(?=([\u4e00-\u9fff]{2}))/g))terms.add(m[1]);
+    return {lesson,query,terms:[...terms]};
+  }
+  function candidates(q,rules) {
+    const {lesson,query,terms}=queryParts(q);
+    const {sections,chunks,idf}=corpus;
+    if(lesson!==null && !query.replace(/的|作业|内容|学了|讲了|主要讲|怎么做|做|什么|啥|是|[？?]/g,'')){
+      const src=sections.get(lesson+'/1/task');
+      return src?[{src,quote:src.text.slice(0,205),score:1}]:[];
+    }
+    if(!terms.length)return [];
+    const numbered=query.match(/第\d+题/g)||[];
+    const required=terms.filter(x=>/^[a-z]{2,}[0-9]*$/.test(x)).concat(numbered);
+    const subject=query.replace(/是什么意思|什么意思|是什么|什么是|的定义|[？?。！!]/g,'');
+    const definition = subject.length>=2 && subject.length<=18;
+    const vec=cosineVector(query,idf), best=new Map();
+    const cov=s=>terms.reduce((a,b)=>a+Number(s.includes(b)),0)/terms.length;
+    for(const item of chunks){
+      const {src,quote,body,doc}=item;
+      if(lesson!==null && lesson!==src.course)continue;
+      if(!required.every(w=>doc.includes(w)))continue;
+      const coverage=cov(doc);
+      if(coverage<rules['最低覆盖率'])continue;
+      const d=cosineVector(doc,idf);
+      let dot=0;
+      for(const [term,v] of vec.tf)dot+=v*(d.tf.get(term)||0);
+      const overlap=cov(body);
+      let score=dot/(d.norm*vec.norm)*coverage*(0.6+overlap)*[1.14,1.04,.87,1.48,.68][src.tab];
+      if(definition && src.heading.includes(subject)) {
+        const heading=src.heading.replace(/^(p\.\d+|\d+(基础|应用)|[一二三四五六七八九十]+、)/,'');
+        score*=heading.startsWith(subject)?3.25:2;
+      }
+      if(src.course===13&&!/面试|求职|简历|项目/.test(query))score*=.45;
+      if(numbered.some(n=>src.heading.includes(n)))score*=2;
+      if(src.route.includes('/ref')||quote.split('|').length>=4)score*=.5;
+      if(query.includes('什么')&&terms.some(k=>body.includes(k+'是')||body.includes(k+'：')))score*=1.5;
+      if(score<rules['最低相关分']||score<=(best.get(src.route)?.score||0))continue;
+      best.set(src.route,{src,quote,score,overlap,headCoverage:cov(src.heading)});
+    }
+    return Array.from(best.values()).sort((a,b)=>b.score-a.score).slice(0,rules['候选数']);
+  }
+  function pick(rows) {
+    // Qwen 在本机对候选做偏好标注，用其中 102 题的 301 对特征差拟合逻辑回归。
+    // 只保存 10 个系数，不存问题答案，也不在浏览器加载 Qwen 权重。
+    const weights=[1.051544,.354740,-.166149,.361827,.182984,.143449,.201965,-.174344,.102777,.104261];
+    const max=rows[0].score;
+    const votes=rows.map(({score,src,headCoverage,overlap,quote})=>{
+      const x=[score/max,headCoverage,overlap,src.tab===0,src.tab===1,src.tab===3,
+        src.route.includes('/slide'),Math.min(1,quote.length/205),/[?？]/.test(src.title),/[{}|_=]|\.py\b|import |def /.test(quote)];
+      return Math.exp(x.reduce((v,f,i)=>v+Number(f)*weights[i],0));
+    });
+    const total=votes.reduce((a,b)=>a+b,0);
+    rows.forEach((r,i)=>r.score*=1+0.55*votes[i]/total);
+    rows.sort((a,b)=>b.score-a.score);
+  }
+  function askBook(q){
+    const trace=['技能索引 · '+skill.name];
+    if(/^(你好|谢谢|hi|hello|您好|在吗|再见)[\s！!。?？]*$/i.test(q))
+      return {state:'skip',sources:[],answer:'你好，想查手册里的哪个知识点？',trace:trace.concat('问候 · 未加载正文')};
+    const rules=skill.rules;
+    trace.push('读取手册内嵌的 Skill 检索与验收规则');
+    if(!corpus)corpus=makeIndex();
+    const hits=candidates(q,rules);
+    trace.push('查找 '+corpus.sections.size+' 个位置 · '+hits.length+' 个候选');
+    if(hits.length>1){pick(hits);trace.push('离线轻量模型 · 按标题和段落相关性选段')}
+    const sources=hits.filter(r=>r.quote&&r.src.text.includes(r.quote)).slice(0,rules['展示数'])
+      .map(({src,quote})=>({route:src.route,label:src.label,title:src.title,quote}));
+    if(!sources.length)return {state:'miss',sources,answer:rules['未找到'],trace};
+    trace.push('已核对 '+sources.length+' 处原文，点击出处可回到对应小节');
+    return {state:'hit',sources,answer:sources[0].quote,trace};
+  }
+  function readSource(src) {
+    show(false);
+    if (typeof jump === 'function') {
+      const [i,j,key] = src.route.split('/');
+      jump(+i,+j,key);
+    } else location.hash = src.route;
+    // 等原书翻页后再核对 DOM，展开折叠题，并滚动到引文所在的段落。
+    setTimeout(() => {
+      const block = document.getElementById(src.route.split('/')[2]);
+      if (!block) return;
+      const clean = t => t.replace(/\s/g,'');
+      const needle = clean(src.quote);
+      const target = [...block.querySelectorAll('p,li,tr,pre,h3')].find(n => {
+        const t = clean(n.textContent);
+        return t.length >= 9 && (needle.includes(t) || t.includes(needle.slice(0,20)));
+      }) || block;
+      for(let a=target;a;a=a.parentElement) if (a.tagName==='DETAILS') a.open=true;
+      target.scrollIntoView({block:target===block?'start':'center'});
+      target.animate([{backgroundColor:'#ffedba'},{backgroundColor:'transparent'}],{duration:3300});
+    },120);
+  }
+  function node(tag, text) {
+    const n = document.createElement(tag);
+    n.textContent = text;
+    return n;
+  }
+  el('form').onsubmit = async e => {
+    e.preventDefault();
+    const q = input.value.trim();
+    if (!q || el('#send').disabled) return;
+    el('#send').disabled = input.disabled = true;
+    el('#examples').hidden = el('#reset').hidden = el('details').hidden = true;
+    el('#reply').hidden = false;
+    el('#state').textContent = '正在查找原文…';
+    el('#answer').textContent = '正在本机手册中筛选相关段落。';
+    el('#refs').replaceChildren();
+    panel.scrollTop = 0;
+    try {
+      await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+      const result = askBook(q);
+      el('#state').textContent = {hit:'原文节选 · 点击出处阅读全文',miss:'依据不足',skip:'提示'}[result.state];
+      let excerpt = result.answer;
+      if (result.state==='hit' && excerpt.length>170 && !/[。？！.!?]$/.test(excerpt)) {
+        const end=excerpt.lastIndexOf('。');
+        excerpt=(end>=70 ? excerpt.slice(0,end+1) : excerpt)+'…';
+      }
+      el('#answer').textContent = excerpt;
+      for (const src of result.sources) {
+        const a = node('a','');
+        a.className='source';
+        a.href='#'+src.route;
+        a.append(node('small',src.label),node('b',src.title));
+        a.onclick = ev => {ev.preventDefault();readSource(src)};
+        el('#refs').append(a);
+      }
+      el('.trace').replaceChildren(...result.trace.map(t=>node('li',t)));
+      el('details').hidden = false;
+    } catch (err) {
+      el('#state').textContent = '暂时无法查询';
+      el('#answer').textContent = '手册索引读取失败，请刷新后重试。也可以用顶部的“搜索手册”查找原词。';
+      console.error(err);
+    } finally {
+      el('#send').disabled = input.disabled = el('#reset').hidden = false;
+    }
+  };
+  input.onkeydown = e => {
+    if(e.key==='Enter' && !e.shiftKey && !e.isComposing){e.preventDefault();el('form').requestSubmit()}
+  };
+  root.querySelectorAll('.example').forEach(btn=>btn.onclick=()=>{
+    input.value=btn.textContent;
+    el('form').requestSubmit();
+  });
+});
+</script>
 </body></html>
