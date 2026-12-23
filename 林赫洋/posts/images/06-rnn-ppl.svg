@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 720" width="1240" height="720" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="720" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">RNN 语言模型：没有窗口，但有困惑度这道尺子</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">左边是它怎么算，右边是它在同一份语料上到底强多少</text>
+<rect x="60" y="132" width="630" height="400" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="84" y="168" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0D9488">RNN 按时间步展开</text>
+<text x="195" y="196" font-family="'Cascadia Mono','Consolas',monospace" font-size="12" font-weight="700" fill="#94A3B8" text-anchor="middle">t-1</text>
+<rect x="150" y="206" width="90" height="44" rx="10" fill="#E6FFFB" stroke="#0D9488" stroke-width="1.6"/>
+<text x="195" y="234" font-family="'Cascadia Mono','Consolas',monospace" font-size="13.5" font-weight="700" fill="#0D9488" text-anchor="middle">h(t-1)</text>
+<rect x="150" y="320" width="90" height="44" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.4"/>
+<text x="195" y="348" font-family="'Cascadia Mono','Consolas',monospace" font-size="13.5" font-weight="600" fill="#475569" text-anchor="middle">x(t-1)</text>
+<line x1="195" y1="316" x2="195" y2="254" stroke="#94A3B8" stroke-width="1.4" marker-end="url(#ah)"/>
+<text x="375" y="196" font-family="'Cascadia Mono','Consolas',monospace" font-size="12" font-weight="700" fill="#94A3B8" text-anchor="middle">t</text>
+<rect x="330" y="206" width="90" height="44" rx="10" fill="#E6FFFB" stroke="#0D9488" stroke-width="1.6"/>
+<text x="375" y="234" font-family="'Cascadia Mono','Consolas',monospace" font-size="13.5" font-weight="700" fill="#0D9488" text-anchor="middle">h(t)</text>
+<rect x="330" y="320" width="90" height="44" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.4"/>
+<text x="375" y="348" font-family="'Cascadia Mono','Consolas',monospace" font-size="13.5" font-weight="600" fill="#475569" text-anchor="middle">x(t)</text>
+<line x1="375" y1="316" x2="375" y2="254" stroke="#94A3B8" stroke-width="1.4" marker-end="url(#ah)"/>
+<text x="555" y="196" font-family="'Cascadia Mono','Consolas',monospace" font-size="12" font-weight="700" fill="#94A3B8" text-anchor="middle">t+1</text>
+<rect x="510" y="206" width="90" height="44" rx="10" fill="#E6FFFB" stroke="#0D9488" stroke-width="1.6"/>
+<text x="555" y="234" font-family="'Cascadia Mono','Consolas',monospace" font-size="13.5" font-weight="700" fill="#0D9488" text-anchor="middle">h(t+1)</text>
+<rect x="510" y="320" width="90" height="44" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.4"/>
+<text x="555" y="348" font-family="'Cascadia Mono','Consolas',monospace" font-size="13.5" font-weight="600" fill="#475569" text-anchor="middle">x(t+1)</text>
+<line x1="555" y1="316" x2="555" y2="254" stroke="#94A3B8" stroke-width="1.4" marker-end="url(#ah)"/>
+<line x1="242" y1="228" x2="326" y2="228" stroke="#0D9488" stroke-width="1.8" marker-end="url(#ah)"/>
+<line x1="422" y1="228" x2="506" y2="228" stroke="#0D9488" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="96" y="228" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#0D9488">h</text>
+<text x="96" y="248" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="400" fill="#94A3B8">传递</text>
+<rect x="84" y="392" width="580" height="54" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.2"/>
+<text x="104" y="426" font-family="'Cascadia Mono','Consolas',monospace" font-size="13.5" font-weight="700" fill="#0D9488">h(t) = tanh(Wx · x(t) + Wh · h(t-1) + b)</text>
+<text y="476" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569"><tspan x="84" dy="0">· 无固定窗口：理论上看得到任意长的历史</tspan><tspan x="84" dy="19.8">· 参数共享：同一个 Wh 处理所有时刻</tspan><tspan x="84" dy="19.8">· 词向量打底：近义词照样共享统计</tspan></text>
+<text x="84" y="512" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="10" font-weight="400" fill="#0F172A"></text>
+<rect x="710" y="132" width="470" height="400" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="734" y="168" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#7C3AED">同一份语料上的实测困惑度</text>
+<text x="734" y="192" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="400" fill="#94A3B8">600 万字中文语料 · 字符级</text>
+<text x="734" y="249" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#E11D48">3-gram</text>
+<rect x="850" y="226" width="190.0" height="34" rx="8" fill="#E11D48" stroke="#E11D48" stroke-width="0"/>
+<text x="1052.0" y="249" font-family="'Cascadia Mono','Consolas',monospace" font-size="15" font-weight="800" fill="#E11D48">247</text>
+<text x="734" y="315" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#2563EB">RNN</text>
+<rect x="850" y="292" width="31.53846153846154" height="34" rx="8" fill="#2563EB" stroke="#2563EB" stroke-width="0"/>
+<text x="893.5384615384615" y="315" font-family="'Cascadia Mono','Consolas',monospace" font-size="15" font-weight="800" fill="#2563EB">41</text>
+<text x="734" y="381" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#0D9488">LSTM</text>
+<rect x="850" y="358" width="29.461538461538456" height="34" rx="8" fill="#0D9488" stroke="#0D9488" stroke-width="0"/>
+<text x="891.4615384615385" y="381" font-family="'Cascadia Mono','Consolas',monospace" font-size="15" font-weight="800" fill="#0D9488">38.3</text>
+<text x="734" y="424" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="400" fill="#475569">上下文：3-gram 只看前 2 个字，RNN/LSTM 看整个上文</text>
+<rect x="734" y="452" width="422" height="46" rx="8" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="752" y="482" font-family="'Cascadia Mono','Consolas',monospace" font-size="12.5" font-weight="700" fill="#7C3AED">PPL = exp( −(1/N) Σ log P(wi | ctx) )</text>
+<text x="734" y="520" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="400" fill="#475569">读法：PPL = 10 ≈ 模型平均在 10 个候选词里猜对一个</text>
+<text x="60" y="588" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">注意 3-gram 那一栏：理论上是更强的基础，实测反而最差 —— 因为平滑之后它就是靠「加 1」在硬撑。</text>
+<text x="60" y="618" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="400" fill="#475569">这条反常数据本身就是 N-gram 的墓志铭：不是没调好，是表示方式到顶了。</text>
+<text x="60" y="668" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">三类模型对比：上下文窗口 固定N→较长、参数 大→小、语义泛化 ✗→✓、并行训练 ✓→✗、长距离依赖 ✗→较强。</text>
+</svg>

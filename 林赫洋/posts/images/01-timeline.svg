@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 660" width="1240" height="660" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="660" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="660" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">AI 七十年：两次寒冬，两次爆发</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">低谷来自「技术不成熟 + 承诺过度」，回升来自「算力 + 数据 + 算法」同时到位</text>
+<line x1="620" y1="140" x2="620" y2="620" stroke="#E2E8F0" stroke-width="2"/>
+<circle cx="620" cy="168" r="10" fill="#0D9488"/>
+<circle cx="620" cy="168" r="4" fill="#FFFFFF"/>
+<rect x="60" y="142" width="480" height="52" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<line x1="540" y1="168" x2="610" y2="168" stroke="#0D9488" stroke-width="1.6" stroke-dasharray="3 4"/>
+<text x="88" y="173" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="18" font-weight="800" fill="#0D9488">1950s</text>
+<text x="178" y="173" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#0F172A">AI 诞生</text>
+<text x="338" y="173" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">图灵测试 · 达特茅斯会议</text>
+<circle cx="620" cy="236" r="10" fill="#64748B"/>
+<circle cx="620" cy="236" r="4" fill="#FFFFFF"/>
+<rect x="700" y="210" width="480" height="52" rx="12" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2"/>
+<line x1="630" y1="236" x2="690" y2="236" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="3 4"/>
+<text x="728" y="241" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="18" font-weight="800" fill="#64748B">1970s</text>
+<text x="818" y="241" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#0F172A">第一次寒冬</text>
+<text x="948" y="241" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">算力与数据不足，期望落空</text>
+<circle cx="620" cy="304" r="10" fill="#F59E0B"/>
+<circle cx="620" cy="304" r="4" fill="#FFFFFF"/>
+<rect x="60" y="278" width="480" height="52" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<line x1="540" y1="304" x2="610" y2="304" stroke="#F59E0B" stroke-width="1.6" stroke-dasharray="3 4"/>
+<text x="88" y="309" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="18" font-weight="800" fill="#F59E0B">1980s</text>
+<text x="178" y="309" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#0F172A">专家系统</text>
+<text x="338" y="309" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">知识工程，短暂繁荣</text>
+<circle cx="620" cy="372" r="10" fill="#64748B"/>
+<circle cx="620" cy="372" r="4" fill="#FFFFFF"/>
+<rect x="700" y="346" width="480" height="52" rx="12" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2"/>
+<line x1="630" y1="372" x2="690" y2="372" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="3 4"/>
+<text x="728" y="377" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="18" font-weight="800" fill="#64748B">1990s</text>
+<text x="818" y="377" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#0F172A">第二次寒冬</text>
+<text x="948" y="377" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">规则爆炸难维护，行业失信</text>
+<circle cx="620" cy="440" r="10" fill="#0D9488"/>
+<circle cx="620" cy="440" r="4" fill="#FFFFFF"/>
+<rect x="60" y="414" width="480" height="52" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<line x1="540" y1="440" x2="610" y2="440" stroke="#0D9488" stroke-width="1.6" stroke-dasharray="3 4"/>
+<text x="88" y="445" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="18" font-weight="800" fill="#0D9488">2000s</text>
+<text x="178" y="445" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#0F172A">ML 复兴</text>
+<text x="338" y="445" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">SVM / 随机森林，推荐系统上线</text>
+<circle cx="620" cy="508" r="10" fill="#2563EB"/>
+<circle cx="620" cy="508" r="4" fill="#FFFFFF"/>
+<rect x="60" y="482" width="480" height="52" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<line x1="540" y1="508" x2="610" y2="508" stroke="#2563EB" stroke-width="1.6" stroke-dasharray="3 4"/>
+<text x="88" y="513" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="18" font-weight="800" fill="#2563EB">2012</text>
+<text x="178" y="513" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#0F172A">深度学习爆发</text>
+<text x="338" y="513" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">AlexNet，错误率骤降</text>
+<circle cx="620" cy="576" r="10" fill="#7C3AED"/>
+<circle cx="620" cy="576" r="4" fill="#FFFFFF"/>
+<rect x="60" y="550" width="480" height="52" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<line x1="540" y1="576" x2="610" y2="576" stroke="#7C3AED" stroke-width="1.6" stroke-dasharray="3 4"/>
+<text x="88" y="581" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="18" font-weight="800" fill="#7C3AED">2017+</text>
+<text x="178" y="581" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#0F172A">LLM 时代</text>
+<text x="338" y="581" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">GPT / BERT，2022 ChatGPT</text>
+<rect x="60" y="604" width="1120" height="42" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="84" y="631" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#475569">第一次寒冬：算力 / 数据 / 期望都不到位　·　第二次寒冬：手写规则无法泛化，常识写不完</text>
+</svg>

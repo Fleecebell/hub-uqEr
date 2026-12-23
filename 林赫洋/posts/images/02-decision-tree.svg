@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 660" width="1240" height="660" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="660" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">决策树：用问题来分类</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">决策树 = 一系列 if-else 判断；每个节点提问，每条分支回答，叶节点给出结果</text>
+<rect x="510" y="150" width="220" height="72" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+<text x="620" y="178" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="800" fill="#0F172A" text-anchor="middle">天气晴？</text>
+<text x="620" y="202" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#94A3B8" text-anchor="middle">根节点：提出一个问题</text>
+<path d="M 560 222 L 380 292" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M 680 222 L 860 292" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="448" y="250" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#0D9488">是</text>
+<text x="792" y="250" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#E11D48">否</text>
+<rect x="240" y="292" width="280" height="72" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="380" y="320" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="800" fill="#0F172A" text-anchor="middle">湿度高？</text>
+<text x="380" y="344" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#94A3B8" text-anchor="middle">内部节点：继续提问</text>
+<rect x="720" y="292" width="280" height="72" rx="14" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.8"/>
+<text x="860" y="330" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="800" fill="#E11D48" text-anchor="middle">不打球</text>
+<path d="M 320 364 L 220 442" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M 440 364 L 540 442" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="250" y="400" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#0D9488">是</text>
+<text x="508" y="400" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#F59E0B">否</text>
+<rect x="100" y="442" width="220" height="72" rx="14" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.8"/>
+<text x="210" y="480" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="800" fill="#E11D48" text-anchor="middle">不打球</text>
+<rect x="430" y="442" width="220" height="72" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+<text x="540" y="480" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="800" fill="#0D9488" text-anchor="middle">打球</text>
+<text x="380" y="542" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8" text-anchor="middle">叶节点：最终的分类结果</text>
+<rect x="700" y="442" width="480" height="150" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.6"/>
+<text x="728" y="478" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#B45309">优点：直观易懂，可解释性强</text>
+<text x="728" y="506" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="500" fill="#475569">你可以把整棵树画出来给业务方看。</text>
+<text x="728" y="534" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#E11D48">缺点：单棵树容易过拟合</text>
+<text x="728" y="562" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="500" fill="#475569">所以有了随机森林、梯度提升树 —— 把很多棵树集成起来。</text>
+</svg>

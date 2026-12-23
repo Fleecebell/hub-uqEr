@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 620" width="1240" height="620" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="620" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">评估：混淆矩阵与三个指标</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">预测对了多少不重要 —— 要看错在什么地方，以及你更怕哪一种错</text>
+<text x="378.0" y="168" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="800" fill="#0F172A" text-anchor="middle">真实的情况</text>
+<text x="378.0" y="206" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">实际 正类</text>
+<text x="470.0" y="206" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">实际 负类</text>
+<text x="226" y="272" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="end">预测 正类</text>
+<text x="226" y="364" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="end">预测 负类</text>
+<text x="101" y="290" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#94A3B8" text-anchor="middle">模型的预测</text>
+<rect x="332" y="218" width="92" height="92" rx="10" fill="#ECFDF5" stroke="#0D9488" stroke-width="2"/>
+<text x="378.0" y="262" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="19" font-weight="800" fill="#0D9488" text-anchor="middle">TP</text>
+<text x="378.0" y="288" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="middle">真正例</text>
+<rect x="424" y="218" width="92" height="92" rx="10" fill="#FFF1F2" stroke="#E11D48" stroke-width="2"/>
+<text x="470.0" y="262" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="19" font-weight="800" fill="#E11D48" text-anchor="middle">FN</text>
+<text x="470.0" y="288" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="middle">假负例</text>
+<rect x="332" y="310" width="92" height="92" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2"/>
+<text x="378.0" y="354" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="19" font-weight="800" fill="#F59E0B" text-anchor="middle">FP</text>
+<text x="378.0" y="380" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="middle">假正例</text>
+<rect x="424" y="310" width="92" height="92" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+<text x="470.0" y="354" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="19" font-weight="800" fill="#2563EB" text-anchor="middle">TN</text>
+<text x="470.0" y="380" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="middle">真负例</text>
+<text x="240" y="448" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="500" fill="#94A3B8">对角线上是两个「答对」，另外两个格子才是代价所在</text>
+<rect x="640" y="214" width="540" height="100" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="662" y="248" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#2563EB">精确率 Precision</text>
+<text x="1158" y="248" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="14" font-weight="700" fill="#0F172A" text-anchor="end">TP / (TP + FP)</text>
+<text x="662" y="280" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="500" fill="#475569">预测成正的里面，有多少真的是正</text>
+<line x1="662" y1="292" x2="1158" y2="292" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="662" y="308" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">宁可漏报也别误报 → 看精确率</text>
+<rect x="640" y="330" width="540" height="100" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/>
+<text x="662" y="364" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0D9488">召回率 Recall</text>
+<text x="1158" y="364" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="14" font-weight="700" fill="#0F172A" text-anchor="end">TP / (TP + FN)</text>
+<text x="662" y="396" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="500" fill="#475569">真正的正例里面，有多少被抓了出来</text>
+<line x1="662" y1="408" x2="1158" y2="408" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="662" y="424" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">宁可误报也别漏报 → 看召回率</text>
+<rect x="640" y="446" width="540" height="100" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.6"/>
+<text x="662" y="480" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#7C3AED">F1 分数</text>
+<text x="1158" y="480" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="14" font-weight="700" fill="#0F172A" text-anchor="end">2PR / (P + R)</text>
+<text x="662" y="512" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="500" fill="#475569">精确率与召回率的调和平均，用来平衡两边</text>
+<line x1="662" y1="524" x2="1158" y2="524" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="662" y="540" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#94A3B8">两边都要 → 看 F1</text>
+<rect x="60" y="528" width="1120" height="66" rx="12" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.5"/>
+<text x="620" y="556" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#E11D48" text-anchor="middle">只看准确率会被数据不平衡骗 —— 医疗诊断、风控这类场景尤其要看混淆矩阵</text>
+<text x="620" y="580" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="middle">所有分类任务的评估都建立在这张表上，后面 NLP 的文本分类也一样</text>
+</svg>

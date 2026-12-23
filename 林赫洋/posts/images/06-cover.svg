@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" width="1200" height="860" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1200" height="860" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1200" height="860" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<circle cx="1050" cy="120" r="250" fill="#EEF4FF" stroke="#EEF4FF" stroke-width="0"/>
+<circle cx="90" cy="760" r="210" fill="#E7F8F4" stroke="#E7F8F4" stroke-width="0"/>
+<text x="80" y="150" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#2563EB" letter-spacing="0.6">AI 大模型与 Agent 学习记录</text>
+<text x="80" y="245" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="56" font-weight="800" fill="#0F172A">语言模型</text>
+<text x="80" y="320" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="500" fill="#475569">从 N-gram 到 BERT</text>
+<text x="80" y="372" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="500" fill="#475569">一条主线，四代技术</text>
+<line x1="90" y1="500" x2="1034" y2="500" stroke="#E2E8F0" stroke-width="2"/>
+<circle cx="90" cy="500" r="9" fill="#FFFFFF" stroke="#2563EB" stroke-width="3"/>
+<text x="80" y="548" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="800" fill="#0F172A">N-gram</text>
+<text x="80" y="578" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#2563EB" letter-spacing="0.4">1990s</text>
+<text x="80" y="604" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">计数 + 马尔可夫假设</text>
+<circle cx="358" cy="500" r="9" fill="#FFFFFF" stroke="#0D9488" stroke-width="3"/>
+<text x="348" y="548" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="800" fill="#0F172A">RNN / LSTM</text>
+<text x="348" y="578" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#0D9488" letter-spacing="0.4">2000s</text>
+<text x="348" y="604" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">循环隐状态</text>
+<circle cx="626" cy="500" r="9" fill="#FFFFFF" stroke="#7C3AED" stroke-width="3"/>
+<text x="616" y="548" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="800" fill="#0F172A">BERT</text>
+<text x="616" y="578" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#7C3AED" letter-spacing="0.4">2018</text>
+<text x="616" y="604" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">双向预训练</text>
+<circle cx="894" cy="500" r="9" fill="#FFFFFF" stroke="#F59E0B" stroke-width="3"/>
+<text x="884" y="548" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="800" fill="#0F172A">LLM</text>
+<text x="884" y="578" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#F59E0B" letter-spacing="0.4">2022+</text>
+<text x="884" y="604" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">规模与涌现</text>
+<text x="80" y="700" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="500" fill="#94A3B8">概率 · 链式分解 · 平滑 · 词向量 · 困惑度 · 预训练 · 自注意力</text>
+<text x="80" y="762" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="500" fill="#475569">这一课把「模型怎么给一句话打分」讲到底，下节课进大语言模型。</text>
+</svg>

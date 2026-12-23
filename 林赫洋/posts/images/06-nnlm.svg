@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 760" width="1240" height="760" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="760" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">NNLM：把词变成向量，让「猫」和「猫咪」不再是两个符号</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">Bengio 2003：输入嵌入 → 拼接 → 隐层 → softmax 输出下一个词</text>
+<rect x="170" y="600" width="130" height="46" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.4"/>
+<text x="235" y="630" font-family="'Cascadia Mono','Consolas',monospace" font-size="13.5" font-weight="600" fill="#475569" text-anchor="middle">w(t-2)</text>
+<rect x="320" y="600" width="130" height="46" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.4"/>
+<text x="385" y="630" font-family="'Cascadia Mono','Consolas',monospace" font-size="13.5" font-weight="600" fill="#475569" text-anchor="middle">w(t-1)</text>
+<rect x="470" y="600" width="130" height="46" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.4"/>
+<text x="535" y="630" font-family="'Cascadia Mono','Consolas',monospace" font-size="13.5" font-weight="600" fill="#475569" text-anchor="middle">w(t)</text>
+<text x="96" y="630" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#0F172A" text-anchor="middle">输入</text>
+<line x1="380" y1="596" x2="380" y2="556" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="170" y="506" width="130" height="46" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.4"/>
+<text x="235" y="536" font-family="'Cascadia Mono','Consolas',monospace" font-size="13.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">e(t-2)</text>
+<rect x="320" y="506" width="130" height="46" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.4"/>
+<text x="385" y="536" font-family="'Cascadia Mono','Consolas',monospace" font-size="13.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">e(t-1)</text>
+<rect x="470" y="506" width="130" height="46" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.4"/>
+<text x="535" y="536" font-family="'Cascadia Mono','Consolas',monospace" font-size="13.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">e(t)</text>
+<text x="96" y="536" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#2563EB" text-anchor="middle">词向量</text>
+<line x1="380" y1="502" x2="380" y2="462" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="118" y="412" width="524" height="46" rx="10" fill="#F8FAFC" stroke="#2563EB" stroke-width="1.4"/>
+<text x="380" y="442" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">[ e(t-2) ; e(t-1) ; e(t) ]   拼接成一个向量</text>
+<text x="96" y="442" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#0F172A" text-anchor="middle">拼接</text>
+<line x1="380" y1="408" x2="380" y2="368" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="118" y="318" width="524" height="46" rx="10" fill="#FFF7ED" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="380" y="348" font-family="'Cascadia Mono','Consolas',monospace" font-size="14" font-weight="700" fill="#B45309" text-anchor="middle">h = tanh(W · [e1;e2;e3] + b)</text>
+<text x="96" y="348" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#F59E0B" text-anchor="middle">隐层</text>
+<line x1="380" y1="314" x2="380" y2="274" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="118" y="208" width="524" height="62" rx="10" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.4"/>
+<text x="380" y="236" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="700" fill="#7C3AED" text-anchor="middle">softmax 输出整个词表的概率</text>
+<text x="380" y="258" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569" text-anchor="middle">P(w(t+1) | 前三个词)  词表 1 万就是 1 万个分数</text>
+<text x="96" y="240" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#7C3AED" text-anchor="middle">输出</text>
+<rect x="800" y="200" width="380" height="210" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/>
+<text x="824" y="236" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0D9488">词向量空间里发生了什么</text>
+<text x="824" y="272" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#0F172A">猫     → [0.80, 0.20, …]</text>
+<text x="824" y="300" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#0F172A">猫咪   → [0.79, 0.21, …]</text>
+<text x="824" y="336" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#0D9488">余弦相似度 ≈ 0.98</text>
+<text x="824" y="366" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">字符串完全不同，向量几乎重合</text>
+<text x="824" y="392" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#0D9488">→ 统计信息可以共享了</text>
+<rect x="800" y="440" width="380" height="150" rx="14" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="824" y="476" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#0F172A">为什么这一改就有效</text>
+<text y="506" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="824" dy="0">· 参数共享：一个词只有一份向量</tspan><tspan x="824" dy="20.0">· 近义词自动靠近，没见过的组合也能猜</tspan><tspan x="824" dy="20.0">· 参数量从 O(V^N) 掉到 O(V·d)</tspan></text>
+<text x="60" y="706" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="700" fill="#0F172A">这一小步的意义：语言模型第一次有了「相似」这个概念，而不只是频数表。</text>
+</svg>

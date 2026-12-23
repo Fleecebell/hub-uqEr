@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1200" height="540" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1200" height="540" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">AI 成功 = 算力 + 数据 + 算法</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">三大支柱缺一不可；差距经常来自数据和算力这两个不性感的地方</text>
+<rect x="60" y="132" width="340" height="300" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="60" y="132" width="340" height="6" rx="3" fill="#2563EB"/>
+<text x="88" y="194" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="26" font-weight="800" fill="#2563EB">算力</text>
+<text x="178" y="194" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="500" fill="#94A3B8">Compute</text>
+<circle cx="92" cy="233" r="4" fill="#2563EB"/>
+<text x="106" y="238" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#475569">CPU 串行，GPU 并行</text>
+<circle cx="92" cy="267" r="4" fill="#2563EB"/>
+<text x="106" y="272" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#475569">神经网络 = 大量矩阵乘法</text>
+<circle cx="92" cy="301" r="4" fill="#2563EB"/>
+<text x="106" y="306" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#475569">训练 GPT-3：数百张 A100 跑数周</text>
+<circle cx="92" cy="335" r="4" fill="#2563EB"/>
+<text x="106" y="340" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#475569">推理端靠量化压缩降成本</text>
+<line x1="88" y1="384" x2="372" y2="384" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="88" y="414" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="600" fill="#2563EB">GPU · TPU · 昇腾</text>
+<rect x="426" y="132" width="340" height="300" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="426" y="132" width="340" height="6" rx="3" fill="#0D9488"/>
+<text x="454" y="194" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="26" font-weight="800" fill="#0D9488">数据</text>
+<text x="544" y="194" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="500" fill="#94A3B8">Data</text>
+<circle cx="458" cy="233" r="4" fill="#0D9488"/>
+<text x="472" y="238" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#475569">数据是新的石油，但必须精炼</text>
+<circle cx="458" cy="267" r="4" fill="#0D9488"/>
+<text x="472" y="272" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#475569">脏数据会毁掉模型</text>
+<circle cx="458" cy="301" r="4" fill="#0D9488"/>
+<text x="472" y="306" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#475569">标注仍靠人工（RLHF 让人打分）</text>
+<circle cx="458" cy="335" r="4" fill="#0D9488"/>
+<text x="472" y="340" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#475569">数据飞轮：用户越多模型越强</text>
+<line x1="454" y1="384" x2="738" y2="384" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="454" y="414" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="600" fill="#0D9488">ImageNet · Common Crawl</text>
+<rect x="792" y="132" width="340" height="300" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="792" y="132" width="340" height="6" rx="3" fill="#7C3AED"/>
+<text x="820" y="194" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="26" font-weight="800" fill="#7C3AED">算法</text>
+<text x="910" y="194" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="500" fill="#94A3B8">Algorithm</text>
+<circle cx="824" cy="233" r="4" fill="#7C3AED"/>
+<text x="838" y="238" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#475569">模型结构：CNN / RNN / Transformer</text>
+<circle cx="824" cy="267" r="4" fill="#7C3AED"/>
+<text x="838" y="272" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#475569">损失函数：告诉模型该学什么</text>
+<circle cx="824" cy="301" r="4" fill="#7C3AED"/>
+<text x="838" y="306" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#475569">优化器与正则化：Adam / Dropout / BN</text>
+<circle cx="824" cy="335" r="4" fill="#7C3AED"/>
+<text x="838" y="340" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#475569">Scaling Law：模型越大能力越强</text>
+<line x1="820" y1="384" x2="1104" y2="384" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="820" y="414" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="600" fill="#7C3AED">Transformer · LoRA · RLHF</text>
+<text x="60" y="490" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">缺一不可：没有算力跑不动，没有干净数据学不会，没有好算法也白搭</text>
+</svg>

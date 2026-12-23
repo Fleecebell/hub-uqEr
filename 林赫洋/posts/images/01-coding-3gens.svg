@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 580" width="1240" height="580" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="580" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="580" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">AI 编程的三级跳：补全 → 对话 → Agent</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">上下文范围逐代扩大，人的角色逐代后移——真正的分水岭是 Harness</text>
+<rect x="70" y="150" width="320" height="260" rx="14" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.8"/>
+<text x="90" y="186" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="500" fill="#94A3B8">2021–2023</text>
+<text x="90" y="216" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16.5" font-weight="800" fill="#94A3B8">第一代 · 代码补全</text>
+<text x="90" y="242" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="500" fill="#475569">GitHub Copilot</text>
+<text x="90" y="288" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">上下文范围</text>
+<rect x="80" y="300" width="300" height="52" rx="10" fill="#EEF2F7" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="88" y="308" width="140" height="36" rx="8" fill="#94A3B8" opacity="0.85"/>
+<text x="90" y="382" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#0F172A">写主体，AI 猜下一行</text>
+<line x1="392" y1="280" x2="458" y2="280" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="480" y="150" width="320" height="260" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="500" y="186" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="500" fill="#94A3B8">2023–2025</text>
+<text x="500" y="216" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16.5" font-weight="800" fill="#2563EB">第二代 · 对话式编程</text>
+<text x="500" y="242" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="500" fill="#475569">Cursor / Trae</text>
+<text x="500" y="288" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">上下文范围</text>
+<rect x="490" y="300" width="300" height="52" rx="10" fill="#EEF2F7" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="498" y="308" width="210" height="36" rx="8" fill="#2563EB" opacity="0.85"/>
+<text x="500" y="382" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#0F172A">提需求，AI 改多个文件</text>
+<line x1="802" y1="280" x2="868" y2="280" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="890" y="150" width="320" height="260" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8"/>
+<text x="910" y="186" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="500" fill="#94A3B8">2025–2026</text>
+<text x="910" y="216" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16.5" font-weight="800" fill="#7C3AED">第三代 · 自主 Agent</text>
+<text x="910" y="242" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="500" fill="#475569">Claude Code / Codex / dsh</text>
+<text x="910" y="288" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">上下文范围</text>
+<rect x="900" y="300" width="300" height="52" rx="10" fill="#EEF2F7" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="908" y="308" width="280" height="36" rx="8" fill="#7C3AED" opacity="0.85"/>
+<text x="910" y="382" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#0F172A">定目标，AI 自己读码跑测试</text>
+<rect x="70" y="444" width="1100" height="88" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="96" y="480" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#1D4ED8">Agent = 模型（负责推理） + Harness（负责驾驶：工具、权限、上下文、循环）</text>
+<text x="96" y="510" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#475569">分水岭不是「模型更强」，而是两件事：工具执行权（自己读写文件、跑 shell）+ 自主循环（多轮思考-行动-观察）</text>
+</svg>

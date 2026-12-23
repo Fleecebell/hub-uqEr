@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 600" width="1240" height="600" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="600" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">batch：算梯度时，一次问几个人</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">不是「越准越好」，也不是「越快越好」——是在快和稳之间找平衡点</text>
+<rect x="56" y="150" width="372" height="336" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="56" y="150" width="372" height="6" rx="3" fill="#2563EB" stroke="#2563EB" stroke-width="0"/>
+<text x="82" y="200" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="800" fill="#2563EB">SGD</text>
+<text x="82" y="226" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="600" fill="#94A3B8">batch = 1</text>
+<text x="82" y="252" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">快，但单个样本可能指错方向</text>
+<line x1="82" y1="274" x2="402" y2="274" stroke="#E2E8F0" stroke-width="1"/>
+<text x="82" y="304" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">速度</text>
+<text x="402" y="304" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="end">快</text>
+<text x="82" y="346" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">稳定性</text>
+<text x="402" y="346" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="end">差</text>
+<text x="82" y="388" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">显存</text>
+<text x="402" y="388" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="end">小</text>
+<text x="82" y="430" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">跳出局部最优</text>
+<text x="402" y="430" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="end">有机会</text>
+<rect x="456" y="150" width="372" height="336" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="456" y="150" width="372" height="6" rx="3" fill="#0D9488" stroke="#0D9488" stroke-width="0"/>
+<text x="482" y="200" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="800" fill="#0D9488">Mini-batch</text>
+<text x="482" y="226" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="600" fill="#94A3B8">batch = 32 / 64</text>
+<text x="482" y="252" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">取平均，又快又稳 —— 实践中都用这个</text>
+<line x1="482" y1="274" x2="802" y2="274" stroke="#E2E8F0" stroke-width="1"/>
+<text x="482" y="304" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">速度</text>
+<text x="802" y="304" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="end">较快</text>
+<text x="482" y="346" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">稳定性</text>
+<text x="802" y="346" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="end">好</text>
+<text x="482" y="388" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">显存</text>
+<text x="802" y="388" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="end">中</text>
+<text x="482" y="430" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">跳出局部最优</text>
+<text x="802" y="430" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="end">兼顾</text>
+<rect x="856" y="150" width="372" height="336" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="856" y="150" width="372" height="6" rx="3" fill="#7C3AED" stroke="#7C3AED" stroke-width="0"/>
+<text x="882" y="200" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="800" fill="#7C3AED">BGD</text>
+<text x="882" y="226" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="600" fill="#94A3B8">batch = 全部</text>
+<text x="882" y="252" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">方向最准，但每次都要全算一遍</text>
+<line x1="882" y1="274" x2="1202" y2="274" stroke="#E2E8F0" stroke-width="1"/>
+<text x="882" y="304" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">速度</text>
+<text x="1202" y="304" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="end">慢</text>
+<text x="882" y="346" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">稳定性</text>
+<text x="1202" y="346" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="end">最好</text>
+<text x="882" y="388" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">显存</text>
+<text x="1202" y="388" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="end">最大</text>
+<text x="882" y="430" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">跳出局部最优</text>
+<text x="1202" y="430" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="end">容易卡住</text>
+<rect x="56" y="512" width="1128" height="56" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.4"/>
+<text x="80" y="548" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600" fill="#0F766E">最容易误解的一条：batch 大小不决定模型「能不能学好」，只决定「多快、多稳」。默认从 32 起步，再按显存和收敛情况调。</text>
+</svg>

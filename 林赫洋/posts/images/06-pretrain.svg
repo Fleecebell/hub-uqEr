@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 700" width="1240" height="700" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="700" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">预训练 + 微调：把「一个任务训一次」换成「先学语言，再学任务」</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">BERT 的核心不是某个模块，是这套两阶段范式</text>
+<rect x="60" y="168" width="196" height="108" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="78" y="198" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#2563EB">海量无标注语料</text>
+<text y="226" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="500" fill="#475569"><tspan x="78" dy="0">Wikipedia + BookCorpus</tspan><tspan x="78" dy="16.5">几十亿 token</tspan></text>
+<line x1="258" y1="222" x2="276" y2="222" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="280" y="168" width="196" height="108" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+<text x="298" y="198" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#0D9488">预训练</text>
+<text y="226" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="500" fill="#475569"><tspan x="298" dy="0">自监督：MLM + NSP</tspan><tspan x="298" dy="16.5">不需要人工标注</tspan></text>
+<line x1="478" y1="222" x2="496" y2="222" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="500" y="168" width="196" height="108" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8"/>
+<text x="518" y="198" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#7C3AED">通用语言模型</text>
+<text y="226" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="500" fill="#475569"><tspan x="518" dy="0">通用的语法与语义</tspan><tspan x="518" dy="16.5">表示能力</tspan></text>
+<line x1="698" y1="222" x2="716" y2="222" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="720" y="168" width="196" height="108" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.8"/>
+<text x="738" y="198" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#F59E0B">少量标注数据</text>
+<text y="226" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="500" fill="#475569"><tspan x="738" dy="0">每个任务几百到几万条</tspan></text>
+<line x1="918" y1="222" x2="936" y2="222" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="940" y="168" width="196" height="108" rx="14" fill="#FFFFFF" stroke="#DB2777" stroke-width="1.8"/>
+<text x="958" y="198" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#DB2777">微调</text>
+<text y="226" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="500" fill="#475569"><tspan x="958" dy="0">冻结主干 + 轻量任务头</tspan><tspan x="958" dy="16.5">几小时到几天</tspan></text>
+<rect x="60" y="316" width="540" height="62" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.4"/>
+<text x="84" y="344" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#16A34A">预训练阶段：没有标签也能学</text>
+<text x="84" y="366" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">标签从文本自己身上造（挖空 / 判断下一句）</text>
+<rect x="640" y="316" width="540" height="62" rx="10" fill="#FFF7ED" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="664" y="344" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#B45309">微调阶段：标签才开始花人力</text>
+<text x="664" y="366" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">同一份预训练权重，服务所有下游任务</text>
+<text x="60" y="432" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="700" fill="#0F172A">这张图最值得记的是左边三格：它们一次性付清，右边两格才按任务付费。</text>
+<text x="60" y="462" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="400" fill="#475569">这也是为什么「下游任务从零训练」这件事在 2018 年之后就不成立了。</text>
+<text x="60" y="528" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#0F172A">NLP 预训练的四步演进</text>
+<rect x="60" y="548" width="264" height="92" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="78" y="574" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="700" fill="#2563EB" letter-spacing="0.4">2013</text>
+<text x="78" y="600" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0F172A">Word2Vec</text>
+<text x="78" y="624" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="400" fill="#475569">静态词向量</text>
+<line x1="326" y1="594" x2="344" y2="594" stroke="#94A3B8" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="348" y="548" width="264" height="92" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<text x="366" y="574" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="700" fill="#0D9488" letter-spacing="0.4">2018</text>
+<text x="366" y="600" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0F172A">ELMo</text>
+<text x="366" y="624" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="400" fill="#475569">动态词向量 + 双向 LSTM</text>
+<line x1="614" y1="594" x2="632" y2="594" stroke="#94A3B8" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="636" y="548" width="264" height="92" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.4"/>
+<text x="654" y="574" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="700" fill="#7C3AED" letter-spacing="0.4">2018</text>
+<text x="654" y="600" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0F172A">GPT-1</text>
+<text x="654" y="624" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="400" fill="#475569">Transformer 解码器，单向</text>
+<line x1="902" y1="594" x2="920" y2="594" stroke="#94A3B8" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="924" y="548" width="264" height="92" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="942" y="574" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="700" fill="#F59E0B" letter-spacing="0.4">2018</text>
+<text x="942" y="600" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0F172A">BERT</text>
+<text x="942" y="624" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="400" fill="#475569">双向 Transformer 编码器</text>
+</svg>

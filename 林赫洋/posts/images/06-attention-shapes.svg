@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 660" width="1240" height="660" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="660" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">注意力里的矩阵形状：每步在乘什么，形状怎么变</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">以 BERT-base、序列长 128 为例：L=128，d_model=768，d_k=64</text>
+<rect x="60" y="168" width="196" height="150" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="76" y="198" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="800" fill="#2563EB">① 输入 X</text>
+<rect x="76" y="214" width="164" height="52" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="158.0" y="248" font-family="'Cascadia Mono','Consolas',monospace" font-size="15" font-weight="800" fill="#2563EB" text-anchor="middle">128 × 768</text>
+<text y="292" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="500" fill="#475569"><tspan x="76" dy="0">每行一个 token</tspan></text>
+<line x1="260" y1="243" x2="280" y2="243" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="286" y="168" width="196" height="150" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+<text x="302" y="198" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="800" fill="#0D9488">② 乘 W_Q / W_K / W_V</text>
+<rect x="302" y="214" width="164" height="52" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="384.0" y="248" font-family="'Cascadia Mono','Consolas',monospace" font-size="15" font-weight="800" fill="#0D9488" text-anchor="middle">128 × 64 × 3</text>
+<text y="292" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="500" fill="#475569"><tspan x="302" dy="0">Q、K、V 各一份</tspan></text>
+<line x1="486" y1="243" x2="506" y2="243" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="512" y="168" width="196" height="150" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8"/>
+<text x="528" y="198" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="800" fill="#7C3AED">③ Q × Kᵀ</text>
+<rect x="528" y="214" width="164" height="52" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="610.0" y="248" font-family="'Cascadia Mono','Consolas',monospace" font-size="15" font-weight="800" fill="#7C3AED" text-anchor="middle">128 × 128</text>
+<text y="292" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="500" fill="#475569"><tspan x="528" dy="0">每个 token 对每个 token</tspan></text>
+<line x1="712" y1="243" x2="732" y2="243" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="738" y="168" width="196" height="150" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.8"/>
+<text x="754" y="198" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="800" fill="#F59E0B">④ softmax 逐行归一化</text>
+<rect x="754" y="214" width="164" height="52" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="836.0" y="248" font-family="'Cascadia Mono','Consolas',monospace" font-size="15" font-weight="800" fill="#F59E0B" text-anchor="middle">128 × 128</text>
+<text y="292" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="500" fill="#475569"><tspan x="754" dy="0">每行加起来 = 1</tspan></text>
+<line x1="938" y1="243" x2="958" y2="243" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="964" y="168" width="196" height="150" rx="14" fill="#FFFFFF" stroke="#DB2777" stroke-width="1.8"/>
+<text x="980" y="198" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="800" fill="#DB2777">⑤ Weights × V</text>
+<rect x="980" y="214" width="164" height="52" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="1062.0" y="248" font-family="'Cascadia Mono','Consolas',monospace" font-size="15" font-weight="800" fill="#DB2777" text-anchor="middle">128 × 64</text>
+<text y="292" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="500" fill="#475569"><tspan x="980" dy="0">按权重加权汇聚</tspan></text>
+<rect x="60" y="356" width="1120" height="92" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="84" y="388" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">关键一步：Q × Kᵀ 把 L×d_k 变成 L×L —— 这一步之后，序列里任意两个位置都有了一个分数。</text>
+<text x="84" y="418" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">（128×64）×（64×128）= 128×128：中间的 d_k 被消掉，留下的是「两两之间的关系」。</text>
+<rect x="60" y="468" width="540" height="100" rx="10" fill="#FFF7ED" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="84" y="498" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="800" fill="#B45309">为什么要除以 √d_k</text>
+<text x="84" y="524" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">点积的方差随 d_k 线性变大，不缩放会让 softmax 饱和、梯度趋近 0。</text>
+<text x="84" y="548" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">除以 √d_k 把方差拉回 1，训练才稳。</text>
+<rect x="640" y="468" width="540" height="100" rx="10" fill="#EEF4FF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="664" y="498" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="800" fill="#1D4ED8">为什么能一层层堆</text>
+<text x="664" y="524" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">这一层的输入是 L×768，输出（多头拼接后投影）也是 L×768。</text>
+<text x="664" y="548" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">形状不变，才能把同一块结构叠 12 层。</text>
+<text x="60" y="620" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#0F172A">代价也在这张表里：L×L 意味着句长翻倍，注意力的显存与时间变成 4 倍。</text>
+</svg>

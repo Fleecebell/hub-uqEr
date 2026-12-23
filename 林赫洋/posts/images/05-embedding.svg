@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 660" width="1240" height="660" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="660" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">Embedding：一张可训练的查找表</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">one-hot 只有「是哪一位」，Embedding 给出「它长什么样」</text>
+<text x="80" y="158" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0F172A">One-Hot：词表多大，向量就多长</text>
+<text x="136" y="172" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#94A3B8">词</text>
+<text x="169.0" y="172" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="600" fill="#94A3B8">维1</text>
+<text x="223.0" y="172" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="600" fill="#94A3B8">维2</text>
+<text x="277.0" y="172" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="600" fill="#94A3B8">维3</text>
+<text x="331.0" y="172" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="600" fill="#94A3B8">维4</text>
+<text x="96" y="204" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#475569">我</text>
+<rect x="148" y="186" width="48" height="46" rx="6" fill="#EFF6FF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="172.0" y="216" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#2563EB" text-anchor="middle">1</text>
+<rect x="202" y="186" width="48" height="46" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="226.0" y="216" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#CBD5E1" text-anchor="middle">0</text>
+<rect x="256" y="186" width="48" height="46" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="280.0" y="216" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#CBD5E1" text-anchor="middle">0</text>
+<rect x="310" y="186" width="48" height="46" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="334.0" y="216" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#CBD5E1" text-anchor="middle">0</text>
+<text x="96" y="258" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#475569">爱</text>
+<rect x="148" y="240" width="48" height="46" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="172.0" y="270" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#CBD5E1" text-anchor="middle">0</text>
+<rect x="202" y="240" width="48" height="46" rx="6" fill="#EFF6FF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="226.0" y="270" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#2563EB" text-anchor="middle">1</text>
+<rect x="256" y="240" width="48" height="46" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="280.0" y="270" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#CBD5E1" text-anchor="middle">0</text>
+<rect x="310" y="240" width="48" height="46" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="334.0" y="270" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#CBD5E1" text-anchor="middle">0</text>
+<text x="96" y="312" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#475569">学</text>
+<rect x="148" y="294" width="48" height="46" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="172.0" y="324" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#CBD5E1" text-anchor="middle">0</text>
+<rect x="202" y="294" width="48" height="46" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="226.0" y="324" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#CBD5E1" text-anchor="middle">0</text>
+<rect x="256" y="294" width="48" height="46" rx="6" fill="#EFF6FF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="280.0" y="324" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#2563EB" text-anchor="middle">1</text>
+<rect x="310" y="294" width="48" height="46" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="334.0" y="324" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#CBD5E1" text-anchor="middle">0</text>
+<text x="96" y="366" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#475569">习</text>
+<rect x="148" y="348" width="48" height="46" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="172.0" y="378" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#CBD5E1" text-anchor="middle">0</text>
+<rect x="202" y="348" width="48" height="46" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="226.0" y="378" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#CBD5E1" text-anchor="middle">0</text>
+<rect x="256" y="348" width="48" height="46" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="280.0" y="378" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#CBD5E1" text-anchor="middle">0</text>
+<rect x="310" y="348" width="48" height="46" rx="6" fill="#EFF6FF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="334.0" y="378" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#2563EB" text-anchor="middle">1</text>
+<text x="80" y="452" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">示例只有 4 词；中文词表超过 5 万 → 向量又长又稀</text>
+<text x="560" y="158" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0F172A">Embedding：固定维度，稠密实数</text>
+<text x="630" y="172" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="700" fill="#94A3B8" text-anchor="middle">id</text>
+<text x="740.0" y="172" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8" text-anchor="middle">d1</text>
+<text x="836.0" y="172" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8" text-anchor="middle">d2</text>
+<text x="932.0" y="172" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8" text-anchor="middle">d3</text>
+<text x="1028.0" y="172" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8" text-anchor="middle">d4</text>
+<rect x="600" y="180" width="446" height="38" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="630" y="206" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">&lt;PAD&gt;</text>
+<text x="692" y="206" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#94A3B8" text-anchor="middle">0</text>
+<text x="740.0" y="206" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">0.00</text>
+<text x="836.0" y="206" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">0.00</text>
+<text x="932.0" y="206" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">0.00</text>
+<text x="1028.0" y="206" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">0.00</text>
+<rect x="600" y="226" width="446" height="38" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="630" y="252" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">我</text>
+<text x="692" y="252" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#94A3B8" text-anchor="middle">1</text>
+<text x="740.0" y="252" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">0.82</text>
+<text x="836.0" y="252" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">−0.14</text>
+<text x="932.0" y="252" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">0.36</text>
+<text x="1028.0" y="252" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">0.55</text>
+<rect x="600" y="272" width="446" height="38" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.6"/>
+<text x="630" y="298" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">爱</text>
+<text x="692" y="298" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#94A3B8" text-anchor="middle">2</text>
+<text x="740.0" y="298" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#0F172A" text-anchor="middle">0.45</text>
+<text x="836.0" y="298" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#0F172A" text-anchor="middle">0.71</text>
+<text x="932.0" y="298" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#0F172A" text-anchor="middle">−0.22</text>
+<text x="1028.0" y="298" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#0F172A" text-anchor="middle">0.38</text>
+<rect x="600" y="318" width="446" height="38" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="630" y="344" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">学</text>
+<text x="692" y="344" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#94A3B8" text-anchor="middle">3</text>
+<text x="740.0" y="344" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">0.61</text>
+<text x="836.0" y="344" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">0.33</text>
+<text x="932.0" y="344" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">0.58</text>
+<text x="1028.0" y="344" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">−0.11</text>
+<rect x="600" y="364" width="446" height="38" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="630" y="390" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">习</text>
+<text x="692" y="390" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#94A3B8" text-anchor="middle">4</text>
+<text x="740.0" y="390" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">−0.20</text>
+<text x="836.0" y="390" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">0.48</text>
+<text x="932.0" y="390" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">0.19</text>
+<text x="1028.0" y="390" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">0.72</text>
+<text x="600" y="452" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#F59E0B">高亮行 = id 2（「爱」）→ 查表就是取这一整行</text>
+<text x="600" y="490" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#475569">E ∈ R^(V×d)：V = 词表大小，d = 向量维度（通常 64~512）</text>
+<text x="600" y="522" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="600" fill="#2563EB">emb = nn.Embedding(5, 4);  emb(torch.tensor([2])) → (1, 4)</text>
+<text x="600" y="554" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">权重随机初始化、可反向传播；也能加载预训练词向量</text>
+<text x="60" y="622" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="400" fill="#475569">两个占位符：&lt;PAD&gt; 是「这里没有内容」，&lt;UNK&gt; 是「这个字我不认识」——它们的语义完全不同。</text>
+</svg>

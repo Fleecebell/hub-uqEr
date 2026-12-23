@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="640" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">识别一只猫：两条路</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">人工写规则永远写不完；让机器从带答案的例子里自己找规律</text>
+<rect x="60" y="140" width="540" height="400" rx="14" fill="#FFFFFF" stroke="#64748B" stroke-width="1.8"/>
+<rect x="60" y="140" width="540" height="6" rx="3" fill="#64748B"/>
+<text x="88" y="186" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="800" fill="#64748B">方法一：人工写规则</text>
+<text x="88" y="212" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8" letter-spacing="1">传统做法</text>
+<circle cx="94" cy="247" r="3.5" fill="#64748B"/>
+<text x="108" y="252" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="400" fill="#475569">有尖耳朵 + 胡须 + 爪子 → 是猫</text>
+<circle cx="94" cy="279" r="3.5" fill="#64748B"/>
+<text x="108" y="284" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="400" fill="#475569">再加一条：坐着的也是猫</text>
+<circle cx="94" cy="311" r="3.5" fill="#64748B"/>
+<text x="108" y="316" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="400" fill="#475569">再加一条：背对着的也是猫</text>
+<circle cx="94" cy="343" r="3.5" fill="#64748B"/>
+<text x="108" y="348" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="400" fill="#475569">再加一条：只露半张脸的也是猫</text>
+<circle cx="94" cy="375" r="3.5" fill="#64748B"/>
+<text x="108" y="380" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="400" fill="#475569">……永远有下一条</text>
+<line x1="88" y1="440" x2="572" y2="440" stroke="#E2E8F0" stroke-width="1.2"/>
+<text y="472" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="600" fill="#64748B"><tspan x="88" dy="0">规则越写越多，覆盖不了真实世界的千变万化</tspan></text>
+<rect x="640" y="140" width="540" height="400" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<rect x="640" y="140" width="540" height="6" rx="3" fill="#2563EB"/>
+<text x="668" y="186" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="800" fill="#2563EB">方法二：让机器自己学</text>
+<text x="668" y="212" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8" letter-spacing="1">机器学习</text>
+<circle cx="674" cy="247" r="3.5" fill="#2563EB"/>
+<text x="688" y="252" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="400" fill="#475569">给大量「是猫 / 不是猫」的照片</text>
+<circle cx="674" cy="279" r="3.5" fill="#2563EB"/>
+<text x="688" y="284" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="400" fill="#475569">每张照片都标好答案</text>
+<circle cx="674" cy="311" r="3.5" fill="#2563EB"/>
+<text x="688" y="316" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="400" fill="#475569">机器自己从例子里发现规律</text>
+<circle cx="674" cy="343" r="3.5" fill="#2563EB"/>
+<text x="688" y="348" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="400" fill="#475569">没见过的新照片也能判断</text>
+<circle cx="674" cy="375" r="3.5" fill="#2563EB"/>
+<text x="688" y="380" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="400" fill="#475569">不需要人工写规则</text>
+<line x1="668" y1="440" x2="1152" y2="440" stroke="#E2E8F0" stroke-width="1.2"/>
+<text y="472" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="600" fill="#2563EB"><tspan x="668" dy="0">从数据中学习规律 —— 这就是与「写死规则」的根本区别</tspan></text>
+<text x="620" y="592" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle">关键词：从数据中学习规律</text>
+</svg>

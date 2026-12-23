@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1200" height="540" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1200" height="540" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">AI、机器学习、深度学习：三个词的位置</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">AI 是目标，ML 是方法，DL 是当前最好用的那类方法——三者是包含关系，不是并列关系</text>
+<circle cx="350" cy="330" r="170" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+<circle cx="350" cy="330" r="118" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+<circle cx="350" cy="330" r="68" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+<text x="350" y="186" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="22" font-weight="800" fill="#2563EB" text-anchor="middle">AI</text>
+<text x="350" y="236" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="800" fill="#0D9488" text-anchor="middle">ML</text>
+<text x="350" y="284" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="800" fill="#7C3AED" text-anchor="middle">DL</text>
+<text x="350" y="526" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">AI ⊃ ML ⊃ DL：外圈不是「另一种 AI」，而是包含关系</text>
+<rect x="700" y="150" width="440" height="100" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="700" y="150" width="5" height="100" rx="2.5" fill="#2563EB"/>
+<text x="728" y="182" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#2563EB">人工智能 AI</text>
+<text y="206" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569"><tspan x="728" dy="0">凡是让机器表现出智能行为的技术都算在内。</tspan><tspan x="728" dy="19.4">1950 年代就有这个目标，但直到 ML 崛起才开始真正落地。</tspan></text>
+<rect x="700" y="266" width="440" height="100" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="700" y="266" width="5" height="100" rx="2.5" fill="#0D9488"/>
+<text x="728" y="298" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#0D9488">机器学习 ML</text>
+<text y="322" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569"><tspan x="728" dy="0">AI 的主流实现方式：让机器从数据里自动学规律，</tspan><tspan x="728" dy="19.4">不需要人工写死每一条规则。</tspan></text>
+<rect x="700" y="382" width="440" height="100" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="700" y="382" width="5" height="100" rx="2.5" fill="#7C3AED"/>
+<text x="728" y="414" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#7C3AED">深度学习 DL</text>
+<text y="438" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569"><tspan x="728" dy="0">ML 的子集：多层神经网络 + 大数据 + GPU，</tspan><tspan x="728" dy="19.4">效果远超传统方法，是这一轮爆发的直接原因。</tspan></text>
+</svg>

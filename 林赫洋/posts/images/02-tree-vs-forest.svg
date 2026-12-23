@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 620" width="1240" height="620" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="620" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">决策树与随机森林：从一棵树到一片树林</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">单棵树看得懂但容易过拟合；很多棵树投票，结果更稳，代价是不再「一句话解释」</text>
+<rect x="60" y="140" width="540" height="400" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="88" y="180" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#2563EB">决策树 Decision Tree</text>
+<text x="88" y="206" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="500" fill="#475569">每一个节点问一个问题，顺着答案往下走</text>
+<rect x="225.0" y="226" width="150" height="48" rx="10" fill="#F8FAFC" stroke="#2563EB" stroke-width="1.6"/>
+<text x="300" y="255" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#0F172A" text-anchor="middle">面积 &gt; 90㎡？</text>
+<rect x="135.0" y="312" width="130" height="48" rx="10" fill="#F8FAFC" stroke="#475569" stroke-width="1.6"/>
+<text x="200" y="341" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#0F172A" text-anchor="middle">楼层 &gt; 5？</text>
+<rect x="355.0" y="312" width="130" height="48" rx="10" fill="#F8FAFC" stroke="#475569" stroke-width="1.6"/>
+<text x="420" y="341" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#0F172A" text-anchor="middle">房龄 &lt; 10 年？</text>
+<path d="M 268 274 L 220 312" fill="none" stroke="#94A3B8" stroke-width="1.4" marker-end="url(#ah)"/>
+<path d="M 332 274 L 400 312" fill="none" stroke="#94A3B8" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="104" y="410" width="112" height="52" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+<text x="160" y="442" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#0D9488" text-anchor="middle">高价</text>
+<rect x="244" y="410" width="112" height="52" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+<text x="300" y="442" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#2563EB" text-anchor="middle">中价</text>
+<rect x="414" y="410" width="112" height="52" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+<text x="470" y="442" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#7C3AED" text-anchor="middle">低价</text>
+<path d="M 200 372 L 172 410" fill="none" stroke="#94A3B8" stroke-width="1.4" marker-end="url(#ah)"/>
+<path d="M 245 372 L 288 410" fill="none" stroke="#94A3B8" stroke-width="1.4" marker-end="url(#ah)"/>
+<path d="M 375 372 L 322 410" fill="none" stroke="#94A3B8" stroke-width="1.4" marker-end="url(#ah)"/>
+<path d="M 425 372 L 462 410" fill="none" stroke="#94A3B8" stroke-width="1.4" marker-end="url(#ah)"/>
+<circle cx="100" cy="478" r="4" fill="#0D9488"/>
+<text x="116" y="483" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569">优点：可解释，能画给业务看</text>
+<circle cx="100" cy="504" r="4" fill="#E11D48"/>
+<text x="116" y="509" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569">缺点：换一批数据，树可能长得完全不一样</text>
+<rect x="640" y="140" width="540" height="400" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+<text x="668" y="180" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#0D9488">随机森林 Random Forest</text>
+<text x="668" y="206" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="500" fill="#475569">训练很多棵树，每棵只看一部分数据和特征，最后投票</text>
+<rect x="680" y="240" width="72" height="56" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+<text x="716" y="264" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="800" fill="#0D9488" text-anchor="middle">树 1</text>
+<text x="716" y="284" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="500" fill="#94A3B8" text-anchor="middle">预测</text>
+<line x1="716" y1="300" x2="920" y2="350" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="6 5" marker-end="url(#ah)"/>
+<rect x="776" y="240" width="72" height="56" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+<text x="812" y="264" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="800" fill="#0D9488" text-anchor="middle">树 2</text>
+<text x="812" y="284" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="500" fill="#94A3B8" text-anchor="middle">预测</text>
+<line x1="812" y1="300" x2="920" y2="350" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="6 5" marker-end="url(#ah)"/>
+<rect x="872" y="240" width="72" height="56" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+<text x="908" y="264" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="800" fill="#0D9488" text-anchor="middle">树 3</text>
+<text x="908" y="284" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="500" fill="#94A3B8" text-anchor="middle">预测</text>
+<line x1="908" y1="300" x2="920" y2="350" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="6 5" marker-end="url(#ah)"/>
+<rect x="968" y="240" width="72" height="56" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+<text x="1004" y="264" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="800" fill="#0D9488" text-anchor="middle">树 4</text>
+<text x="1004" y="284" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="500" fill="#94A3B8" text-anchor="middle">预测</text>
+<line x1="1004" y1="300" x2="920" y2="350" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="6 5" marker-end="url(#ah)"/>
+<rect x="1064" y="240" width="72" height="56" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+<text x="1100" y="264" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="800" fill="#0D9488" text-anchor="middle">树 5</text>
+<text x="1100" y="284" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="500" fill="#94A3B8" text-anchor="middle">预测</text>
+<line x1="1100" y1="300" x2="920" y2="350" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="6 5" marker-end="url(#ah)"/>
+<rect x="800" y="356" width="240" height="74" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+<text x="920" y="388" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0D9488" text-anchor="middle">投票 / 取平均</text>
+<text x="920" y="412" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569" text-anchor="middle">少数服从多数，误差被抵消</text>
+<circle cx="668" cy="470" r="4" fill="#0D9488"/>
+<text x="684" y="475" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569">在表格数据上，它经常比神经网络更稳、更快</text>
+<circle cx="668" cy="498" r="4" fill="#F59E0B"/>
+<text x="684" y="503" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569">代价：几百棵树叠加，解释性大幅下降</text>
+<rect x="60" y="558" width="1120" height="44" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="620" y="586" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="700" fill="#1D4ED8" text-anchor="middle">一句话：集成学习用「一群弱模型」换掉「一个强模型」，换来的是稳定性</text>
+</svg>

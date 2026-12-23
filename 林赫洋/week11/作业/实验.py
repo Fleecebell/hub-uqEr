@@ -23,7 +23,7 @@ except ImportError as exc:
     raise SystemExit(r"请用 D:\Miniconda3\envs\py312\python.exe 实验.py" + f"\n缺少依赖 {exc.name}")
 
 ROOT = Path(__file__).resolve().parent
-BOOK = ROOT.parents[2] / "AI课程与求职手册.html"
+BOOK = ROOT.parents[1] / "AI课程与求职手册.html"
 MODEL = ROOT.parents[1] / "week09/作业/models/Qwen2.5-0.5B-Instruct"
 SAMPLE = ROOT / "data/手册节选.json"
 CACHE = ROOT / "outputs/手册索引.json"
@@ -316,7 +316,7 @@ def sample_page(rows):
             '<meta name="viewport" content="width=device-width,initial-scale=1"><title>手册节选</title>'
             '<style>body{margin:5% auto;max-width:840px;padding:1em;font:16px/1.8 system-ui;color:#193936}'
             'section{border-top:1px solid #ddd;padding:26px 0}p{white-space:pre-line}</style>'
-            '<body><h1>AI 课程与求职手册 · 节选</h1><p>未发现根目录手册，以下仅含 18 个选段。</p>'
+            '<body><h1>AI 课程与求职手册 · 节选</h1><p>未发现林赫洋目录下的手册，以下仅含 18 个选段。</p>'
             + body + '</body></html>')
 
 

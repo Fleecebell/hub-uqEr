@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 560" width="1240" height="560" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="560" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="560" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">语言模型在做什么：预测下一个 token</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">每一步只做一件事：给定前文，算出下一个位置的概率分布——今天所有大模型的训练目标，本质都是它</text>
+<rect x="80" y="170" width="130" height="62" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="145.0" y="208" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="700" fill="#0F172A" text-anchor="middle">今天</text>
+<rect x="228" y="170" width="130" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="293.0" y="208" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">天气</text>
+<line x1="212" y1="201" x2="224" y2="201" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="376" y="170" width="130" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="441.0" y="208" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">真</text>
+<line x1="360" y1="201" x2="372" y2="201" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="524" y="170" width="130" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="589.0" y="208" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">不</text>
+<line x1="508" y1="201" x2="520" y2="201" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="672" y="170" width="130" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="737.0" y="208" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">错</text>
+<line x1="656" y1="201" x2="668" y2="201" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="820" y="170" width="130" height="62" rx="12" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+<text x="885.0" y="209" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="22" font-weight="800" fill="#7C3AED" text-anchor="middle">？</text>
+<text x="80" y="292" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#0F172A">第 1 步：根据已有的 token 预测下一个位置的概率分布</text>
+<text x="80" y="340" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600" fill="#475569">今天</text>
+<rect x="150" y="324" width="560" height="18" rx="9" fill="#EEF2F7"/>
+<rect x="150" y="324" width="515" height="18" rx="9" fill="#7C3AED"/>
+<text x="726" y="338" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#7C3AED">92%</text>
+<text x="80" y="376" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600" fill="#475569">明天</text>
+<rect x="150" y="360" width="560" height="18" rx="9" fill="#EEF2F7"/>
+<rect x="150" y="360" width="28" height="18" rx="9" fill="#C4B5FD"/>
+<text x="726" y="374" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#475569">5%</text>
+<text x="80" y="412" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600" fill="#475569">昨</text>
+<rect x="150" y="396" width="560" height="18" rx="9" fill="#EEF2F7"/>
+<rect x="150" y="396" width="16" height="18" rx="9" fill="#C4B5FD"/>
+<text x="726" y="410" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#475569">3%</text>
+<rect x="880" y="300" width="300" height="212" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="904" y="340" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#0F172A">两件前置技术</text>
+<text y="374" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569"><tspan x="904" dy="0">Tokenizer / BPE</tspan><tspan x="904" dy="20.0">把文本切成子词，决定成本与中文效率</tspan><tspan x="904" dy="20.0"></tspan><tspan x="904" dy="20.0">预训练 + 微调</tspan><tspan x="904" dy="20.0">先在通用语料上学语言，再对齐具体任务</tspan></text>
+<text x="80" y="502" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="600" fill="#0F172A">「一个模型干很多事」第一次变得可行，靠的就是这两件事</text>
+<text x="80" y="530" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#94A3B8">注：图中概率为示意值，仅用于说明生成过程。</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 780" width="1240" height="780" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="780" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">语言模型六十年：每一代都在补上一代的短板</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">稀疏 → 长距离 → 并行 → 迁移 → 规模，问题换了五次，主线一直没变</text>
+<line x1="620" y1="138" x2="620" y2="638" stroke="#E2E8F0" stroke-width="2"/>
+<circle cx="620" cy="178" r="9" fill="#FFFFFF" stroke="#2563EB" stroke-width="3"/>
+<line x1="470" y1="178" x2="610" y2="178" stroke="#2563EB" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="96" y="140" width="374" height="76" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="116" y="166" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#2563EB">1990s  N-gram</text>
+<text x="116" y="188" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">计数统计，只看前 N-1 个词</text>
+<text x="116" y="210" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8">解决：可算。问题：稀疏</text>
+<circle cx="620" cy="262" r="9" fill="#FFFFFF" stroke="#0D9488" stroke-width="3"/>
+<line x1="630" y1="262" x2="770" y2="262" stroke="#0D9488" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="770" y="224" width="374" height="76" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/>
+<text x="790" y="250" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0D9488">2003  NNLM</text>
+<text x="790" y="272" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">Bengio：词向量 + 前馈网络</text>
+<text x="790" y="294" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8">解决：语义泛化。问题：窗口仍固定</text>
+<circle cx="620" cy="346" r="9" fill="#FFFFFF" stroke="#7C3AED" stroke-width="3"/>
+<line x1="470" y1="346" x2="610" y2="346" stroke="#7C3AED" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="96" y="308" width="374" height="76" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.6"/>
+<text x="116" y="334" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#7C3AED">2000s  RNN / LSTM</text>
+<text x="116" y="356" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">循环隐状态，理论上无限上下文</text>
+<text x="116" y="378" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8">解决：长距离。问题：不能并行</text>
+<circle cx="620" cy="430" r="9" fill="#FFFFFF" stroke="#DB2777" stroke-width="3"/>
+<line x1="630" y1="430" x2="770" y2="430" stroke="#DB2777" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="770" y="392" width="374" height="76" rx="14" fill="#FFFFFF" stroke="#DB2777" stroke-width="1.6"/>
+<text x="790" y="418" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#DB2777">2013  Word2Vec</text>
+<text x="790" y="440" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">静态词向量，分布式表示</text>
+<text x="790" y="462" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8">解决：语义相似。问题：一词一向量</text>
+<circle cx="620" cy="514" r="9" fill="#FFFFFF" stroke="#F59E0B" stroke-width="3"/>
+<line x1="470" y1="514" x2="610" y2="514" stroke="#F59E0B" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="96" y="476" width="374" height="76" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.6"/>
+<text x="116" y="502" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#F59E0B">2018  BERT / GPT</text>
+<text x="116" y="524" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">Transformer 预训练 + 微调</text>
+<text x="116" y="546" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8">解决：并行 + 迁移。问题：规模</text>
+<circle cx="620" cy="598" r="9" fill="#FFFFFF" stroke="#16A34A" stroke-width="3"/>
+<line x1="630" y1="598" x2="770" y2="598" stroke="#16A34A" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="770" y="560" width="374" height="76" rx="14" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.6"/>
+<text x="790" y="586" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#16A34A">2022+  LLM</text>
+<text x="790" y="608" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">百亿千亿参数，Decoder-only</text>
+<text x="790" y="630" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8">解决：通用能力。问题：算力与对齐</text>
+<text x="60" y="712" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="700" fill="#0F172A">四代技术的分界，不在参数量，而在「上下文怎么进模型」：</text>
+<text x="60" y="740" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="400" fill="#475569">数窗口 → 循环状态 → 注意力。真正把这条路打通的是 2017 年的 Transformer。</text>
+</svg>

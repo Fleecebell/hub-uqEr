@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="640" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">为什么这一题不能只写规则</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">规则只知道「这个字属于哪个书写系统」，同一个书写系统里的语言它分不开</text>
+<text x="280" y="194" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="end">纯规则：数 Unicode 区段字符数</text>
+<rect x="300" y="160" width="760" height="46" rx="8" fill="#F1F5F9" stroke="#F1F5F9" stroke-width="0"/>
+<rect x="300" y="160" width="558.6" height="46" rx="8" fill="#E11D48" opacity="0.85"/>
+<text x="874.6" y="193" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="800" fill="#E11D48">73.5%</text>
+<text x="280" y="290" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="end">课堂模型</text>
+<rect x="300" y="256" width="760" height="46" rx="8" fill="#F1F5F9" stroke="#F1F5F9" stroke-width="0"/>
+<rect x="300" y="256" width="726.6" height="46" rx="8" fill="#2563EB" opacity="0.85"/>
+<text x="1042.56" y="289" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="800" fill="#2563EB">95.6%</text>
+<rect x="60" y="386" width="520" height="156" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="84" y="418" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#0F172A">规则在测试集上的逐语种成绩</text>
+<text x="84" y="448" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="700" fill="#94A3B8">zh</text>
+<text x="128" y="448" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13.5" font-weight="800" fill="#475569">1.000</text>
+<text x="252" y="448" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="700" fill="#94A3B8">en</text>
+<text x="296" y="448" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13.5" font-weight="800" fill="#475569">1.000</text>
+<text x="420" y="448" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="700" fill="#94A3B8">ja</text>
+<text x="464" y="448" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13.5" font-weight="800" fill="#F59E0B">0.887</text>
+<text x="84" y="488" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="700" fill="#94A3B8">es</text>
+<text x="128" y="488" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13.5" font-weight="800" fill="#E11D48">0.000</text>
+<text x="252" y="488" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" font-weight="700" fill="#94A3B8">pt</text>
+<text x="296" y="488" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13.5" font-weight="800" fill="#E11D48">0.000</text>
+<text x="84" y="528" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="400" fill="#94A3B8">西班牙语、葡萄牙语直接 0 分：拉丁字母一多，规则一律判成英语。</text>
+<rect x="620" y="386" width="560" height="156" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="644" y="418" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#1D4ED8">17 条中英混排句：模型 14 条对，规则 7 条对</text>
+<text x="644" y="450" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="400" fill="#475569">「这个 pull request 麻烦你明天 review 一下」 → 模型 zh，规则 en</text>
+<text x="644" y="474" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="400" fill="#475569">「这家 coffee 店的 wifi 密码是多少」 → 模型 zh，规则 en</text>
+<text x="644" y="506" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="700" fill="#475569">模型也不是万能的，这 3 条它也判错：</text>
+<text x="644" y="530" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="400" fill="#94A3B8">刚 deploy 完… / 把 config 里的 learning rate 调一下… / 先 git commit 再 push…</text>
+<text x="60" y="594" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#475569">这一课的重点不是「神经网络比规则强」，而是：规则的错是结构性的（它看不见词法），模型的错是分布性的（它没见过的词）。</text>
+</svg>

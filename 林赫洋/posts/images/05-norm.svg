@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 700" width="1240" height="700" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="700" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">归一化：BatchNorm 按列，LayerNorm 按行</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">同一个矩阵，统计方向不同——这就是两者唯一的区别</text>
+<rect x="108" y="194" width="62" height="198" rx="6" fill="#2563EB" opacity="0.22"/>
+<rect x="170" y="194" width="62" height="198" rx="6" fill="#2563EB" opacity="0.22"/>
+<rect x="232" y="194" width="62" height="198" rx="6" fill="#2563EB" opacity="0.22"/>
+<rect x="294" y="194" width="62" height="198" rx="6" fill="#2563EB" opacity="0.22"/>
+<rect x="110" y="200" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="172" y="200" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="234" y="200" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="296" y="200" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="110" y="240" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="172" y="240" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="234" y="240" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="296" y="240" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="110" y="280" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="172" y="280" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="234" y="280" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="296" y="280" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="110" y="320" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="172" y="320" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="234" y="320" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="296" y="320" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="110" y="360" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="172" y="360" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="234" y="360" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="296" y="360" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="110" y="200" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="139.0" y="224" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.0</text>
+<rect x="172" y="200" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="201.0" y="224" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.3</text>
+<rect x="234" y="200" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="263.0" y="224" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.6</text>
+<rect x="296" y="200" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="325.0" y="224" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.0</text>
+<rect x="110" y="240" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="139.0" y="264" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.7</text>
+<rect x="172" y="240" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="201.0" y="264" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.1</text>
+<rect x="234" y="240" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="263.0" y="264" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.4</text>
+<rect x="296" y="240" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="325.0" y="264" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.7</text>
+<rect x="110" y="280" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="139.0" y="304" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.5</text>
+<rect x="172" y="280" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="201.0" y="304" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.8</text>
+<rect x="234" y="280" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="263.0" y="304" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.2</text>
+<rect x="296" y="280" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="325.0" y="304" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.5</text>
+<rect x="110" y="320" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="139.0" y="344" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.3</text>
+<rect x="172" y="320" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="201.0" y="344" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.6</text>
+<rect x="234" y="320" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="263.0" y="344" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.0</text>
+<rect x="296" y="320" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="325.0" y="344" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.3</text>
+<rect x="110" y="360" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="139.0" y="384" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.1</text>
+<rect x="172" y="360" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="201.0" y="384" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.4</text>
+<rect x="234" y="360" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="263.0" y="384" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.7</text>
+<rect x="296" y="360" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="325.0" y="384" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.1</text>
+<text x="232.0" y="426" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8" text-anchor="middle">5 个样本 × 4 个特征</text>
+<text x="382" y="260" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#2563EB">BatchNorm</text>
+<text x="382" y="286" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">沿列：同一特征、</text>
+<text x="382" y="308" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">跨样本算均值方差</text>
+<text x="382" y="334" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#2563EB">nn.BatchNorm1d(128)</text>
+<rect x="698" y="198" width="246" height="40" rx="6" fill="#0D9488" opacity="0.22"/>
+<rect x="698" y="238" width="246" height="40" rx="6" fill="#0D9488" opacity="0.22"/>
+<rect x="698" y="278" width="246" height="40" rx="6" fill="#0D9488" opacity="0.22"/>
+<rect x="698" y="318" width="246" height="40" rx="6" fill="#0D9488" opacity="0.22"/>
+<rect x="698" y="358" width="246" height="40" rx="6" fill="#0D9488" opacity="0.22"/>
+<rect x="700" y="200" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="762" y="200" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="824" y="200" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="886" y="200" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="700" y="240" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="762" y="240" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="824" y="240" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="886" y="240" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="700" y="280" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="762" y="280" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="824" y="280" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="886" y="280" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="700" y="320" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="762" y="320" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="824" y="320" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="886" y="320" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="700" y="360" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="762" y="360" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="824" y="360" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="886" y="360" width="58" height="36" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="700" y="200" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="729.0" y="224" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.0</text>
+<rect x="762" y="200" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="791.0" y="224" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.2</text>
+<rect x="824" y="200" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="853.0" y="224" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.4</text>
+<rect x="886" y="200" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="915.0" y="224" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.6</text>
+<rect x="700" y="240" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="729.0" y="264" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.5</text>
+<rect x="762" y="240" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="791.0" y="264" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.7</text>
+<rect x="824" y="240" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="853.0" y="264" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.0</text>
+<rect x="886" y="240" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="915.0" y="264" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.2</text>
+<rect x="700" y="280" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="729.0" y="304" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.1</text>
+<rect x="762" y="280" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="791.0" y="304" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.3</text>
+<rect x="824" y="280" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="853.0" y="304" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.5</text>
+<rect x="886" y="280" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="915.0" y="304" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.7</text>
+<rect x="700" y="320" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="729.0" y="344" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.6</text>
+<rect x="762" y="320" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="791.0" y="344" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.8</text>
+<rect x="824" y="320" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="853.0" y="344" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.1</text>
+<rect x="886" y="320" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="915.0" y="344" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.3</text>
+<rect x="700" y="360" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="729.0" y="384" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.2</text>
+<rect x="762" y="360" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="791.0" y="384" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.4</text>
+<rect x="824" y="360" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="853.0" y="384" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.6</text>
+<rect x="886" y="360" width="58" height="36" rx="5" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+<text x="915.0" y="384" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">0.8</text>
+<text x="822.0" y="426" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8" text-anchor="middle">5 个样本 × 4 个特征</text>
+<text x="972" y="260" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0D9488">LayerNorm</text>
+<text x="972" y="286" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">沿行：同一样本、</text>
+<text x="972" y="308" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#475569">跨特征算均值方差</text>
+<text x="972" y="334" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="11" font-weight="600" fill="#0D9488">nn.LayerNorm(64)</text>
+<rect x="60" y="500" width="1128" height="96" rx="12" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.2"/>
+<text x="84" y="532" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="800" fill="#E11D48">内部协变量偏移：每次更新参数，各层输入的分布都在漂移</text>
+<text x="84" y="560" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">后一层不得不持续适应新分布 → 训练不稳、只能用小学习率。归一化把每层输入拉回均值 0 方差 1，</text>
+<text x="84" y="584" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">收敛更快，也允许更大的学习率。</text>
+<text x="60" y="638" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#475569">为什么 NLP 用 LayerNorm：变长序列里 batch 维度的统计意义很弱，batch 小的时候 BN 的均值方差本身就在抖；</text>
+<text x="60" y="666" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#475569">LayerNorm 只依赖单个样本自己，训练和推理行为一致——Transformer / BERT 用的都是它。</text>
+</svg>

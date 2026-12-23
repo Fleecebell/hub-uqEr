@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 620" width="1240" height="620" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="620" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">学习率：同一条路，步子不同，命运完全不同</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">在 y = w² 上真跑一遍梯度下降，横轴是更新步数，纵轴是 loss（对数刻度）</text>
+<rect x="56" y="150" width="372" height="330" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="80" y="188" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#F59E0B">步长太小</text>
+<text x="80" y="210" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="600" fill="#94A3B8">lr = 0.01</text>
+<line x1="86" y1="412" x2="404" y2="412" stroke="#E2E8F0" stroke-width="1.2"/>
+<line x1="86" y1="240" x2="86" y2="412" stroke="#E2E8F0" stroke-width="1.2"/>
+<path d="M 86.0,305.6 L 107.2,306.0 L 128.4,306.4 L 149.6,306.8 L 170.8,307.3 L 192.0,307.7 L 213.2,308.1 L 234.4,308.5 L 255.6,308.9 L 276.8,309.4 L 298.0,309.8 L 319.2,310.2 L 340.4,310.6 L 361.6,311.1 L 382.8,311.5 L 404.0,311.9" fill="none" stroke="#F59E0B" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="86" y1="328.6268656716418" x2="404" y2="328.6268656716418" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="80" y="244" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8" text-anchor="end">loss</text>
+<text x="404" y="321.6268656716418" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8" text-anchor="end">loss = 1</text>
+<text x="404" y="430" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="600" fill="#94A3B8" text-anchor="end">更新步数 →</text>
+<text x="80" y="452" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">loss 降得磨叽，挪了半天还在原地</text>
+<rect x="456" y="150" width="372" height="330" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="480" y="188" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#16A34A">步长合适</text>
+<text x="480" y="210" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="600" fill="#94A3B8">lr = 0.26</text>
+<line x1="486" y1="412" x2="804" y2="412" stroke="#E2E8F0" stroke-width="1.2"/>
+<line x1="486" y1="240" x2="486" y2="412" stroke="#E2E8F0" stroke-width="1.2"/>
+<path d="M 486.0,305.6 L 507.2,321.0 L 528.4,336.4 L 549.6,351.8 L 570.8,367.2 L 592.0,382.6 L 613.2,398.0 L 634.4,406.0 L 655.6,406.0 L 676.8,406.0 L 698.0,406.0 L 719.2,406.0 L 740.4,406.0 L 761.6,406.0 L 782.8,406.0 L 804.0,406.0" fill="none" stroke="#16A34A" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="486" y1="328.6268656716418" x2="804" y2="328.6268656716418" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="480" y="244" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8" text-anchor="end">loss</text>
+<text x="804" y="321.6268656716418" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8" text-anchor="end">loss = 1</text>
+<text x="804" y="430" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="600" fill="#94A3B8" text-anchor="end">更新步数 →</text>
+<text x="480" y="452" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">每一步都踏在坡上，很快到谷底</text>
+<rect x="856" y="150" width="372" height="330" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="880" y="188" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#E11D48">步长太大</text>
+<text x="880" y="210" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12.5" font-weight="600" fill="#94A3B8">lr = 1.05</text>
+<line x1="886" y1="412" x2="1204" y2="412" stroke="#E2E8F0" stroke-width="1.2"/>
+<line x1="886" y1="240" x2="886" y2="412" stroke="#E2E8F0" stroke-width="1.2"/>
+<path d="M 886.0,305.6 L 907.2,303.6 L 928.4,301.6 L 949.6,299.5 L 970.8,297.5 L 992.0,295.5 L 1013.2,293.5 L 1034.4,291.5 L 1055.6,289.5 L 1076.8,287.5 L 1098.0,285.5 L 1119.2,283.5 L 1140.4,281.5 L 1161.6,279.5 L 1182.8,277.5 L 1204.0,275.5" fill="none" stroke="#E11D48" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="886" y1="328.6268656716418" x2="1204" y2="328.6268656716418" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="880" y="244" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8" text-anchor="end">loss</text>
+<text x="1204" y="321.6268656716418" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8" text-anchor="end">loss = 1</text>
+<text x="1204" y="430" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="600" fill="#94A3B8" text-anchor="end">更新步数 →</text>
+<text x="880" y="452" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">一步跨过谷底冲到对面，越冲越高</text>
+<text x="56" y="528" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="600" fill="#0F172A">起步值从 0.01 ~ 0.1 开始试。看曲线的判据只有三条：不降就调大，震荡就调小，平稳下滑就它了。</text>
+<text x="56" y="558" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="400" fill="#94A3B8">同一个模型同一个 lr，数据范围从 [-1,1] 换成 [-3,3] 就可能从「能跑」变成「发散」——山变陡了，步长要跟着调小。</text>
+</svg>

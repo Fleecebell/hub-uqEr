@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 800" width="1240" height="800" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="800" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">算一遍：P(「I love NLP」) 到底等于多少</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">语料只有三句话，bigram 计数表就是全部家当</text>
+<rect x="60" y="132" width="330" height="150" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="84" y="166" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#2563EB">语料库</text>
+<text x="84" y="198" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#0F172A">"I love NLP"</text>
+<text x="84" y="224" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#0F172A">"I love deep learning"</text>
+<text x="84" y="250" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#0F172A">"NLP is fun"</text>
+<text x="420" y="134" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#0D9488">bigram 计数表</text>
+<rect x="420" y="150" width="380" height="32" rx="14" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+<text x="442" y="171" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#475569">前词</text>
+<text x="564" y="171" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#475569">后词</text>
+<text x="686" y="171" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#475569">次数</text>
+<rect x="420" y="182" width="380" height="34" rx="0" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="442" y="204" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#0F172A">I</text>
+<text x="564" y="204" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#0F172A">love</text>
+<text x="686" y="204" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#0D9488">2</text>
+<rect x="420" y="216" width="380" height="34" rx="0" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="442" y="238" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#0F172A">love</text>
+<text x="564" y="238" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#0F172A">NLP</text>
+<text x="686" y="238" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#0D9488">1</text>
+<rect x="420" y="250" width="380" height="34" rx="0" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="442" y="272" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#0F172A">love</text>
+<text x="564" y="272" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#0F172A">deep</text>
+<text x="686" y="272" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#0D9488">1</text>
+<rect x="420" y="284" width="380" height="34" rx="0" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="442" y="306" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#0F172A">NLP</text>
+<text x="564" y="306" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#0F172A">is</text>
+<text x="686" y="306" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#0D9488">1</text>
+<rect x="420" y="318" width="380" height="34" rx="0" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="442" y="340" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#0F172A">deep</text>
+<text x="564" y="340" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#0F172A">learning</text>
+<text x="686" y="340" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#0D9488">1</text>
+<rect x="420" y="352" width="380" height="34" rx="0" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="442" y="374" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#0F172A">is</text>
+<text x="564" y="374" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="500" fill="#0F172A">fun</text>
+<text x="686" y="374" font-family="'Cascadia Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#0D9488">1</text>
+<rect x="834" y="132" width="346" height="200" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.4"/>
+<text x="858" y="166" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#7C3AED">三步</text>
+<text y="196" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569"><tspan x="858" dy="0">① 链式展开</tspan><tspan x="858" dy="18.6">   P(I)·P(love|I)·P(NLP|love)</tspan><tspan x="858" dy="18.6">② 查表相除</tspan><tspan x="858" dy="18.6">   P(love|I) = 2/2 = 1.0</tspan><tspan x="858" dy="18.6">   P(NLP|love) = 1/2 = 0.5</tspan></text>
+<rect x="60" y="400" width="540" height="150" rx="14" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.6"/>
+<text x="84" y="434" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#16A34A">「I love NLP」</text>
+<text x="84" y="470" font-family="'Cascadia Mono','Consolas',monospace" font-size="15" font-weight="600" fill="#0F172A">P ≈ 1.0 × 0.5 × P(I)</text>
+<text x="84" y="502" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#16A34A">见过，所以有值 ✓</text>
+<text x="84" y="528" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="400" fill="#94A3B8">P(I) 是句首概率，这一步还没算正则化</text>
+<rect x="630" y="400" width="550" height="150" rx="14" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.6"/>
+<text x="654" y="434" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#E11D48">「I love math」</text>
+<text x="654" y="470" font-family="'Cascadia Mono','Consolas',monospace" font-size="15" font-weight="600" fill="#0F172A">P = P(I) × 1.0 × P(math|love) = 0</text>
+<text x="654" y="502" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#E11D48">「love math」在语料里没出现过，计数为 0</text>
+<text x="654" y="528" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="400" fill="#94A3B8">一整句的概率被一个 0 判死 —— 这就是零概率问题</text>
+<text x="60" y="620" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="700" fill="#0F172A">平滑要修的就是右边这一格：给没见过的组合 +1，让它不再是 0。</text>
+<rect x="60" y="646" width="1120" height="88" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="84" y="680" font-family="'Cascadia Mono','Consolas',monospace" font-size="15" font-weight="700" fill="#B45309">拉普拉斯平滑：P(wi|ctx) = (C(ctx,wi) + 1) / (C(ctx) + V)</text>
+<text x="84" y="712" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#475569">V 是词表大小。分母也加 V，保证所有候选概率之和仍然为 1。</text>
+</svg>

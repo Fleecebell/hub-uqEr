@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="640" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">无监督学习在现实中干什么</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">同一批数据，没有标签也能问出三个不同的问题：它像谁、它由什么构成、哪个不对劲</text>
+<rect x="60" y="150" width="356" height="380" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<rect x="60" y="150" width="356" height="6" rx="3" fill="#2563EB"/>
+<text x="86" y="196" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#2563EB">聚类 Clustering</text>
+<text x="86" y="224" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">谁和谁是一伙的</text>
+<rect x="86" y="244" width="304" height="40" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="238" y="270" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#475569" text-anchor="middle">用户分群、商品分组、新闻归类</text>
+<circle cx="92" cy="320" r="4" fill="#2563EB"/>
+<text y="325" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="106" dy="0">把样本按相似度分组</tspan></text>
+<circle cx="92" cy="376" r="4" fill="#2563EB"/>
+<text y="381" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="106" dy="0">组内越像越好，组间差别越大越好</tspan></text>
+<circle cx="92" cy="432" r="4" fill="#2563EB"/>
+<text y="437" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="106" dy="0">典型算法：K-Means、层次聚类、DBSCAN</tspan></text>
+<rect x="440" y="150" width="356" height="380" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+<rect x="440" y="150" width="356" height="6" rx="3" fill="#0D9488"/>
+<text x="466" y="196" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#0D9488">降维 Dimensionality Reduction</text>
+<text x="466" y="224" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">它的本质由哪几个因素决定</text>
+<rect x="466" y="244" width="304" height="40" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="618" y="270" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#475569" text-anchor="middle">把 100 个指标压到 2 个，还要保住信息</text>
+<circle cx="472" cy="320" r="4" fill="#0D9488"/>
+<text y="325" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="486" dy="0">高维数据压缩到低维，尽量少丢信息</tspan></text>
+<circle cx="472" cy="376" r="4" fill="#0D9488"/>
+<text y="381" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="486" dy="0">PCA / t-SNE / UMAP 最常用</tspan></text>
+<circle cx="472" cy="432" r="4" fill="#0D9488"/>
+<text y="437" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="486" dy="0">主要用途：可视化、去噪、加速训练</tspan></text>
+<rect x="820" y="150" width="356" height="380" rx="14" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.8"/>
+<rect x="820" y="150" width="356" height="6" rx="3" fill="#E11D48"/>
+<text x="846" y="196" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="800" fill="#E11D48">异常检测 Anomaly Detection</text>
+<text x="846" y="224" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">哪个不对劲</text>
+<rect x="846" y="244" width="304" height="40" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="998" y="270" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="600" fill="#475569" text-anchor="middle">信用卡盗刷、设备故障、数据质量巡检</text>
+<circle cx="852" cy="320" r="4" fill="#E11D48"/>
+<text y="325" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="866" dy="0">定义「正常」的边界，越界的报警</tspan></text>
+<circle cx="852" cy="376" r="4" fill="#E11D48"/>
+<text y="381" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="866" dy="0">正常样本多、异常样本极少</tspan></text>
+<circle cx="852" cy="432" r="4" fill="#E11D48"/>
+<text y="437" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569"><tspan x="866" dy="0">风控与运维里最常见的一类落地</tspan></text>
+<rect x="60" y="552" width="1120" height="66" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="620" y="582" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700" fill="#1D4ED8" text-anchor="middle">自监督学习是后来才有的第三类：标签不是人给的，是从数据本身「造」出来的</text>
+<text x="620" y="606" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="middle">BERT 的完形填空、GPT 的预测下一个词，都属于这一类 —— 这是大模型能变大的前提</text>
+</svg>

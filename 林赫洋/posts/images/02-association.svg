@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 620" width="1240" height="620" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="620" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">场景 3：啤酒与尿布 —— 无监督的典型应用</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">关联规则挖掘不需要标签，它只问一件事：哪些东西经常一起出现</text>
+<rect x="60" y="150" width="540" height="300" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="88" y="190" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#2563EB">四个指标，先记住名字</text>
+<text x="88" y="232" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">支持度 Support</text>
+<text x="88" y="252" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">同时买 A 和 B 的人，占总人数的比例</text>
+<line x1="88" y1="266" x2="572" y2="266" stroke="#E2E8F0" stroke-width="1"/>
+<text x="88" y="286" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">置信度 Confidence</text>
+<text x="88" y="306" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">买了 A 的人里，有多大比例也买了 B</text>
+<line x1="88" y1="320" x2="572" y2="320" stroke="#E2E8F0" stroke-width="1"/>
+<text x="88" y="340" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">提升度 Lift</text>
+<text x="88" y="360" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">买了 A 之后买 B 的概率，是随机买的几倍</text>
+<line x1="88" y1="374" x2="572" y2="374" stroke="#E2E8F0" stroke-width="1"/>
+<text x="88" y="394" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">频繁项集</text>
+<text x="88" y="414" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#475569">出现次数超过阈值的商品组合</text>
+<rect x="640" y="150" width="540" height="300" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.8"/>
+<text x="668" y="190" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#B45309">经典案例：啤酒与尿布</text>
+<text x="668" y="216" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569">沃尔玛发现：周五晚上，这两样东西经常出现在同一张小票上</text>
+<rect x="700" y="240" width="190" height="120" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.6"/>
+<text x="795" y="286" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="22" font-weight="800" fill="#B45309" text-anchor="middle">啤酒</text>
+<text x="795" y="320" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="middle">购物篮 A</text>
+<text x="915" y="306" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="22" font-weight="800" fill="#94A3B8" text-anchor="middle">×</text>
+<rect x="940" y="240" width="190" height="120" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.6"/>
+<text x="1035" y="286" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="22" font-weight="800" fill="#B45309" text-anchor="middle">尿布</text>
+<text x="1035" y="320" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="middle">购物篮 A</text>
+<text x="668" y="400" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="500" fill="#475569">→ 把啤酒挪到尿布旁边，两样销量一起涨。</text>
+<text x="668" y="424" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="500" fill="#94A3B8">这个故事常被用来介绍「数据里挖出来的规律」。</text>
+<rect x="60" y="472" width="1120" height="120" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4"/>
+<text x="88" y="508" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="800" fill="#0F172A">课上提到的清单</text>
+<text y="534" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="500" fill="#475569"><tspan x="88" dy="0">算法侧：Apriori、FP-Growth；批量处理看 Hadoop、Spark；流式场景看 Storm 与 Flink；</tspan><tspan x="88" dy="20.8">数据库侧的存储过程、触发器也在这一套里。无监督学习的价值就一句话：</tspan><tspan x="88" dy="20.8">在没有任何标注的情况下，把数据里藏着的结构找出来。</tspan></text>
+</svg>

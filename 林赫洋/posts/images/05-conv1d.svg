@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" role="img">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker></defs>
+<rect width="1240" height="640" fill="#F8FAFC"/>
+<rect x="0" y="0" width="1240" height="4000" rx="0" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0"/>
+<text x="60" y="64" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="28" font-weight="800" fill="#0F172A">文本上的 1D 卷积：只在序列方向滑</text>
+<text x="60" y="96" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#475569">每列是一个 token 的向量，核横跨 k 列，滑一遍得到一串特征值</text>
+<rect x="90" y="180" width="76" height="92" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="128.0" y="218" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="700" fill="#0F172A" text-anchor="middle">我</text>
+<text x="128.0" y="246" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8" text-anchor="middle">d=64</text>
+<rect x="176" y="180" width="76" height="92" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="214.0" y="218" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="700" fill="#0F172A" text-anchor="middle">爱</text>
+<text x="214.0" y="246" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8" text-anchor="middle">d=64</text>
+<rect x="262" y="180" width="76" height="92" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="300.0" y="218" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="700" fill="#0F172A" text-anchor="middle">北</text>
+<text x="300.0" y="246" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8" text-anchor="middle">d=64</text>
+<rect x="348" y="180" width="76" height="92" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="386.0" y="218" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="700" fill="#0F172A" text-anchor="middle">京</text>
+<text x="386.0" y="246" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8" text-anchor="middle">d=64</text>
+<rect x="434" y="180" width="76" height="92" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="472.0" y="218" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="700" fill="#0F172A" text-anchor="middle">天</text>
+<text x="472.0" y="246" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8" text-anchor="middle">d=64</text>
+<rect x="84" y="146" width="254" height="26" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.2"/>
+<text x="217.0" y="164" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#B45309" text-anchor="middle">卷积核 k = 3：一次看 3 个 token</text>
+<line x1="128.0" y1="278" x2="128.0" y2="316" stroke="#2563EB" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="94.0" y="322" width="68" height="34" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="128.0" y="345" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="14" font-weight="800" fill="#2563EB" text-anchor="middle">c1</text>
+<line x1="214.0" y1="278" x2="214.0" y2="316" stroke="#2563EB" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="180.0" y="322" width="68" height="34" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="214.0" y="345" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="14" font-weight="800" fill="#2563EB" text-anchor="middle">c2</text>
+<line x1="300.0" y1="278" x2="300.0" y2="316" stroke="#2563EB" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="266.0" y="322" width="68" height="34" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="300.0" y="345" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="14" font-weight="800" fill="#2563EB" text-anchor="middle">c3</text>
+<text x="90" y="392" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="13.5" font-weight="600" fill="#475569">out[i] = Σ_k w[k] · x[i+k]     （k = 0..K−1）</text>
+<text x="90" y="424" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">5 个 token → 3 个输出：窗口滑到底就停，不越界</text>
+<rect x="620" y="180" width="560" height="98" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="620" y="180" width="5" height="98" rx="3" fill="#0D9488" stroke="#0D9488" stroke-width="0"/>
+<text x="642" y="210" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="15" font-weight="800" fill="#0D9488">kernel_size k</text>
+<text x="820" y="210" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#475569">感受野窗口宽度</text>
+<text x="642" y="242" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">k=3 抓 trigram，k=5 抓 5-gram</text>
+<text x="642" y="264" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="400" fill="#94A3B8"></text>
+<rect x="620" y="298" width="560" height="98" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="620" y="298" width="5" height="98" rx="3" fill="#7C3AED" stroke="#7C3AED" stroke-width="0"/>
+<text x="642" y="328" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="15" font-weight="800" fill="#7C3AED">stride s</text>
+<text x="820" y="328" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#475569">每次滑动几步</text>
+<text x="642" y="360" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">s=1 逐位滑（常用），s=2 跳步</text>
+<text x="642" y="382" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="400" fill="#94A3B8"></text>
+<rect x="620" y="416" width="560" height="98" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="620" y="416" width="5" height="98" rx="3" fill="#F59E0B" stroke="#F59E0B" stroke-width="0"/>
+<text x="642" y="446" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="15" font-weight="800" fill="#F59E0B">padding p</text>
+<text x="820" y="446" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#475569">两端补 0，控制输出长度</text>
+<text x="642" y="478" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">p = k//2 时输出与输入等长</text>
+<text x="642" y="500" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="400" fill="#94A3B8"></text>
+<text x="620" y="556" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="14" font-weight="700" fill="#0F172A">输出长度  L_out = floor((L_in + 2p − k) / s) + 1</text>
+<text x="620" y="590" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">这个公式值得记：改任何一个参数，先算一遍输出形状再往下写</text>
+</svg>
