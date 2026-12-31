@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>岗位匹配分析 · 求职研习室</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#162e40;--muted:#566b75;--jade:#076a5e;--line:#d7e0de;--mint:#dcf1ea;--rust:#964620}
+body{margin:0;background:#f7f7f2;color:var(--ink);font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}
+[hidden]{display:none!important}
+h1,h2,h3,p,blockquote{margin:0}
+h1,h2,h3{line-height:1.35}h1{font-size:clamp(28px,3.2vw,39px);letter-spacing:.025em}h2{font-size:20px}h3{font-size:16px}
+button,a,input,textarea{font:inherit;color:inherit}
+button,a{cursor:pointer}button{border:none;padding:0;background:none}
+svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:middle}
+button:disabled{opacity:.55;cursor:default}a{color:var(--jade);text-underline-offset:4px}
+:focus-visible,input:focus-visible+span{outline:3px solid #deaf45;outline-offset:3px}
+.wrap{width:min(1140px,92%);margin:auto}
+.row,.inline,button,.modes label span{display:flex;align-items:center;gap:8px}
+.row{justify-content:space-between;gap:16px}
+header{border-bottom:1px solid var(--line);background:#fffefa}
+header .wrap{min-height:70px;gap:10px}.brand{font-size:18px;font-weight:700;letter-spacing:.045em;white-space:nowrap}
+.brand svg{width:35px;height:35px;background:var(--jade);color:white;padding:5px;border-radius:10px}
+.course{font:600 12px/1.3 "Segoe UI",sans-serif;letter-spacing:.1em;border-left:1px solid #c9d1ce;padding-left:18px;margin-left:10px;color:var(--muted)}
+#engine{color:var(--jade);font-size:13px;text-align:right;overflow-wrap:anywhere}
+#engine:before{content:"";height:7px;width:7px;display:inline-block;border-radius:50%;background:currentColor;margin:0 9px 2px 0}
+.hero{margin:34px 0 26px;align-items:flex-end}.hero p{margin-top:7px;color:var(--muted)}
+.modes{background:#e6ebe8;padding:4px;border-radius:11px;gap:2px;font-size:14px;flex:none}
+.modes input{position:absolute;opacity:0;width:1px;height:1px}
+.modes label span{padding:8px 16px;color:var(--muted);cursor:pointer;border-radius:8px;justify-content:center}
+.modes input:checked+span{box-shadow:0 1px 5px #21362e1a;color:var(--jade);background:white;font-weight:700}
+.modes input:disabled+span{cursor:default}
+.paper{background:white;border:1px solid var(--line);border-radius:19px;box-shadow:0 8px 24px #16363206}
+.board{display:grid;grid-template-columns:1.18fr 1fr;overflow:hidden}
+.inputs,.flow,.report,#offline{padding:clamp(20px,2.55vw,34px);min-width:0}
+.flow{border-left:1px solid var(--line);background:#edf4f1;display:flex;flex-direction:column}
+.sub,.text,small,.count{font-size:13px;color:var(--muted)}
+.text{gap:5px;color:var(--jade);font-weight:600}.text svg,.sub svg{width:16px;height:16px}.text:hover:not(:disabled){text-decoration:underline}
+.tools{gap:18px}.tools button:last-child{color:var(--muted)}
+.lbl{display:flex;align-items:baseline;gap:9px;font-weight:bold;margin:18px 0 7px}
+.lbl small{font-weight:400}.count{margin-left:auto;font-weight:400;font-variant-numeric:tabular-nums}
+textarea{display:block;width:100%;border-radius:10px;padding:12px 14px;border:1px solid #cbd6d4;background:#fcfcfa;resize:vertical;min-height:100px;line-height:1.7;font-size:14px}
+textarea:focus{outline:3px solid #e0f3ef;border-color:var(--jade);background:white}
+textarea::placeholder{color:#73848a}
+.submit{margin-top:22px}.submit .sub{line-height:1.55}
+.primary{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;gap:12px;background:var(--jade);color:white;border-radius:10px;padding:12px 22px;font-weight:600;white-space:nowrap}
+.primary:hover:not(:disabled){background:#075348}
+.counting{font:600 13px "Segoe UI",sans-serif;color:var(--jade);font-variant-numeric:tabular-nums}
+.rail{margin:20px 0 14px;flex:1;display:flex;flex-direction:column}
+.node{position:relative;display:grid;grid-template-columns:34px 1fr;gap:13px;align-items:center;min-height:54px}
+.symbol{display:grid;place-items:center;height:34px;border-radius:10px;background:white;border:1px solid #ccddd7;color:var(--jade);z-index:1}
+.start .symbol{background:var(--ink);border-color:transparent;color:white}
+.node .sub{margin-top:3px;line-height:1.5;overflow-wrap:anywhere}
+.branch{position:relative;flex:1;display:grid;grid-template-rows:repeat(3,1fr);padding:6px 0 6px 41px}
+.branch:before,.branch .node:before{content:"";position:absolute;background:#acc9c1}
+.branch:before{width:1px;left:16px;top:-12px;bottom:-12px}
+.branch .node{padding:9px 0;min-height:76px}.branch .node:before{width:25px;left:-25px;top:50%;height:1px}
+.solo .branch{padding-left:0}.solo .branch .node:before{display:none}
+.state{font-size:12px;white-space:nowrap;color:var(--muted)}
+.node[data-status=running] .symbol,.node[data-status=done] .symbol{background:var(--jade);color:white;border-color:var(--jade)}
+.node[data-status=running] .symbol{animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 5px #0a74611f}}
+[data-status=running] .state,[data-status=done] .state{color:var(--jade);font-weight:600}
+[data-status=error] .state,[data-status=timeout] .state,.warning{color:var(--rust)}
+.meta{font-size:12px;color:var(--jade);font-variant-numeric:tabular-nums}
+.notice{border-top:1px solid #ccdcd6;padding-top:14px;overflow-wrap:anywhere}
+#jump{margin-top:8px}
+#log{font-size:13px;padding:9px 0 0;border:0}
+#log ol{padding-left:24px;color:var(--muted);overflow-wrap:anywhere}
+#log li+li{margin-top:5px}
+.report,#offline{margin-top:22px;overflow-wrap:anywhere}
+.lead{font-size:17px;margin:10px 0 24px;font-weight:500}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:32px;border-block:1px solid var(--line);padding:24px 0;margin:20px 0}
+.columns h3{margin:20px 0 9px}.columns h3:first-child{margin-top:0}
+.tags{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:9px 0}
+.tags span{background:#eef1f3;padding:3px 9px;font-size:13px;border-radius:6px}
+.matched span{background:var(--mint);color:var(--jade)}.gaps span{color:var(--rust);background:#fcf0e3}
+.tags small{min-width:84px}blockquote{background:#f1f7f4;padding:13px 16px;border-left:3px solid var(--jade);margin:12px 0 5px;white-space:pre-wrap}
+details{padding:14px 0;border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:600}details p{color:var(--muted);margin-top:9px}
+.warning{padding:12px 16px;background:#fff2e4;border-radius:10px;margin:12px 0}
+#offline p,#cmd{margin:14px 0}#cmd{display:block;user-select:all;padding:14px;background:#eef3f1;font-size:14px;border-radius:8px}
+footer{padding:20px 0 32px}
+@media(max-width:860px){
+ .hero{align-items:start;flex-direction:column;margin:22px 0}.board,.columns{grid-template-columns:1fr}
+ .flow{border-left:none;border-top:1px solid var(--line)}.course{display:none}
+ .modes{width:100%}.modes label{flex:1}.modes label span{padding:8px 4px}
+ .submit,.report>.row{flex-wrap:wrap}.submit button{width:100%}.hero p{font-size:14px}
+ .inputs,.flow,.report,#offline{padding:18px}.tools{gap:12px}.branch{padding-left:26px}
+ .branch .node:before{width:10px;left:-10px}.node{gap:9px}.node .row{gap:6px}
+ .brand{font-size:16px}.brand svg{width:30px;height:30px}h2{font-size:18px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true">
+ <symbol id="hub" viewBox="0 0 24 24"><rect x="3" y="9" width="6" height="6" rx="2"/><path d="M9 12h7M12 12V6a2 2 0 0 1 2-2h2M12 12v6a2 2 0 0 0 2 2h2"/><circle cx="18.5" cy="4" r="2.5"/><circle cx="18.5" cy="12" r="2.5"/><circle cx="18.5" cy="20" r="2.5"/></symbol>
+ <symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/></symbol>
+ <symbol id="brief" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 12q10 4 20 0M12 13v3"/></symbol>
+ <symbol id="find" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10l2 2 4-4"/></symbol>
+ <symbol id="doc" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8ZM14 2v6h6M8 12h8M8 16h6"/></symbol>
+ <symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+ <symbol id="reset" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8"/></symbol>
+ <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3M12 14v3"/></symbol>
+</svg>
+<header><div class="wrap row">
+ <div class="brand inline"><svg><use href="#hub"/></svg>求职研习室<span class="course">WEEK 12 &nbsp; / &nbsp; HARNESS</span></div>
+ <span id="engine">连接本机服务中</span>
+</div></header>
+<main class="wrap">
+ <div class="hero row">
+  <div><h1>岗位匹配分析</h1><p>对照岗位要求，从课程作业中找出值得写进简历的项目。</p></div>
+  <div class="modes inline" role="radiogroup" aria-label="分析方式">
+   <label><input type="radio" name="mode" value="single"><span><svg><use href="#person"/></svg>单 Agent</span></label>
+   <label><input type="radio" name="mode" value="team" checked><span><svg><use href="#hub"/></svg>派发子代理</span></label>
+  </div>
+ </div>
+ <section class="paper" id="offline" hidden>
+  <h2>先启动本机分析服务</h2><p>打开 PowerShell，粘贴下方命令并按回车。网页会自动打开，使用期间保留终端窗口。</p>
+  <code id="cmd">D:\Miniconda3\envs\py312\python.exe -B "D:\AI Program\hub-uqEr\林赫洋\week12\作业\实验.py"</code>
+  <div class="inline"><button type="button" class="primary" id="copy">复制命令</button><a href="http://127.0.0.1:8112/">服务已启动，打开分析页</a></div>
+ </section>
+ <section class="paper board" id="board" hidden>
+  <form class="inputs" id="entry" autocomplete="off">
+   <div class="row"><h2>分析材料</h2><div class="tools inline">
+    <button class="text" type="button" id="example"><svg><use href="#reset"/></svg>填入示例</button>
+    <button class="text" type="button" id="clear">清空</button></div></div>
+   <label class="lbl" for="jd">岗位描述 <small>JD</small><span id="jc" class="count"></span></label>
+   <textarea id="jd" required maxlength="4000" rows="5" placeholder="粘贴岗位职责、技术栈和任职要求"></textarea>
+   <label class="lbl" for="resume">简历片段 <small>选填</small><span id="rc" class="count"></span></label>
+   <textarea id="resume" maxlength="4000" rows="4" placeholder="粘贴去除联系方式的项目经历和技能。留空将跳过简历评审。"></textarea>
+   <div class="submit row"><div class="sub"><div class="inline"><svg><use href="#lock"/></svg>仅本机处理，不保存输入</div><span id="sample">示例岗位与简历均为虚构</span></div>
+    <button class="primary" id="run" type="submit"><span>开始分析</span><svg><use href="#arrow"/></svg></button></div>
+  </form>
+  <section class="flow" id="flow">
+   <div class="row"><h2 id="heading">派发与回收</h2><span id="progress" class="counting"></span></div>
+   <div class="rail">
+    <div class="node start"><span class="symbol"><svg><use id="mainIcon" href="#hub"/></svg></span><div><h3 id="start"></h3><p class="sub" id="plan"></p></div></div>
+    <div class="branch" id="steps"></div>
+    <div class="node" id="finish"><span class="symbol"><svg><use href="#check"/></svg></span><div><h3 id="end"></h3><p class="sub" id="endInfo"></p></div></div>
+   </div>
+   <div class="notice sub" aria-live="polite" id="note"></div>
+   <a id="jump" href="#report" hidden>查看分析报告 ↓</a>
+   <details id="log" hidden><summary>查看执行顺序和工具调用</summary><ol id="events"></ol></details>
+  </section>
+ </section>
+ <section class="paper report" id="report" tabindex="-1" hidden></section>
+ <footer class="row sub"><span>课程实验 · 第 12 周</span><span>仅供自查，请核实项目原文</span></footer>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const roles = {
+  job:['岗位分析','brief','识别岗位需要的技能，找出优先要求。'],
+  project:['项目取证','find','检索课程作业，保留项目原文和出处。'],
+  resume:['简历评审','doc','对照岗位要求，指出需要补充的证据。']
+};
+const states = {idle:'待开始',queued:'已排队',running:'执行中',done:'已完成',skipped:'已跳过',timeout:'超时',error:'失败'};
+const modes = document.querySelectorAll('input[name=mode]');
+const mode = () => document.querySelector('input[name=mode]:checked').value;
+const metrics = r => [r.ms != null ? (r.ms<1000?Math.round(r.ms)+' ms':(r.ms/1000).toFixed(2)+' s') : '',
+  r.tokens!=null ? r.tokens+' token' : ''].filter(Boolean).join(' · ');
+function add(parent,tag,value='',cls=''){
+  const el=document.createElement(tag); el.className=cls; el.textContent=value; parent.append(el); return el;
+}
+function initFlow(){
+  const team=mode()==='team';
+  $('flow').classList.toggle('solo',!team);
+  $('heading').textContent=team?'派发与回收':'串行执行';
+  $('start').textContent=team?'主代理拆分任务':'单 Agent 接收材料';
+  $('mainIcon').setAttribute('href',team?'#hub':'#person');
+  $('plan').textContent=team?'各角色只读所需材料，独立调用工具后交回结论。':'同一个代理依次调用工具，沿用前面的结果。';
+  $('end').textContent=team?'主代理汇总':'输出报告';
+  $('endInfo').textContent='核对依据，整理复习建议和面试题。';
+  $('finish').dataset.status='idle'; $('progress').textContent='等待开始';
+  $('steps').replaceChildren();
+  for(const [id,[label,icon,desc]] of Object.entries(roles)){
+    const row=add($('steps'),'div','','node');row.id='task-'+id;row.dataset.status='idle';
+    const badge=add(row,'span','','symbol');
+    const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+    const use=document.createElementNS(svg.namespaceURI,'use');use.setAttribute('href','#'+icon);svg.append(use);badge.append(svg);
+    const body=add(row,'div'), head=add(body,'div','','row');
+    add(head,'b',label);add(head,'span',states.idle,'state');add(body,'p',desc,'sub');add(body,'div','','meta');
+  }
+  $('note').className='notice sub';
+  $('note').textContent=team?'删掉简历再分析，观察哪些任务还会执行。':'切换分析方式时，保持两份材料不变，比较耗时和结果。';
+  $('jump').hidden=$('report').hidden=$('log').hidden=true;$('report').replaceChildren();
+  $('events').replaceChildren();$('log').open=false;
+}
+function step(event){
+  const row=$('task-'+event.id);if(!row)return;
+  $('log').hidden=false;
+  add($('events'),'li',[roles[event.id][0],states[event.status],event.detail,metrics(event)].filter(Boolean).join(' · '));
+  row.dataset.status=event.status;
+  row.querySelector('.state').textContent=states[event.status]||event.status;
+  if(event.detail)row.querySelector('p').textContent=event.detail;
+  row.querySelector('.meta').textContent=metrics(event);
+  const n=[...$('steps').children].filter(el=>['done','skipped','timeout','error'].includes(el.dataset.status)).length;
+  $('progress').textContent=n<3?'已结束 '+n+' / 3':'正在汇总';
+}
+function render(r){
+  const out=$('report');out.replaceChildren();
+  const head=add(out,'div','','row');add(head,'h2','分析报告');add(head,'small',(r.mode==='team'?'派发子代理':'单 Agent')+' · '+metrics(r));
+  add(out,'p',r.summary,'lead');
+  for(const warning of r.warnings||[])add(out,'p',warning,'warning');
+  const cols=add(out,'div','','columns'),left=add(cols,'div'),right=add(cols,'div');
+  add(left,'h3','岗位要求与简历证据');
+  function tags(el,title,values,cls='',empty=''){
+    const line=add(el,'div','','tags '+cls);if(title)add(line,'small',title);
+    if(!values?.length)add(line,'small',empty);else values.forEach(v=>add(line,'span',v));
+  }
+  const status=$('task-resume').dataset.status;
+  const missing=status==='skipped'?'未提供简历':status==='done'?'':'未完成评审';
+  tags(left,'岗位技能',r.requirements,'','未提取到技能');
+  tags(left,'简历提及',r.matched,'matched',missing||'未找到相关描述');
+  tags(left,'待补证据',r.gaps,'gaps',missing||'未列出缺口');
+  if(r.focus){add(left,'h3','优先关注');add(left,'p',r.focus)}
+  if(r.resumeTip){add(left,'h3','简历建议');add(left,'p',r.resumeTip)}
+  const p=r.project;
+  add(right,'h3',p?'建议展示 · '+p.title:'课程项目');
+  if(p){
+    tags(right,p.week,p.skills,'matched');add(right,'blockquote',p.quote);
+    add(right,'small',p.source+' · 第 '+p.line+' 行');
+  }else add(right,'p','本次未取得可引用的项目证据。');
+  if(r.study){add(right,'h3','接下来怎么练');add(right,'p',r.study)}
+  if(r.interview?.length){
+    add(out,'h3','面试自测');
+    add(out,'p','先尝试自己回答，再展开问题核对思路。','sub');
+    for(const item of r.interview){
+      const el=add(out,'details');add(el,'summary',item.q);add(el,'p',item.hint);
+    }
+  }
+  $('engine').textContent=r.engine;$('finish').dataset.status='done';
+  $('progress').textContent=r.warnings?.length?'已汇总 · 有提示':'已汇总';
+  $('endInfo').textContent=metrics(r);
+  $('note').textContent=r.summary;$('jump').hidden=out.hidden=false;
+}
+let demo;
+function edited(){
+  $('jc').textContent=$('jd').value.length+' / 4000';$('rc').textContent=$('resume').value.length+' / 4000';
+  $('sample').hidden=$('jd').value!==demo.jd||$('resume').value!==demo.resume;
+  $('run').disabled=!$('jd').value.trim();
+  if(!$('report').hidden||!$('log').hidden)initFlow();
+}
+function fill(useDemo){
+  $('jd').value=useDemo?demo.jd:'';$('resume').value=useDemo?demo.resume:'';
+  initFlow();edited();if(!useDemo)$('jd').focus();
+}
+async function start(){
+  try{
+    if(location.protocol==='file:')throw Error();
+    const resp=await fetch('/api/demo',{cache:'no-store'});
+    if(!resp.ok)throw Error();
+    demo=await resp.json();$('engine').textContent=demo.engine;
+    $('board').hidden=false;fill(true);
+  }catch{
+    $('engine').textContent='服务未连接';$('offline').hidden=false;
+    document.querySelector('.modes').hidden=true;
+  }
+}
+$('copy').onclick=async()=>{
+  try{await navigator.clipboard.writeText($('cmd').textContent);$('copy').textContent='已复制'}
+  catch{const sel=window.getSelection();sel.selectAllChildren($('cmd'));$('copy').textContent='按 Ctrl+C 复制'}
+};
+$('entry').oninput=edited;$('clear').onclick=()=>fill(false);$('example').onclick=()=>fill(true);
+modes.forEach(el=>el.onchange=initFlow);
+$('entry').onsubmit=async ev=>{
+  ev.preventDefault();
+  const payload={jd:$('jd').value.trim(),resume:$('resume').value.trim(),mode:mode()};
+  if(!payload.jd||$('run').disabled)return;
+  initFlow();
+  const controls=[...$('entry').elements,...modes];controls.forEach(el=>el.disabled=true);
+  $('run').firstElementChild.textContent='分析中…';$('progress').textContent='已开始';
+  $('note').textContent='正在连接本机。首次使用模型时需要等待加载。';
+  if(matchMedia('(max-width:860px)').matches)$('flow').scrollIntoView({block:'start'});
+  try{
+    const response=await fetch('/api/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+    const reader=response.body.getReader(),decoder=new TextDecoder();let carry='';
+    while(true){
+      const {done,value}=await reader.read();
+      const lines=(carry+decoder.decode(value,{stream:!done})).split('\n');
+      carry=done?'':lines.pop();
+      for(const line of lines){
+        if(!line.trim())continue;
+        const msg=JSON.parse(line);
+        if(msg.type==='error'||!response.ok)throw Error(msg.message||msg.error||'请求失败，请检查输入后重试。');
+        if(msg.type==='notice'){$('note').textContent=msg.message;add($('events'),'li',msg.message)}
+        if(msg.type==='step')step(msg);
+        if(msg.type==='result'){render(msg);return}
+      }
+      if(done)throw Error('未收到完整报告，请重新分析。');
+    }
+  }catch(err){
+    $('progress').textContent='分析中断';$('note').classList.add('warning');
+    $('note').textContent=err instanceof TypeError||err instanceof SyntaxError?'未收到有效响应，请检查本机服务后重试。':err.message;
+    for(const row of $('steps').children)if(['running','queued'].includes(row.dataset.status)){
+      row.dataset.status='error';row.querySelector('.state').textContent='未收到结果';
+    }
+  }finally{
+    controls.forEach(el=>el.disabled=false);$('run').firstElementChild.textContent='开始分析';
+  }
+};
+start();
+</script>
+</html>

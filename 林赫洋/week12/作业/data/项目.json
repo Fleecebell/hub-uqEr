@@ -1,0 +1,127 @@
+[
+  {
+    "week": "week02",
+    "title": "怪物属性四分类",
+    "skills": [
+      "PyTorch",
+      "分类",
+      "交叉熵"
+    ],
+    "quote": "torch.softmax # 归一化函数，只在推理时把logits转成四类概率 self.loss = nn.CrossEntropyLoss() # 交叉熵内部已含softmax，模型里不再手动加",
+    "source": "week02/作业/MonsterClassifier.py",
+    "line": 46
+  },
+  {
+    "week": "week03",
+    "title": "12 类字符级语种识别",
+    "skills": [
+      "语种识别",
+      "Embedding",
+      "RNN"
+    ],
+    "quote": "实测（v12，12 类，Embedding 64 / RNN 64 / LayerNorm / Dropout 0.3 / Linear 12，Adam lr 1e-3、batch 64、8 轮）：",
+    "source": "week03/梳理.txt",
+    "line": 35
+  },
+  {
+    "week": "week04",
+    "title": "字符级语言模型训练",
+    "skills": [
+      "Transformer",
+      "语言模型",
+      "因果掩码"
+    ],
+    "quote": "1. 循环层换成 TransformerEncoder（自注意力 + 前馈），带因果掩码，保证只看左边。 2. 补充正弦位置编码 —— 注意力本身对顺序不敏感，没有位置信息等于乱序看字。",
+    "source": "week04/作业/language_model.py",
+    "line": 5
+  },
+  {
+    "week": "week05",
+    "title": "中文问答指令微调",
+    "skills": [
+      "SFT",
+      "GPT-2",
+      "微调"
+    ],
+    "quote": "sft_train.py → Wenzhong-GPT2-110M（110M 参数）+ 扩 3 个特殊 token → 全参微调",
+    "source": "week05/梳理.txt",
+    "line": 5
+  },
+  {
+    "week": "week06",
+    "title": "新闻标题分类基线对比",
+    "skills": [
+      "文本分类",
+      "TF-IDF",
+      "SVM",
+      "BERT",
+      "MacBERT"
+    ],
+    "quote": "固定 seed 抽 500 条，三种方法都在这同一批上评 → ① 规则 / 关键词 ② TF-IDF + SVM ③ 微调预训练模型（BERT / MacBERT / 小模型） → 一张 Macro-F1 对比表",
+    "source": "week06/梳理.txt",
+    "line": 4
+  },
+  {
+    "week": "week07",
+    "title": "金融公告事件与论元抽取",
+    "skills": [
+      "信息抽取",
+      "事件抽取",
+      "BIO",
+      "BERT",
+      "RoBERTa"
+    ],
+    "quote": "三路看同一段原文：① 触发词词典＋数值正则 ② 4 层 RoBERTa＋BIO ③ 12 层 BERT-base＋BIO → 每句输出事件类型、触发词、论元列表；每个片段保存原文和字符起止位置",
+    "source": "week07/梳理.txt",
+    "line": 4
+  },
+  {
+    "week": "week08",
+    "title": "银行客服问句同义判定",
+    "skills": [
+      "文本匹配",
+      "BiEncoder",
+      "CrossEncoder"
+    ],
+    "quote": "full 首条分歧是“什么时候还款 / 什么时候能进行还款”。金标为同义；双塔余弦 0.9766，超过阈值 0.58；交叉编码器的同义概率 0.4901，低于它的阈值 0.58，因此漏掉了这一对。",
+    "source": "week08/梳理.txt",
+    "line": 63
+  },
+  {
+    "week": "week09",
+    "title": "多语种来信接待台",
+    "skills": [
+      "Agent",
+      "Qwen",
+      "工具调用"
+    ],
+    "quote": "固定第 3 周的语种模型与同一批来信，先测直接分类，加上拒识阈值，再让本地 Qwen 根据任务和工具返回决定是否查席位。网页展示实际调用轨迹。",
+    "source": "week09/作业/说明.md",
+    "line": 27
+  },
+  {
+    "week": "week10",
+    "title": "联网搜索与引文核对",
+    "skills": [
+      "Agent",
+      "联网搜索",
+      "Qwen"
+    ],
+    "quote": "问题 → 作业/实验.py 判断搜索或追问 → 博查 Web Search 返回网页标题、摘要、网址和日期 → 清理标签、按网址去重、保留原排名 → 本地 Qwen 先读第 1 条 → 核对摘答能否在资料中找到",
+    "source": "week10/梳理.txt",
+    "line": 2
+  },
+  {
+    "week": "week11",
+    "title": "手册问答与技能加载",
+    "skills": [
+      "Harness",
+      "Skill",
+      "检索",
+      "Qwen"
+    ],
+    "quote": "把“查手册、找依据、给出处”写成独立的 [Skill](handbook-qa/SKILL.md)，让 [Harness](实验.py) 按需加载，在相同的候选段落上比较直接按检索分排序和加入本地 Qwen 选段。",
+    "source": "week11/作业/说明.md",
+    "line": 18
+  }
+]
