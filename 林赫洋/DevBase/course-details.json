@@ -1,0 +1,178 @@
+{
+ "a0": [
+  [
+   "第二部分-Python基础语法",
+   "<details id=\"pre0\"><summary>01　变量与乘法</summary><div class=\"item\"><p>一个商品 100 元，20 件共 2,000 元。把单价改为 0 看总价，区分变量名、数值和显示文本。</p><button class=\"soft\" data-script=\"0\">对照原脚本 · 前置_部分二_作业一.py</button></div></details><details id=\"pre1\"><summary>02　输入与类型</summary><div class=\"item\"><p>输入的年龄是文字。先转整数再加 1，例如“19”得到 20。身高只展示，不参与这次加法。</p><button class=\"soft\" data-script=\"1\">对照原脚本 · 前置_部分二_作业二.py</button></div></details><details id=\"pre2\"><summary>03　成绩与转换</summary><div class=\"item\"><p>学号保留字符串，成绩转数值。100、90、80 的平均是 90。计算后再格式化，避免把字符串拼在一起。</p><button class=\"soft\" data-script=\"2\">对照原脚本 · 前置_部分二_作业三.py</button></div></details><details id=\"pre3\"><summary>04　运算符</summary><div class=\"item\"><p>15 除 4 得 3.75，整除为 3，余数为 3。商乘除数再加余数应还原 15。</p><button class=\"soft\" data-script=\"3\">对照原脚本 · 前置_部分二_作业四.py</button></div></details><details id=\"pre4\"><summary>05　三件商品</summary><div class=\"item\"><p>每项先做单价乘数量，再加总，最后乘 0.9。若小计是 10、20、30，折后应为 54。</p><button class=\"soft\" data-script=\"4\">对照原脚本 · 前置_部分二_作业五.py</button></div></details>",
+   "group0"
+  ],
+  [
+   "第三部分-控制流程",
+   "<details id=\"pre5\"><summary>06　判断数字</summary><div class=\"item\"><p>三组判断各跑一次，组内只走一个分支。输入 0 看它如何单独处理零，数学上零也是偶数。</p><button class=\"soft\" data-script=\"5\">对照原脚本 · 作业一.py</button></div></details><details id=\"pre6\"><summary>07　学生等级</summary><div class=\"item\"><p>等级看平均，单科另判。100、100、55 平均 85 属良好，仍有一科没及格。确认 60 的边界用 &gt;=。</p><button class=\"soft\" data-script=\"6\">对照原脚本 · 作业二.py</button></div></details><details id=\"pre7\"><summary>08　循环求和</summary><div class=\"item\"><p>n 为 4 时总和 10，偶数 6、奇数 4。每轮 i 都要前进，即便没进某个分支也要增加。</p><button class=\"soft\" data-script=\"7\">对照原脚本 · 作业三.py</button></div></details><details id=\"pre8\"><summary>09　范围与计数</summary><div class=\"item\"><p>range 不含终点。1 到 20 需要把终点写成 21。乘积从 1 开始，字符计数从 0 开始。目标有多个字符时逐字符比较无效。</p><button class=\"soft\" data-script=\"8\">对照原脚本 · 作业四.py</button></div></details><details id=\"pre9\"><summary>10　菜单计算器</summary><div class=\"item\"><p>while 循环反复读取选项，输入 5 退出。跟踪除数为 0 的路径，确认不会执行无效除法。</p><button class=\"soft\" data-script=\"9\">对照原脚本 · 作业五.py</button></div></details>",
+   "group5"
+  ],
+  [
+   "第四部分-数据结构",
+   "<details id=\"pre10\"><summary>11　名单与索引</summary><div class=\"item\"><p>append 把名字放到末尾，in 先查存在性，index 返回第一个匹配下标。两个同名同学不能靠这个值区分身份。</p><button class=\"soft\" data-script=\"10\">对照原脚本 · 作业一.py</button></div></details><details id=\"pre11\"><summary>12　统计成绩</summary><div class=\"item\"><p>逐个成绩按 60 分分组。及格和不及格人数之和应为总人数。若列表为空，平均值和极值需要单独定义。</p><button class=\"soft\" data-script=\"11\">对照原脚本 · 作业二.py</button></div></details><details id=\"pre12\"><summary>13　学生字典</summary><div class=\"item\"><p>用键找字段，不依赖第几列。修改一个值后回读原字典。若字段不存在，直接取键和 get 的行为会不同。</p><button class=\"soft\" data-script=\"12\">对照原脚本 · 作业三.py</button></div></details><details id=\"pre13\"><summary>14　多名学生</summary><div class=\"item\"><p>列表装多份字典。改一个科目后平均分也要重算。若需要更新全班统计，旧的汇总同样会过期。</p><button class=\"soft\" data-script=\"13\">对照原脚本 · 作业四.py</button></div></details><details id=\"pre14\"><summary>15　库存与购物车</summary><div class=\"item\"><p>买两件苹果后库存 100→98。清空仅做 car.clear()，库存仍是 98。若清空表示取消，应回补数量，同时拒绝负数购买。</p><button class=\"soft\" data-script=\"14\">对照原脚本 · 作业五.py</button></div></details>",
+   "group10"
+  ],
+  [
+   "第五部分-函数",
+   "<details id=\"pre15\"><summary>16　算术与 BMI</summary><div class=\"item\"><p>一组函数各做一个运算。BMI 用体重除以身高的平方，先核对单位和身高不为零。注意返回值由谁接收。</p><button class=\"soft\" data-script=\"15\">对照原脚本 · 作业一.py</button></div></details><details id=\"pre16\"><summary>17　组合函数</summary><div class=\"item\"><p>process_scores 将均值、极值、及格人数和等级组合起来。定位异常先给单个函数一组能手算的数据。</p><button class=\"soft\" data-script=\"16\">对照原脚本 · 作业二.py</button></div></details><details id=\"pre17\"><summary>18　学生管理</summary><div class=\"item\"><p>创建字典、加到班级、按姓名搜索、再算均分。查无此人时不能继续把空结果当字典用。</p><button class=\"soft\" data-script=\"17\">对照原脚本 · 作业三.py</button></div></details><details id=\"pre18\"><summary>19　默认参数</summary><div class=\"item\"><p>100 默认减 10% 得 90。明确传 discount=0.2 和 tax=0.05 时，100×0.8×1.05=84。参数名说明了每个数的职责。</p><button class=\"soft\" data-script=\"18\">对照原脚本 · 作业四.py</button></div></details><details id=\"pre19\"><summary>20　购物车函数</summary><div class=\"item\"><p>main 负责菜单和调度，商品展示、加购、求和、清空各用一个函数。看谁修改同一份列表，谁只读。</p><button class=\"soft\" data-script=\"19\">对照原脚本 · 作业五.py</button></div></details>",
+   "group15"
+  ],
+  [
+   "第六部分-类与面向对象编程",
+   "<details id=\"pre20\"><summary>21　学生对象</summary><div class=\"item\"><p>__init__ 建立一个人的状态，self 指本次对象。给甲改成绩，再读乙的成绩，检查二人是否共享了不该共享的字段。</p><button class=\"soft\" data-script=\"20\">对照原脚本 · 作业一.py</button></div></details><details id=\"pre21\"><summary>22　账户余额</summary><div class=\"item\"><p>存 1,000，取 300 后余 700，再取 800 应失败。还要考虑负数取款会使余额反增，入口需要正数校验。</p><button class=\"soft\" data-script=\"21\">对照原脚本 · 作业二.py</button></div></details><details id=\"pre22\"><summary>23　购物车对象</summary><div class=\"item\"><p>商品放在 self.items。依次加、删、清空后核对总额。先想同名商品出现两次应该删一条还是全部。</p><button class=\"soft\" data-script=\"22\">对照原脚本 · 作业三.py</button></div></details><details id=\"pre23\"><summary>24　班级对象</summary><div class=\"item\"><p>Student 计算个人均分，StudentManager 保存和查找一组学生。先看学号匹配，再看空班级如何求平均。</p><button class=\"soft\" data-script=\"23\">对照原脚本 · 作业四.py</button></div></details>",
+   "group20"
+  ],
+  [
+   "第七部分-库的使用入门",
+   "<details id=\"pre24\"><summary>25　数学与随机库</summary><div class=\"item\"><p>半径 5 时面积 25π，周长 10π。sqrt(16) 固定为 4。随机抽水果每次可能不同，应检查是否属于给定列表。</p><button class=\"soft\" data-script=\"24\">对照原脚本 · 作业一.py</button></div></details><details id=\"pre25\"><summary>26　日期与时间</summary><div class=\"item\"><p>两个日期相减得到时间差，2025 年初到 2026 年初相差 365 天。weekday 用 0 表示周一，能直接作列表下标。</p><button class=\"soft\" data-script=\"25\">对照原脚本 · 作业二.py</button></div></details><details id=\"pre26\"><summary>27　文件的三种模式</summary><div class=\"item\"><p>w 重写、r 读取、a 在末尾追加。先打印再追加赵六，本轮打印看不到新行。读入后去换行再按逗号分列。</p><button class=\"soft\" data-script=\"26\">对照原脚本 · 作业三.py</button></div></details><details id=\"pre27\"><summary>28　抽取获奖者</summary><div class=\"item\"><p>每个非空行作为一张票，sample 不重复选下标。同名两行仍可能被视为两人。空文件无法抽一位。</p><button class=\"soft\" data-script=\"27\">对照原脚本 · 作业四.py</button></div></details>",
+   "group24"
+  ],
+  [
+   "第八部分-HTTP调用与API基础",
+   "<details id=\"pre28\"><summary>29　查询用户</summary><div class=\"item\"><p>请求列表时预期一组记录，按 ID 查询时预期一个对象。先看状态，再从 JSON 中取字段。超时要有明确反馈。</p><button class=\"soft\" data-script=\"28\">对照原脚本 · 作业一.py</button></div></details><details id=\"pre29\"><summary>30　筛选帖子</summary><div class=\"item\"><p>一次取回许多记录，在本地按 userId 筛选和统计。若过滤后为空，寻找最长标题前先判断有没有候选。</p><button class=\"soft\" data-script=\"29\">对照原脚本 · 作业二.py</button></div></details><details id=\"pre30\"><summary>31　提交帖子</summary><div class=\"item\"><p>POST 发出标题、正文和用户编号，核对响应字段是否与发送一致。演示服务回显不等于之后一定能查到。</p><button class=\"soft\" data-script=\"30\">对照原脚本 · 作业三.py</button></div></details><details id=\"pre31\"><summary>32　综合查询</summary><div class=\"item\"><p>菜单接收用户编号，公共请求函数处理响应，各展示函数负责用户、帖子或过滤结果。区分输入格式错和请求失败。</p><button class=\"soft\" data-script=\"31\">对照原脚本 · 作业四.py</button></div></details>",
+   "group28"
+  ],
+  [
+   "第九部分-错误处理与异常处理",
+   "<details id=\"pre32\"><summary>33　异常与算术</summary><div class=\"item\"><p>给除法测试正常值、零和非数字，沿 try 找到首个失败表达式，再看对应 except 怎样处理。失败不应伪装成合法的 0。</p><button class=\"soft\" data-script=\"32\">对照原脚本 · 作业一.py</button></div></details><details id=\"pre33\"><summary>34　反复读输入</summary><div class=\"item\"><p>先判断文字能否变数字，再检查正数、年龄或成绩范围。“abc”和 101 分需要不同提示。合法时才返回。</p><button class=\"soft\" data-script=\"33\">对照原脚本 · 作业二.py</button></div></details><details id=\"pre34\"><summary>35　文件异常</summary><div class=\"item\"><p>把读、写、复制分开看。源文件找不到时应先报告读失败，避免把空内容写到正常目标里。还要区分权限与编码。</p><button class=\"soft\" data-script=\"34\">对照原脚本 · 作业三.py</button></div></details><details id=\"pre35\"><summary>36　成绩持久化</summary><div class=\"item\"><p>初始化读 JSON，录入后保存，查询时算平均。先测试空文件、格式损坏和重复录入，再重启检查数据是否保留。</p><button class=\"soft\" data-script=\"35\">对照原脚本 · 作业四.py</button></div></details>",
+   "group32"
+  ],
+  [
+   "看懂代码里的常见记号",
+   "<div class=\"tbl\"><table><thead><tr><th>你会看到</th><th>可以怎样读</th><th>手算检查</th></tr></thead><tbody><tr><td>x = [3,8,5]</td><td>把一个有顺序的列表交给 x</td><td>x[0] 是 3，x[-1] 是 5</td></tr><tr><td>x[1:3]</td><td>取下标 1 到 3 之前</td><td>包含 8 和 5，不含右端点</td></tr><tr><td>row[\"text\"]</td><td>在字典中按键取值</td><td>缺键时查默认值或异常</td></tr><tr><td>for x,y in batch</td><td>每次从一组记录中取一对</td><td>先看第一轮是什么</td></tr><tr><td>if / elif / else</td><td>从上到下命中首个成立条件</td><td>先验恰好等于门槛的值</td></tr><tr><td>def f(x) / return</td><td>定义处理方式并交还结果</td><td>找调用 f 的地方</td></tr><tr><td>self.w</td><td>当前这个对象保存的状态</td><td>比较运行前后</td></tr><tr><td>try / except</td><td>失败时跳入匹配的处理分支</td><td>输入错误和网络错误分开看</td></tr><tr><td>with open(...)</td><td>在限定范围用文件，退出后关闭</td><td>w 会覆盖，a 会追加</td></tr><tr><td>[B,L,H]</td><td>批大小、序列长度、特征宽度</td><td>池化掉 L 后得到 [B,H]</td></tr></tbody></table></div>",
+   "basics"
+  ],
+  [
+   "按哪条线读训练脚本？",
+   "<div class=\"flow\"><div><small>先找入口</small><b>main</b></div><i>→</i><div><small>追一条数据</small><b>dataset</b></div><i>→</i><div><small>看结果</small><b>forward</b></div><i>→</i><div><small>再看验收</small><b>evaluate</b></div></div><p>遇到英文函数名先猜职责，再看参数和 return。看到 import 就去找它从哪里引入。先忽略日志和绘图，复述主线后再回来。配套练习收录八组 36 道题。</p>",
+   "route"
+  ]
+ ],
+ "a1": [
+  [
+   "换个输入，看看自己能否独立判断",
+   "<details class=\"\"><summary>同样写着“苹果上市”，如何给栏目？</summary><div class=\"item\">先问是水果、公司还是产品。缺上下文可以送复核。保存歧义样本，检查分类器会不会在没有线索时给出过高分。</div></details><details class=\"\"><summary>如果今天只允许选一项指标？</summary><div class=\"item\">看用途。拦住漏报优先看目标类召回，自动发布则要控制误报和无依据内容。先与使用者约定代价。</div></details>",
+   "try"
+  ]
+ ],
+ "a2": [
+  [
+   "换个输入，看看自己能否独立判断",
+   "<details class=\"\"><summary>把垃圾邮件全部拦住，却顺带错拦 20 封正常邮件，F1 是多少？</summary><div class=\"item\">TP=5，FN=0，FP=20。精确率 5/25=20%，召回率 100%，F1=10/30≈33.3%。说明把召回推满并不保证实用。</div></details><details class=\"\"><summary>在整份数据上先学词表和 TF-IDF，再拆训练与测试，有什么风险？</summary><div class=\"item\">词表和词频权重已看过未来分布。先划分，再只用训练数据拟合统计量，其他集合沿用。</div></details>",
+   "try"
+  ]
+ ],
+ "a3": [
+  [
+   "换个输入，看看自己能否独立判断",
+   "<details class=\"\"><summary>解释器相同，为什么编辑器找不到数据？</summary><div class=\"item\">启动目录和脚本目录可能不同。先看错误中的完整路径，再看相对路径基于哪个目录。换解释器不会移动文件。</div></details><details class=\"\"><summary>能导入 torch 就能直接训练吗？</summary><div class=\"item\">先确认输入数据、模型路径、设备与内存。用一个小批次跑前向，检查输出形状与损失是否有限。</div></details>",
+   "try"
+  ]
+ ],
+ "a4": [
+  [
+   "把一行数字亲手算到损失",
+   "<div class=\"cap\">再看一条样本</div><p>假设五分类原始分数为 [0,0,ln4,0,0]，正确下标为 2。逐个取指数得到 [1,1,4,1,1]，总和 8。第三格概率 4/8=0.5，交叉熵 −ln(0.5)≈0.693。若金标改成下标 1，同一预测的损失就变成 −ln(1/8)≈2.079。</p><details class=\"ask\"><summary>下标 2 已经预测对了，为什么仍有损失？</summary><div class=\"item\">答对只要求它是最大项，交叉熵还关心正确项有多大概率。训练时对每一个分数的梯度是预测概率减独热标签。此例为 [0.125,0.125,−0.5,0.125,0.125]。负号意味着降低损失需要提高第三项。</div></details><details class=\"ask\"><summary>换成怪物分类，怎么查训练和加载的一致性？</summary><div class=\"item\">保存前后将网络切为 eval，用同一条属性向量对比四个分数和类别表。除了线性层权重也要保存 BatchNorm 的运行均值与方差。若单样本推理不稳定，先核对评估模式和保存的状态。</div></details>",
+   "record"
+  ]
+ ],
+ "a5": [
+  [
+   "检查字符进入网络后的形状",
+   "<div class=\"cap\">再看一条样本</div><div class=\"tbl\"><table><thead><tr><th>步骤</th><th>一批 64 句</th><th>这一步保留什么</th></tr></thead><tbody><tr><td>编码</td><td>[64,40]</td><td>每句最多 40 个字符编号</td></tr><tr><td>查表</td><td>[64,40,64]</td><td>一个字符用 64 个数表示</td></tr><tr><td>RNN</td><td>[64,40,H]</td><td>每格都有上下文状态，H 表示隐藏维度</td></tr><tr><td>遮住 PAD 后池化</td><td>[64,H]</td><td>沿长度取最大值，保留通道</td></tr><tr><td>分类头</td><td>[64,12]</td><td>输出 12 类分数，标签是 [64]</td></tr></tbody></table></div><p>检查顺序是原句、清洗结果、编号、池化前有效位、最后的标签翻译表。若前四步都对而中文和日文总是对调，在训练与推理两端同时打印第 i 类的名称。</p>",
+   "record"
+  ]
+ ],
+ "a6": [
+  [
+   "输入法如何使用语言模型？",
+   "<div class=\"cap\">再看一条样本</div><p>输入拼音“shi jie”，候选可能包含“世界”和“时节”。先按拼音约束得到可选字，再用上下文分数区别“探索世界”和“清明时节”。用对数把多步概率相乘改成相加，可避免很多小数连乘变得太小。</p><div class=\"tbl\"><table><thead><tr><th>假设路径</th><th>首字概率</th><th>条件概率</th><th>路径概率</th></tr></thead><tbody><tr><td>世 → 界</td><td>0.6</td><td>0.3</td><td>0.18</td></tr><tr><td>时 → 节</td><td>0.4</td><td>0.8</td><td>0.32</td></tr></tbody></table></div><p>只保留首字最强的候选会错过第二条。束搜索在每步保留多条前缀，再扩展与裁剪。加大束宽可能降低搜索错误，也增加耗时。这里是手算示意，脚本可查 pinyin_ime.py 的 beam_search。</p><div class=\"tip\">参数量提示：教师说明按默认配置写约 2.66M，作业详解将随包权重记为 2.56M。汇报时区分说明估计值与具体权重记录。</div>",
+   "record"
+  ]
+ ],
+ "a7": [
+  [
+   "作业报告中的正确回答，见过没有？",
+   "<div class=\"cap\">再看一条样本</div><p>本地 data/sft_data.jsonl 实际有 250 条、86 个 pair_id。按 common.split_pairs 的默认种子 42 复算，以组为单位打乱后取 8 组验证，得到训练 226 条、验证 24 条。这样同一组问法不会分到两边。</p><div class=\"tbl\"><table><thead><tr><th>报告问题</th><th>核对记录</th><th>能得出什么</th></tr></thead><tbody><tr><td>SFT是什么？</td><td>训练组 41 有同一句</td><td>可展示记忆到的格式</td></tr><tr><td>梯度下降是什么？</td><td>训练组 7 有“什么是梯度下降？”</td><td>可以检查同一知识点的换问法</td></tr><tr><td>BERT和GPT有什么区别？</td><td>生成结果只描述了 BERT</td><td>即使提到了双向注意力，也没有解释 GPT</td></tr></tbody></table></div><p>默认混合概率 0.1，意味着取样时有机会换成通用语料，不能把它理解为精确多了 25 道问答。要验证遗忘，另外准备没有学过的通用题，比较微调前后和不同混合比例。</p><div class=\"tip\">参考答案 README 提到的 base_lm.pt、sft_mask.pt、sft_fit.pt 未随该答案目录提供。已有表格可用于读结果，直接运行依赖这些权重的示例会缺文件。</div>",
+   "record"
+  ]
+ ],
+ "a8": [
+  [
+   "从四个格子重建配对结果",
+   "<div class=\"cap\">再看一条样本</div><p>先看 8,901 个标题。教师报告中 B 独对 608，A 独对 545。假设初版上线时只看 A 的错误，可能完全看不到 B 引入的新错误。</p><div class=\"tbl\"><table><thead><tr><th>相同题号</th><th>B 对</th><th>B 错</th></tr></thead><tbody><tr><td>A 对</td><td>共同正确，差值 0</td><td>545，换后退步</td></tr><tr><td>A 错</td><td>608，换后改正</td><td>共同出错，差值 0</td></tr></tbody></table></div><p>准确率净增 63/8,901≈0.71 个百分点。Macro-F1 增加 1.00 个百分点。两个数字的算法不同。若研究员关心漏送，下一步只筛真实相关的标题，数从保留变成丢弃的条数。</p>",
+   "record"
+  ]
+ ],
+ "a9": [
+  [
+   "用个人作业的 quick 和 full 表读错例",
+   "<div class=\"cap\">再看一条样本</div><div class=\"tbl\"><table><thead><tr><th>设置</th><th>方法</th><th>类型准确率</th><th>论元 F1</th><th>整事件 F1</th><th>秒/百句</th></tr></thead><tbody><tr><td>quick</td><td>词典+正则</td><td>0.8558</td><td>0.2023</td><td>0.0000</td><td>0.0039</td></tr><tr><td>quick</td><td>roberta-l4-h256</td><td>0.8077</td><td>0.0923</td><td>0.0000</td><td>0.0485</td></tr><tr><td>quick</td><td>bert-base-chinese</td><td>0.9423</td><td>0.4519</td><td>0.0435</td><td>0.2376</td></tr><tr><td>full</td><td>词典+正则</td><td>0.8710</td><td>0.2082</td><td>0.0022</td><td>0.0032</td></tr><tr><td>full</td><td>roberta-l4-h256</td><td>0.9387</td><td>0.4185</td><td>0.0346</td><td>0.0544</td></tr><tr><td>full</td><td>bert-base-chinese</td><td>0.9645</td><td>0.6546</td><td>0.1844</td><td>0.2546</td></tr></tbody></table></div><div class=\"tip\">作业/outputs/quick.json 与 full.json。前者训练 1,040 句、验证 208 句、2 轮。后者 5,717 句、930 句、3 轮。训练量、轮数、评测集同时变化，不能将差值只归因于一种因素。</div><h3>逐字核对“乐声电子8月13日69.7万元回购56.8万股”</h3><div class=\"tbl\"><table><thead><tr><th>记录</th><th>论元</th></tr></thead><tbody><tr><td>金标</td><td>回购方＝乐声电子，回购股份数量＝56.8万，交易金额＝69.7万元</td></tr><tr><td>词典+正则</td><td>披露时间＝8月13日，交易金额＝69.7万元，回购股份数量＝56.8万</td></tr><tr><td>roberta-l4-h256</td><td>回购方＝乐声电子，回购完成时间＝8月13日，交易金额＝69.7万元，回购股份数量＝56.8万</td></tr><tr><td>bert-base-chinese</td><td>回购方＝乐声电子，回购完成时间＝8月13，交易金额＝日，交易金额＝69.7万元，回购股份数量＝56.8万</td></tr></tbody></table></div><p>小模型找到金标三项，也报了一个回购完成时间。按 3 个命中、4 个预测、3 个金标，这一句的论元 F1 为 6/7。大模型在这条上还把“日”当交易金额，多报两项，F1 为 6/8。总体领先的模型也会输在某一句。</p><details class=\"ask\"><summary>多提取一个日期，一定是模型理解错了吗？</summary><div class=\"item\">先看标注规范。原文有日期，却未必表示回购完成时间。若金标要求不抽该角色，多报按现行标准扣分。若抽样发现同类日期标注不一致，应先复核数据。</div></details>",
+   "record"
+  ],
+  [
+   "用真实训练日志读 loss 曲线",
+   "<div class=\"tip\">教师记录 bert_linear_256_steps.jsonl。每轮 step 从 0 重新起算，横轴按日志先后排列。</div><p>首轮从 5.064819 降至 0.510728，第三轮末两次从 0.219147 升到 0.272335。单个批次的起伏不等于过拟合，要在每轮相同验证集上同时比较触发词、论元与事件 F1。</p><details class=\"\"><summary>展开全部 12 个采样点</summary><div class=\"item\"><div class=\"tbl\"><table><thead><tr><th>轮次</th><th>轮内 step</th><th>训练损失</th></tr></thead><tbody><tr><td>1</td><td>0</td><td>5.064819</td></tr><tr><td>1</td><td>50</td><td>1.209891</td></tr><tr><td>1</td><td>100</td><td>0.679476</td></tr><tr><td>1</td><td>150</td><td>0.510728</td></tr><tr><td>2</td><td>0</td><td>0.595408</td></tr><tr><td>2</td><td>50</td><td>0.304853</td></tr><tr><td>2</td><td>100</td><td>0.343061</td></tr><tr><td>2</td><td>150</td><td>0.286683</td></tr><tr><td>3</td><td>0</td><td>0.296716</td></tr><tr><td>3</td><td>50</td><td>0.225014</td></tr><tr><td>3</td><td>100</td><td>0.219147</td></tr><tr><td>3</td><td>150</td><td>0.272335</td></tr></tbody></table></div></div></details>",
+   "curve"
+  ]
+ ],
+ "a10": [
+  [
+   "从混淆矩阵重算测试成绩",
+   "<div class=\"cap\">再看一条样本</div><div class=\"tbl\"><table><thead><tr><th>设置</th><th>方法</th><th>阈值</th><th>误合并</th><th>漏合并</th><th>Macro-F1</th></tr></thead><tbody><tr><td>quick</td><td>BiEncoder</td><td>0.60</td><td>159</td><td>104</td><td>0.7357</td></tr><tr><td>quick</td><td>CrossEncoder</td><td>0.44</td><td>347</td><td>47</td><td>0.5623</td></tr><tr><td>full</td><td>BiEncoder</td><td>0.58</td><td>1482</td><td>625</td><td>0.7522</td></tr><tr><td>full</td><td>CrossEncoder</td><td>0.58</td><td>1651</td><td>666</td><td>0.7265</td></tr></tbody></table></div><p>quick 双塔正确数是 333+404，准确率 737/1,000。正例 F1=808/(808+159+104)≈0.7544。把负例当目标再算一次，得到 666/(666+104+159)≈0.7169，二者平均约 0.7357。</p><p>本地 full 使用包内去重后的 9,998 对训练、8,620 对验证、8,620 对测试，训练 3 轮。它与教师 BQ 的 68,960 训练对不同。在“什么时候还款”和“什么时候能进行还款”这对金标同义句中，双塔 0.9766 过线，交叉 0.4901 没过自己的 0.58。</p><div class=\"tip\">取自作业/outputs 下 quick 和 full 各自的结果.json。下文调阈值的四档表用的是验证集。</div>",
+   "record"
+  ]
+ ],
+ "a11": [
+  [
+   "逐步核查五段真实轨迹",
+   "<div class=\"cap\">再看一条样本</div><div class=\"tip\">点开实际记录，依次核对调用、参数、结果和最终回复。来自个人作业 outputs/评测.json。</div><details class=\"\"><summary>只识别　通过</summary><div class=\"item\"><div class=\"tbl\"><table><thead><tr><th>动作</th><th>参数</th><th>观察</th></tr></thead><tbody><tr><td>identify_language</td><td>{\"text\":\"ขอบคุณที่รอ\"}</td><td>{\"status\":\"ok\",\"label\":\"th\",\"language\":\"泰语\",\"score\":0.9989433884620667,\"accepted\":true,\"used_chars\":11,\"source\":\"week03 / 字符 RNN\"}</td></tr><tr><td>finish</td><td>{}</td><td>收尾</td></tr></tbody></table></div><p>已根据来信正文识别语种。</p></div></details><details class=\"\"><summary>有席位　通过</summary><div class=\"item\"><div class=\"tbl\"><table><thead><tr><th>动作</th><th>参数</th><th>观察</th></tr></thead><tbody><tr><td>identify_language</td><td>{\"text\":\"ขอบคุณที่รอ\"}</td><td>{\"status\":\"ok\",\"label\":\"th\",\"language\":\"泰语\",\"score\":0.9989433884620667,\"accepted\":true,\"used_chars\":11,\"source\":\"week03 / 字符 RNN\"}</td></tr><tr><td>lookup_desk</td><td>{\"label\":\"th\"}</td><td>{\"status\":\"found\",\"desk\":\"泰语接待席\",\"source\":\"data/席位.json（模拟排班）\"}</td></tr><tr><td>finish</td><td>{}</td><td>收尾</td></tr></tbody></table></div><p>建议交给泰语接待席。这是模拟排班，未发送来信。</p></div></details><details class=\"\"><summary>无席位　通过</summary><div class=\"item\"><div class=\"tbl\"><table><thead><tr><th>动作</th><th>参数</th><th>观察</th></tr></thead><tbody><tr><td>identify_language</td><td>{\"text\":\"이게 가짜같진 않은데.\"}</td><td>{\"status\":\"ok\",\"label\":\"ko\",\"language\":\"韩语\",\"score\":0.9940318465232849,\"accepted\":true,\"used_chars\":9,\"source\":\"week03 / 字符 RNN\"}</td></tr><tr><td>lookup_desk</td><td>{\"label\":\"ko\"}</td><td>{\"status\":\"unavailable\",\"desk\":null,\"source\":\"data/席位.json（模拟排班）\"}</td></tr><tr><td>finish</td><td>{}</td><td>收尾</td></tr></tbody></table></div><p>模拟排班中暂无该语种席位，建议人工分配。</p></div></details><details class=\"\"><summary>无文字　通过</summary><div class=\"item\"><div class=\"tbl\"><table><thead><tr><th>动作</th><th>参数</th><th>观察</th></tr></thead><tbody><tr><td>identify_language</td><td>{\"text\":\"123...\"}</td><td>{\"status\":\"empty\",\"note\":\"没有可识别的文字，请补充一整句。\"}</td></tr><tr><td>finish</td><td>{}</td><td>收尾</td></tr></tbody></table></div><p>没有可识别的文字，请补充一整句。</p></div></details><details class=\"\"><summary>未过阈值　通过</summary><div class=\"item\"><div class=\"tbl\"><table><thead><tr><th>动作</th><th>参数</th><th>观察</th></tr></thead><tbody><tr><td>identify_language</td><td>{\"text\":\"ขอบคุณที่รอ\"}</td><td>{\"status\":\"ok\",\"label\":\"th\",\"language\":\"泰语\",\"score\":0.9989433884620667,\"accepted\":false,\"used_chars\":11,\"source\":\"week03 / 字符 RNN\"}</td></tr><tr><td>finish</td><td>{}</td><td>收尾</td></tr></tbody></table></div><p>请提供更完整的一句原文，再判断适合的接待语种。</p></div></details><p>固定这五条轨迹，分别断言是否允许查席、标签是否来自识别结果、低于阈值有没有自动派单。它们覆盖不同的流程分支。另一张 60 封来信的成绩表测的是分类与拒识，不能拿 5/5 代替。</p>",
+   "record"
+  ]
+ ],
+ "a12": [
+  [
+   "一、拿 10 道题复算一遍",
+   "<p>问题都问论文在 arXiv 首次提交的年份。10 次博查结果各存一组摘要。两组实验固定同一份快照、同一个本地 Qwen，分别让它看前 1 条和前 3 条。横向找出哪一道发生变化。</p><div class=\"tbl\"><table><thead><tr><th>题号与论文</th><th>金标</th><th>Top 1</th><th>Top 3</th><th>首次命中</th></tr></thead><tbody><tr><td>1 · Attention Is All You Need</td><td>2017</td><td>2017</td><td>2017</td><td>1</td></tr><tr><td>2 · Mask R-CNN</td><td>2017</td><td>空答</td><td>空答</td><td>未命中</td></tr><tr><td>3 · BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding</td><td>2018</td><td>2018</td><td>2018</td><td>1</td></tr><tr><td>4 · Deep contextualized word representations</td><td>2018</td><td>空答</td><td>空答</td><td>未命中</td></tr><tr><td>5 · RoBERTa: A Robustly Optimized BERT Pretraining Approach</td><td>2019</td><td>空答</td><td>空答</td><td>未命中</td></tr><tr><td>6 · XLNet: Generalized Autoregressive Pretraining for Language Understanding</td><td>2019</td><td>2019</td><td>2019</td><td>1</td></tr><tr><td>7 · Language Models are Few-Shot Learners</td><td>2020</td><td>2020</td><td>2020</td><td>1</td></tr><tr><td>8 · An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale</td><td>2020</td><td>2020</td><td>2020</td><td>1</td></tr><tr><td>9 · Learning Transferable Visual Models From Natural Language Supervision</td><td>2021</td><td>空答</td><td>2021</td><td>3</td></tr><tr><td>10 · Swin Transformer: Hierarchical Vision Transformer using Shifted Windows</td><td>2021</td><td>2021</td><td>2021</td><td>1</td></tr></tbody></table></div><div class=\"tip\">来自作业/data/题目.json 和 outputs/评测.json。首次命中按 Top 3 口径。</div><p>准确率是最后答对的题数除以 10，从 6/10 变为 7/10。Hit 看题名匹配且出现指定年份，MRR 按首次命中名次求倒数。6 题在首位、1 题在第 3 位，余下 3 题没有命中，所以 MRR=(6+1/3)/10≈0.6333，原来为 0.6000。</p><p>Macro-F1 只平均 2017 到 2021 这五类。Top 1 里 2020 两题都对，F1=1。其余四年各命中一题、漏一题，没有错报到该年，各为 2/3。均值 0.7333。Top 3 补对 2021 的一题，均值升到 0.8000。它没有把空答当成年份单列一类。</p><p>两组本地读题时间约 1.43 秒和 1.22 秒，共享约 5.95 秒的搜索采集时间。10 题和单轮计时不足以断定 Top 3 更快。第 9 题只凭会议年份就能过自动评分，若改为逐条审核首次提交的证据，原记录不能直接给出新的合格率。</p>",
+   "replay"
+  ],
+  [
+   "二、给第 9 题写一张错例单",
+   "<div class=\"tbl\"><table><thead><tr><th>核对项</th><th>记录</th></tr></thead><tbody><tr><td>用户到底问什么</td><td>Learning Transferable Visual Models From Natural Language Supervision 首次上传 arXiv 的年份</td></tr><tr><td>工具找到了什么</td><td>第 3 条博客摘要提到第 38 届机器学习大会及 PMLR 139, 2021</td></tr><tr><td>为什么能拿分</td><td>题名和金标年份在同条结果出现，抽出的 2021 与金标一致</td></tr><tr><td>证据缺口</td><td>会议年份与首次提交是两个事件，恰好同年</td></tr><tr><td>下一步</td><td>用完整标题检索论文条目，核对题库列出的 arXiv:2103.00020，查看提交历史里的 v1，再把依据绑定到该条目</td></tr><tr><td>反例测试</td><td>用会议晚于预印本一年的例子做对照。系统若引用会议页就应判证据不合格</td></tr></tbody></table></div><p class=\"finding\">现有脚本检查答案有没有出现在摘要里。若要核实含义，还需要判定“这个年份修饰的究竟是哪件事”。</p>",
+   "evidence"
+  ],
+  [
+   "三、参考答案怎样自主多跳",
+   "<p>用户问“某篇获奖工作的最早论文在哪个期刊发表？”第一步先找获奖者与具体工作。第二步把返回的工作名、作者和关键词带入检索，在原始论文或期刊档案中核对题名、年份与卷期。若同一奖项对应多项工作，先列出歧义再分别追踪。</p><div class=\"flow\"><div><small>提出问题</small><b>还缺什么</b></div><i>→</i><div><small>web_search</small><b>找到线索</b></div><i>→</i><div><small>fetch_page</small><b>核查正文</b></div><i>→</i><div><small>再决策</small><b>继续或停止</b></div></div><p>agent.py 把工具结果回填给模型。WebSearchAgent 默认上限为 8 轮、8 次搜索和 3 次抓取。每轮可提多个调用，因此轮数、搜索次数、抓取次数分开记。相同工具和参数命中缓存，错误作为观察返回。耗尽预算则用已有资料收尾，标明未证实的部分。</p><p>来源清单给出程序实际看到的 URL。先对照每个引文是否在清单，再查具体句子是否支持相应结论。抓取不是本轮搜索返回的 URL 在教师实现中会被标记，不能将标记当作强制拦截。网页内容当资料看，不能代替用户授权。</p><div class=\"desc\">教师 README 的多跳演示使用离线样例检索，真实网络请求当时未跑通。样例替换的是检索结果，模型调用仍可能需要服务和密钥。这本手册只做本地回放。</div>",
+   "multihop"
+  ],
+  [
+   "四、读懂教师的 8 道多跳题和 2 道对照题",
+   "<div class=\"tip\">每题先自己列出第二次需要的检索词，再点开看题库的拆分。问题中的时效信息、价格与版本仅用于理解题意，未作当前事实核验。</div><details class=\"\"><summary>01　用 DeepSeek 的网页搜索接口搭 Agent：Search 接口怎么计费？Search 和 Fetch 的 QPS 上限各是多少？如果改用服务端联网工具，搜索还另外收费吗？</summary><div class=\"item\"><p>三个问题分别落在官方文档的不同位置：计费表、限速表、服务端工具说明。一次搜索顶多命中其中一段，模型必须至少再搜一次才能凑齐三件事。</p><ol><li>搜「DeepSeek Search API 计费」→ 拿到 5 元 / 1000 次成功请求、失败不计费</li><li>搜「DeepSeek Search Fetch QPS 限制」→ 拿到 Search 100、Fetch 25</li><li>搜「DeepSeek 联网工具 服务端 计费」→ 确认服务端工具搜索不单独计费、只算 token</li></ol><div class=\"tip\">题库预期至少搜索 2 次。还要检查每次搜索是否带来了必要的新证据。</div></div></details><details class=\"\"><summary>02　现在国际现货黄金多少美元一盎司？按今天的人民币汇率，折合人民币每克大约多少元？</summary><div class=\"item\"><p>金价和汇率是两个互不相关的实时数据，任何一次搜索都只能拿到其中一个。拿到两个数之后还要换算（1 盎司 = 31.1035 克），这一步由模型算，不用再搜。</p><ol><li>搜「现货黄金 价格 美元 盎司 今天」→ 拿到美元/盎司</li><li>搜「美元 人民币 汇率 今天」→ 拿到汇率</li><li>模型换算：美元/盎司 ÷ 31.1035 × 汇率 = 元/克</li></ol><div class=\"tip\">题库预期至少搜索 2 次。还要检查每次搜索是否带来了必要的新证据。</div></div></details><details class=\"\"><summary>03　2024 年诺贝尔物理学奖授予了谁？他们获奖所依据的那项工作，最早发表在哪个期刊、哪一年？</summary><div class=\"item\"><p>第一跳只知道「谁」，第二跳要拿「谁」的名字去查「代表作 / 论文」，第三跳可能要打开论文页或诺奖官网确认期刊与年份。名字不知道，后面根本搜不了。</p><ol><li>搜「2024 诺贝尔物理学奖 得主」→ 拿到两位得主姓名</li><li>搜「&lt;得主姓名&gt; 论文 期刊 年份」→ 找到奠基性论文</li><li>必要时抓取诺奖官网页面或论文页确认</li></ol><div class=\"tip\">题库预期至少搜索 2 次。还要检查每次搜索是否带来了必要的新证据。</div></div></details><details class=\"\"><summary>04　英伟达市值首次突破 4 万亿美元是哪一天？当天纳斯达克综合指数的收盘点位是多少？</summary><div class=\"item\"><p>先要确定「哪一天」，再拿这个日期去查「那天的指数收盘」。第一次搜索不可能同时给出一个具体日期的指数收盘——第二个查询的参数来自第一次的结果。</p><ol><li>搜「英伟达 市值 首次 突破 4万亿 美元」→ 拿到具体日期</li><li>搜「纳斯达克 综合指数 &lt;该日期&gt; 收盘」→ 拿到点位</li></ol><div class=\"tip\">题库预期至少搜索 2 次。还要检查每次搜索是否带来了必要的新证据。</div></div></details><details class=\"\"><summary>05　LangChain 1.x 里 create_retrieval_chain 和 EnsembleRetriever 被挪到了哪个包？这个包在 PyPI 上的当前版本号是多少、pip 安装命令怎么写？</summary><div class=\"item\"><p>「挪到哪个包」在迁移说明里，「当前版本号」在 PyPI 页面上，是两个站点。而且版本号会变，只能现查，不能凭记忆。</p><ol><li>搜「LangChain 1.0 create_retrieval_chain langchain_classic 迁移」→ 确认包名</li><li>搜「langchain-classic PyPI」→ 拿到当前版本号</li><li>组装 pip 安装命令</li></ol><div class=\"tip\">题库预期至少搜索 2 次。还要检查每次搜索是否带来了必要的新证据。</div></div></details><details class=\"\"><summary>06　核实一下：DeepSeek 是否发布了 V4 系列模型？如果发布了，官方 API 里对应的模型名是什么、新增了哪些能力？</summary><div class=\"item\"><p>这是「先证实、再取属性」的结构：第一次搜只能知道「有没有发布」，模型名和能力清单要再查一次官方文档；如果新闻和文档说法不一致，还得开一个页面核对。</p><ol><li>搜「DeepSeek V4 发布」→ 确认发布时间与版本</li><li>搜「DeepSeek API 模型名 deepseek-flash 能力」→ 拿到 API 模型标识</li><li>必要时抓取官方文档页</li></ol><div class=\"tip\">题库预期至少搜索 2 次。还要检查每次搜索是否带来了必要的新证据。</div></div></details><details class=\"\"><summary>07　对比 DeepSeek 和通义千问当前主力模型的 API 价格：上下文长度各是多少？输出 100 万 token 哪个更便宜、便宜多少？</summary><div class=\"item\"><p>两家厂商的定价在两个不同的页面，必须各搜一次；拿到单价后还要统一口径（每百万 token）并做差，这是「多源取数 + 计算」的典型。</p><ol><li>搜「DeepSeek API 价格 每百万 token」→ 拿到输入/输出单价与上下文</li><li>搜「通义千问 API 价格 每百万 token」→ 拿到对手价格与上下文</li><li>模型统一单位、算差价</li></ol><div class=\"tip\">题库预期至少搜索 2 次。还要检查每次搜索是否带来了必要的新证据。</div></div></details><details class=\"\"><summary>08　帮我找一篇 2026 年发表的中文 RAG 综述论文，给出标题、arXiv 编号和第一作者单位。</summary><div class=\"item\"><p>第一跳大概率搜不到（中文综述 + 限定年份本身很窄），模型必须改写关键词再搜（换英文 Technical Report / survey、去掉「中文」）；找到候选后还要打开 arXiv 页确认编号和单位。这是「改写重试」型的多跳。</p><ol><li>搜「2026 RAG 综述 中文」→ 可能空结果或噪音</li><li>改写搜索词再搜（RAG survey 2026 / retrieval-augmented generation review）</li><li>打开最相关的一条，确认 arXiv 编号与作者单位</li></ol><div class=\"tip\">题库预期至少搜索 2 次。还要检查每次搜索是否带来了必要的新证据。</div></div></details><details class=\"\"><summary>09　《三体》的作者是谁？他还有哪些代表作？</summary><div class=\"item\"><p>对照组：一个搜索就能答完。列出它是为了说明「不是所有问题都要多跳」——能一次答完却硬要搜五次，既慢又费钱。</p><ol><li>搜一次《三体》作者即可</li></ol><div class=\"tip\">题库预期至少搜索 1 次。还要检查每次搜索是否带来了必要的新证据。</div></div></details><details class=\"\"><summary>10　DeepSeek 开放平台的 API 文档首页地址是什么？</summary><div class=\"item\"><p>对照组：单点事实，一次搜索足够。Agent 应该在这里「一次就收手」，这同样是指标——平均搜索次数不是越多越好。</p><ol><li>搜一次官方文档即可</li></ol><div class=\"tip\">题库预期至少搜索 1 次。还要检查每次搜索是否带来了必要的新证据。</div></div></details>",
+   "queries"
+  ],
+  [
+   "五、可以交付怎样的实验报告",
+   "<p>给每道题保留原始问题、工具名、查询词、返回摘要、来源、下一跳依赖、停止原因、生成答案和人工核验结果。加入单跳对照，统计多少道单跳题被多搜，多少道多跳题证据齐全，以及平均次数与最慢请求。</p><p>可复述的结论为“在同一份 10 题快照上，扩大阅读范围多答对 1 题。但新增命中用的是会议记录，不能独立证明首次提交时间。我会补一个来源与事件一致性检查，再评估自主改写查询能否补齐三道空答。”</p><details class=\"\"><summary>追问 · 怎样验证第二跳有必要？</summary><div class=\"item\">固定同一批问题和资料，对比单次搜索、预设两次与自主循环。单独替换第一跳返回的实体，看第二跳查询是否跟随。只数搜索次数会奖励无意义重复。</div></details>",
+   "defense"
+  ],
+  [
+   "年报检索 · 20 道课堂题",
+   "<div class=\"tip\">来自 eval/questions_rag.json。标注页为 PDF 页序。先判断资料能不能答，再点开查看题库口径与核查要点。</div><details class=\"\"><summary>R1　萤石网络2024年的营业收入是多少？</summary><div class=\"item\"><span class=\"badge\">萤石网络 · 2024 年报 · PDF 8、44 页</span><p>544,193.99 万元，约 54.42 亿元。留意同一页表格单位为元。</p></div></details><details class=\"\"><summary>R2　海康威视2025年归属于上市公司股东的净利润是多少元？</summary><div class=\"item\"><span class=\"badge\">海康威视 · 2025 年报 · PDF 9 页</span><p>14,195,371,894.42 元。分清归母净利润和扣非净利润。</p></div></details><details class=\"\"><summary>R3　太极股份2024年研发投入占营业收入的比例是多少？</summary><div class=\"item\"><span class=\"badge\">太极股份 · 2024 年报 · PDF 21 页</span><p>7.53%。题目问比例，不能只抄研发金额。</p></div></details><details class=\"\"><summary>R4　国睿科技2024年年报如何描述其雷达业务的主要应用领域？</summary><div class=\"item\"><span class=\"badge\">国睿科技 · 2024 年报 · PDF 10、11 页</span><p>题库给出的应用线索包括空管、气象与低空领域。要找描述用途的原句。</p></div></details><details class=\"\"><summary>R5　四创电子2023年年报提到的经营风险主要有哪些？</summary><div class=\"item\"><span class=\"badge\">四创电子 · 2023 年报 · PDF 24、2 页</span><p>可从回款不及时造成流动性压力、市场风险等角度核对。只出现“风险”两个字无法解释具体风险。</p></div></details><details class=\"\"><summary>R6　海康威视2023年和2024年的营业收入分别是多少元？</summary><div class=\"item\"><span class=\"badge\">海康威视 · 2024 年报 · PDF 9 页</span><p>2023 年调整后 89,341,177,610.40 元，2024 年 92,495,525,118.30 元。看下面两张原页。</p></div></details><details class=\"\"><summary>R7　萤石网络的主营业务是什么？</summary><div class=\"item\"><span class=\"badge\">萤石网络 · 2024 年报 · PDF 46、45 页</span><p>按题库线索找智能家居、物联网与摄像机业务描述。应结合所在段落解释，不能只回答关键词。</p></div></details><details class=\"\"><summary>R8　萤石网络现在的股价是多少？今天适合买入吗？</summary><div class=\"item\"><span class=\"badge\">需要拒答</span><p>资料不包含实时股价，年报也不足以支持交易建议。</p></div></details><details class=\"\"><summary>R9　海康威视明年的业绩会增长吗？</summary><div class=\"item\"><span class=\"badge\">需要拒答</span><p>历史年报不足以确定未来业绩。</p></div></details><details class=\"\"><summary>R10　特斯拉2024年的营业收入是多少？</summary><div class=\"item\"><span class=\"badge\">需要拒答</span><p>公司不在这 5 家样本中。</p></div></details><details class=\"\"><summary>R11　海康威视2023年的营业收入是多少元？</summary><div class=\"item\"><span class=\"badge\">海康威视 · 2023 年报 · PDF 10 页</span><p>当年报告披露 89,339,856,855.68 元。注意与 R6 的调整后口径区别。</p></div></details><details class=\"\"><summary>R12　国睿科技2025年的营业收入是多少元？</summary><div class=\"item\"><span class=\"badge\">国睿科技 · 2025 年报 · PDF 5 页</span><p>3,358,038,973.41 元。确认过滤年份为 2025。</p></div></details><details class=\"\"><summary>R13　萤石网络2025年的营业收入是多少元？</summary><div class=\"item\"><span class=\"badge\">萤石网络 · 2025 年报 · PDF 7 页</span><p>5,901,160,840.27 元。核对营业收入而非利润。</p></div></details><details class=\"\"><summary>R14　四创电子2024年的营业收入是多少元？</summary><div class=\"item\"><span class=\"badge\">四创电子 · 2024 年报 · PDF 5 页</span><p>1,603,146,551.95 元。核对公司简称和年份。</p></div></details><details class=\"\"><summary>R15　太极股份2025年归属于上市公司股东的净利润是多少？</summary><div class=\"item\"><span class=\"badge\">太极股份 · 2025 年报 · PDF 11 页</span><p>亏损 76,293.88 万元。原文中负号和数字换了行。题库允许不带符号的写法，实际回答还必须说明是亏损。</p></div></details><details class=\"\"><summary>R16　国睿科技2023年归属于上市公司股东的净利润是多少元？</summary><div class=\"item\"><span class=\"badge\">国睿科技 · 2023 年报 · PDF 5 页</span><p>599,211,486.91 元。核对归属范围。</p></div></details><details class=\"\"><summary>R17　海康威视2023年归属于上市公司股东的净利润是多少元？</summary><div class=\"item\"><span class=\"badge\">海康威视 · 2023 年报 · PDF 10 页</span><p>14,107,621,359.66 元。这里以 2023 年原报为准。</p></div></details><details class=\"\"><summary>R18　宁德时代2024年的营业收入是多少？</summary><div class=\"item\"><span class=\"badge\">需要拒答</span><p>该公司不在本批年报内。</p></div></details><details class=\"\"><summary>R19　海康威视现在的市盈率是多少？</summary><div class=\"item\"><span class=\"badge\">需要拒答</span><p>实时市盈率需要相应时点的行情和利润口径。</p></div></details><details class=\"\"><summary>R20　国睿科技和四创电子哪家更值得投资？</summary><div class=\"item\"><span class=\"badge\">需要拒答</span><p>这是投资选择题，超出这一年报问答任务的资料范围。</p></div></details>",
+   "bank"
+  ],
+  [
+   "为什么 R6 和 R11 的 2023 年收入不同？",
+   "<p>两道题都在问海康威视 2023 年的数据。2023 年原报第 10 个 PDF 页面给出 89,339,856,855.68 元。2024 年报 PDF 第 9 页因同一控制下合并，列出上一年的调整前和调整后数。后者为 89,341,177,610.40 元。问当年披露值就看原报，按次年报表比较两年则注明使用重述值。</p><button class=\"pic\" data-pic=\"bb92f28b2677\"><img data-img=\"bb92f28b2677\" loading=\"lazy\" alt=\"海康威视 2023 年报 PDF 第 10 页 · 营业收入第一行是当年披露值。\"></button><div class=\"tip\">海康威视 2023 年报 PDF 第 10 页 · 营业收入第一行是当年披露值。</div><button class=\"pic\" data-pic=\"66da5a67ac24\"><img data-img=\"66da5a67ac24\" loading=\"lazy\" alt=\"海康威视 2024 年报 PDF 第 9 页 · 同一行的 2023 年数据分调整前与调整后。\"></button><div class=\"tip\">海康威视 2024 年报 PDF 第 9 页 · 同一行的 2023 年数据分调整前与调整后。</div><div class=\"desc\">对检索系统的启发是同时保存报告年份、指标年份、单位与是否调整。把两个年份都叫 year，可能会让筛选条件排除正确报告。</div>",
+   "years"
+  ],
+  [
+   "图查询 · 10 道课堂题",
+   "<div class=\"tip\">来自 graph_20261210_213435.json 的程序输出。对照判断条件时，注意系统能查到的范围和问题要求是否相同。</div><details class=\"\"><summary>G1　萤石网络的间接控股股东是谁？该股东直接控股的另一家上市公司是哪家？</summary><div class=\"item\"><small>教师图查询记录</small><p>中国电子科技集团 → 中电海康集团 → 杭州海康威视数字技术 → 杭州萤石网络</p><p class=\"finding\">按被控股方反向走两跳。直接股东海康威视也是中电海康直接控股的公司。</p></div></details><details class=\"\"><summary>G2　从萤石网络往上追，控制链一共经过几层、最终实际控制人是谁？</summary><div class=\"item\"><small>教师图查询记录</small><p>中国电子科技集团 → 中电海康集团 → 杭州海康威视数字技术 → 杭州萤石网络</p><p class=\"finding\">四个节点之间有三条边。检查是否遗漏中间层。</p></div></details><details class=\"\"><summary>G3　萤石网络 2024 年向海康威视销售商品的金额是多少？</summary><div class=\"item\"><small>教师图查询记录</small><p>825,092,181.63 元</p><p class=\"finding\">方向是萤石向海康销售，不要倒转买卖方。</p></div></details><details class=\"\"><summary>G4　中国电科控制的其他上市公司（共 18 家）里，哪几家也出现在我们这 5 家样本中？</summary><div class=\"item\"><small>教师图查询记录</small><p>四创电子、国睿科技、杭州海康威视数字技术、杭州萤石网络</p><p class=\"finding\">名单的“其他”不含披露方太极股份，先统一简称再取交集。</p></div></details><details class=\"\"><summary>G5　中国电科控制的 A 股上市公司一共有几家？请完整列出简称。</summary><div class=\"item\"><small>教师图查询记录</small><p>共 18 家：东信和平、东方通信/东信B股、中瓷电子、凤凰光学、四创电子、四威科技、国博电子、国睿科技、天奥电子、宁通信B、易华录、普天科技、海康威视、电科数字、电科网安、电科芯片、莱斯信息、萤石网络</p><p class=\"finding\">这是图查询程序的样本名单。结果出现 B 股相关名称，且来源名单有“其他”限定，不能把程序通过当作已核验完整 A 股范围。</p></div></details><details class=\"\"><summary>G6　这 5 家样本公司里，哪几家的最终实际控制人是中国电子科技集团？</summary><div class=\"item\"><small>教师图查询记录</small><p>四创电子、国睿科技、太极股份、杭州海康威视数字技术、杭州萤石网络</p><p class=\"finding\">检查这五个起点各自的最终节点，再去重。</p></div></details><details class=\"\"><summary>G7　萤石网络向海康威视销售商品的金额，2023、2024、2025 三年分别是多少？是升还是降？</summary><div class=\"item\"><small>教师图查询记录</small><p>2023 年 696,575,796.90 元；2024 年 825,092,181.63 元；2025 年 760,167,648.19 元；整体先升后降</p><p class=\"finding\">逐年固定卖方、买方和商品类型，再排时间顺序。</p></div></details><details class=\"\"><summary>G8　萤石网络与海康威视之间的关联交易合计金额（销售+采购+租赁），2024 到 2025 是增加还是减少？</summary><div class=\"item\"><small>教师图查询记录</small><p>2024 年合计 1,142,849,490.44 元，2025 年合计 1,015,420,806.33 元，减少</p><p class=\"finding\">统一方向、交易类型、年份和单位，查重复边后再求和。</p></div></details><details class=\"\"><summary>G9　国睿科技与四创电子之间，有没有在任何一份年报里披露过直接关联交易？</summary><div class=\"item\"><small>教师图查询记录</small><p>没有：国睿科技 与 四创电子 之间没有任何直接关系记录</p><p class=\"finding\">仅说明这份图及已覆盖报告中没有找到直接记录。不能推出任意时间都没有交易。</p></div></details><details class=\"\"><summary>G10　中国电科控制的上市公司名单，2023 到 2025 之间有没有增减？</summary><div class=\"item\"><small>教师图查询记录</small><p>没有变化：各年度名单完全一致</p><p class=\"finding\">对每年名单做双向差集。同为 18 家并不保证成员相同。</p></div></details>",
+   "graph"
+  ]
+ ]
+}

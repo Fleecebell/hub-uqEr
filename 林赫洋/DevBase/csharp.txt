@@ -1,0 +1,270 @@
+@basic|语言基础|从变量到一次伤害结算|读 C# 先圈出输入、分支、返回值，再拿边界数字手算。|types props ctor|枚举 enum switch 输入 输出 const 流程控制 数组 C# 语法|7 16 24 28 81
+#控制台练习
+先找 Main，它是这个控制台程序的入口。看到 Damage(power, Hit.Critical) 时先停下来，把参数代入同名方法，算出 return 返回的数，再回到调用处继续。不必把这些语法一次记完。
+>using System;
+>class Program
+>{
+>    enum Hit { Normal, Critical }
+>    static int Damage(int power, Hit hit)
+>    {
+>        const int Factor = 2;
+>        switch (hit) {
+>            case Hit.Critical: return power * Factor;
+>            default: return power;
+>        }
+>    }
+>    static void Main()
+>    {
+>        if (!int.TryParse(Console.ReadLine(), out int power)) return;
+>        int[] armor = { 0, 3, 7 };
+>        foreach (int a in armor)
+>            Console.WriteLine(Math.Max(0, Damage(power, Hit.Critical) - a));
+>    }
+>}
+输入 4 得到 8、5、1。TryParse 返回是否成功，out 写出解析值。foreach 遍历元素，for 适合需要下标的情况，数组下标从 0 到 Length−1。Unity 组件通常由引擎回调启动，在 Inspector 填字段，用 Debug.Log 观察。
+#读懂类型和运算
+int 除法 3/2 得 1，3f/2 得 1.5。&& 和 || 会短路。enum 给有限集合命名，读入外部整数仍要检查是否合法。const 是编译期常量，类内常量隐含静态；readonly 可在构造时决定。只读引用指向的 List 仍能 Add。
+~先写正常输入，再测空输入、极值与无效枚举。分支是否覆盖、计算是否溢出都要检查。
+?怎样把伤害计算放进 Unity？|保留纯函数，把输入与表现移到组件中，检测碰撞后取角色数据调用它。单测不需要打开场景。
+@types|语言基础|值类型、引用类型与装箱|变量赋值究竟复制了哪一部分？用血量与背包列表分别试一次。|gc generic props|class struct object 装箱 拆箱 boxing unboxing ref out in as is 引用传递 堆栈|0 9 22 25 82
+#值副本与共享对象
++copy
+结构体赋值复制字段，引用字段复制引用本身。class 变量赋值后两个变量可指向同一对象。普通参数也按值传递，传类实例时复制的是引用。ref 允许替换调用方变量，out 负责输出，in 表示只读引用参数。
+!结构体不保证在栈上，类实例内的结构体字段和数组元素可随容器存储。结构体可以实现接口。字段初始值和显式无参构造取决于语言版本，default(T) 仍要考虑零初始化。
+#装箱时发生了什么
+>int hp = 10;
+>object saved = hp;
+>hp = 3;
+>int before = (int)saved;
+>long widened = (long)(int)saved;
+saved 保存装箱的 10，后改 hp 不影响副本。拆箱要匹配盒中实际类型，再转 long。直接 (long)saved 会失败。用 List<int> 可以避免通过 object 存储整数的装箱，但把元素传给要求 object 的 API 仍可能装箱。
+#object 的方法
+GetType 取运行时类型，ToString 供展示，Equals 表达相等，GetHashCode 供散列。相等的对象必须给出相同散列值，反向不成立。is 可匹配并绑定变量，as 适用于兼容引用和可空值类型，失败得到 null。string 虽是引用类型，但内容不可变。
+~赋值复制值或引用。值类型 → object 常见装箱。先按真实类型拆箱，再做数值转换。
+?把 struct 放入接口变量可能怎样？|通常装箱。用受约束泛型调用接口方法在合适的代码路径能避免装箱，实际在目标运行时核对分配。
+@props|语言基础|属性、索引器与运算符|让使用者能读取格子，只有规则层能修改它。|bag types solid|属性 get set private protected internal this 索引器 operator|10 20 26
+#对外暴露什么
+一个钱包有 10 金币。若外部能写 Gold -= 12，就必须在每个按钮里都记得防止负数。只允许调用 Pay(12)，检查就集中在一处。看代码时，先找谁有权修改，再找失败时有没有副作用。
+>public sealed class Wallet
+>{
+>    public int Gold { get; private set; }
+>    readonly int[] slots = new int[4];
+>    public int this[int index] => slots[index];
+>    public bool Pay(int n)
+>    {
+>        if (n <= 0 || n > Gold) return false;
+>        Gold -= n;
+>        return true;
+>    }
+>    public Wallet(int gold) { Gold = Math.Max(0, gold); }
+>}
+public 是公开契约，private 只给声明类型内部使用，protected 允许派生访问，internal 限定程序集。读 Gold 会调用 getter，外部无法直接写。this[int] 提供下标读取，越界仍会抛异常。封装保护规则，不提供加密。
+#重载运算符
+>public static Coins operator +(Coins a, Coins b)
+>    => new Coins(a.Value + b.Value);
+这段放在提供 Value 和构造函数的 Coins 内。保持加法含义直观，避免偷偷改传入对象。重载 == 需配套 !=，同时保持 Equals 与 GetHashCode 一致。
+~属性描述状态，方法表达操作，索引器提供按键访问。
+?只读属性返回 List 安全吗？|外部仍可修改列表内容。可按需要返回副本、只读包装或逐个读取接口。
+@ctor|语言基础|构造、继承、虚方法与接口|从创建对象到调用一次攻击，分清编译时重载与运行时重写。|solid fsm refl|构造函数 this base 静态 static sealed abstract virtual override interface new 多态|6 11 13 14 15 23 29
+#沿调用点读代码
+>interface IHit { int Apply(); }
+>abstract class Weapon : IHit
+>{
+>    protected readonly int power;
+>    protected Weapon(int p) { power = p; }
+>    public abstract int Apply();
+>    public virtual string Label() => "武器";
+>}
+>sealed class Bow : Weapon
+>{
+>    public Bow() : this(8) {}
+>    public Bow(int p) : base(p) {}
+>    public override int Apply() => power;
+>}
+Weapon w = new Bow() 先沿 this(8) 选择本类构造，再用 base(8) 初始化基类部分，调用 w.Apply() 得 8。重载按参数签名选择，override 多态派发，new 隐藏成员取决于静态类型。sealed 类禁止派生，sealed override 禁止继续重写。
+#接口与抽象类怎么选
+接口表达能力，一个角色可同时实现受伤与背包接口。抽象类可持有共享字段、构造和模板实现，非抽象子类才必须补齐抽象成员。现代 C# 提供更多接口成员形式，Unity 项目先核对语言版本与运行时支持。
+#静态初始化
+静态字段属于类型，泛型类型不同封闭参数分别拥有静态状态。静态构造由运行时触发，通常每个类型上下文一次，不能假设所有静态字段在程序启动时一起建立。Unity 组件依赖用 Awake 或显式初始化注入。
+~this 复用同类构造，base 初始化基类，virtual 提供默认行为，abstract 要求实现，override 保留派发。
+?构造函数中为什么慎用虚调用？|可能派发到尚未完成初始化的派生实现，读取到不满足约束的状态。
+@text|语言基础|字符串、异常与条件编译|把一个频繁更新的调试面板变成按需更新的面板。|gc basic async|StringBuilder string params try catch finally using 预处理|4 5 8 30
+#文本构造与分配
+string 内容不可变，Replace、Substring 等操作的结果要接住。IndexOf 未找到返回 −1。反复追加可以复用 StringBuilder，最终 ToString 仍可能分配。优先在数值改变时再生成显示文本。
+>readonly System.Text.StringBuilder sb = new System.Text.StringBuilder();
+>string JoinLines(params string[] lines)
+>{
+>    sb.Clear();
+>    foreach (string line in lines) sb.AppendLine(line);
+>    return sb.ToString();
+>}
+params 允许传多项，也可传已有数组，前一种常构造数组。共享 sb 适合单线程非重入调用。大量重复相同内容先缓存。
+#失败时必须做什么
+用 TryParse 处理预期输入失败。文件读取捕获具体异常，finally 放清理，using 用于 IDisposable。throw; 保留原异常堆栈。不要靠空 catch 吞掉存档错误。
+>#if UNITY_EDITOR
+>UnityEngine.Debug.Log("仅编辑器编译此行");
+>#endif
+~控制调用频次，再看分配。预处理在编译时选择代码，普通 if 在运行时判断。
+?为什么关闭日志后仍会分配？|参数求值在方法调用前。检查插值、装箱和参数数组，必要时把整个调用点条件编译掉。
+@generic|容器与行为|泛型、约束和协变逆变|把能共用的逻辑写一次，同时让编译器检查传入类型。|dict events types|泛型 where 泛型约束 协变 逆变 in out|17 18 34
+#类型参数能做什么
+把 T 暂时读成需要复用的具体类型。调用 Fresh<MissileData>() 时，在纸上把每个 T 换成 MissileData。再检查它是否有公开无参构造，并实现了 IReset。只要有一项不满足，问题在编译时就会暴露。
+>interface IReset { void Reset(); }
+>static T Fresh<T>() where T : IReset, new()
+>{
+>    T item = new T();
+>    item.Reset();
+>    return item;
+>}
+IReset 保证可以调用 Reset，new() 要求能公开无参构造并放在约束末尾。Unity 组件请用引擎创建。struct、class、基类、接口等限定不同能力，约束集合随编译器版本扩展，不应死记固定数量。
+#沿着数据方向读
+>IEnumerable<string> names = new List<string>();
+>IEnumerable<object> objects = names;
+>Action<object> log = x => Console.WriteLine(x);
+>Action<string> print = log;
+只生产字符串就可以把结果当 object 读取，称为协变 out。能消费任意 object 的函数也能安全消费 string，称为逆变 in。适用于声明了变体的泛型接口和委托以及引用类型转换。List<string> 不能赋给 List<object>，否则可写入整数。
+~只读输出从派生到基类，输入方向反过来。与函数参数 out、in 的按引用传递分开理解。
+?为什么 IEnumerable<int> 不能直接协变为 IEnumerable<object>？|int 到 object 涉及装箱，不属于这种引用转换。逐项转换会有额外成本。
+@dict|容器与行为|数组、List 与 Dictionary|背包显示需要稳定槽位，物品配置需要按 ID 查找。把两个需求分开选容器。|bag generic sort|哈希表 Hashtable ArrayList HashSet Dictionary List 扩容 数组|37 38 39 40
+#连续空间如何扩容
++list
+数组长度固定，下标访问通常 O(1)。List<T> 使用内部数组，Count 是有效元素数，Capacity 是容量。放不下时分配更大数组并复制，单次可能 O(n)，连续尾插均摊 O(1)。中间插删要移动后续元素。知道上限可直接传初始容量。
+#散列冲突如何处理
+>var counts = new Dictionary<int,int>();
+>counts.TryGetValue(101, out int old);
+>counts[101] = old + 1;
+>var visited = new HashSet<int>();
+>bool first = visited.Add(101);
+先用键的散列值定位桶，再按相等规则核对冲突项。常规平均查询 O(1)，大量冲突最坏 O(n)。键放入后要保持参与散列和比较的字段稳定。[] 读取缺失键抛异常，Add 重复键也会抛异常，赋值可更新。HashSet 用于去重。
+!ArrayList 和 Hashtable 使用 object，存值类型时可能装箱。Dictionary 是泛型键值集合，两者有相似用途，不能据此认为实现完全相同。枚举顺序不要当作槽位协议。
+~固定格子用数组，动态顺序用 List，配置查找用 Dictionary，只管是否出现用 HashSet。
+?字典查找为何突然失效？|排查键是否可变、Equals 与 GetHashCode 是否一致、是否使用同一种字符串比较规则。
+@queue|容器与行为|栈、队列、链表与迭代器|撤销要拿最近一步，任务队列要先处理最早一步。|dict path pool|Stack Queue LinkedList IEnumerable IEnumerator yield 迭代器 LINQ|27 41 42 43
+#顺序与代价
+栈 Push、Pop、Peek 后进先出。队列 Enqueue、Dequeue、Peek 先进先出。取前检查 Count。双向链表在已知节点处增删 O(1)，按值找节点仍要 O(n)，节点分配和访问局部性也有成本。
+>static IEnumerable<int> Positive(IEnumerable<int> values)
+>{
+>    foreach (int x in values)
+>        if (x > 0) yield return x;
+>}
+#延迟执行
+调用 Positive 先得到可枚举对象。foreach 取得枚举器，循环 MoveNext 并读 Current，到 yield 暂停，下次从后面继续。LINQ 的 Where 常延迟执行，ToList 会立即遍历并生成结果。要重复使用同一时刻的结果可显式快照。
+~队列按到达顺序，栈按最近顺序。遍历期间慎改集合结构。
+?为什么同一条 LINQ 两次遍历结果不同？|如果查询延迟执行，两次读取之间源数据发生了变化。缓存物化结果还要考虑元素是否为共享引用。
+@events|容器与行为|委托、Lambda、闭包和事件|从传一个伤害计算函数，到让血条和音效同时收到通知。|delegateLab observe bag generic|委托 Action Func Predicate event EventHandler CollectionChanged TextChanged lambda 匿名函数 闭包 订阅|1 31 32 33 35 36
+#把算法作为参数
+假设怪物有“减半伤害”的护盾。Apply 只负责把伤害交给规则，它无需知道护盾的公式。传 half 是把处理方式交出去，写 half(8) 是立即得到处理后的数字。先读最后一行，再从里向外算。
+>delegate int Rule(int damage);
+>static int Apply(int n, Rule rule) => rule(n);
+>static void Test()
+>{
+>    Rule half = x => x / 2;
+>    Func<int,int> twice = x => x * 2;
+>    Predicate<int> valid = x => x > 0;
+>    Action<int> show = x => Console.WriteLine(x);
+>    if (valid(8)) show(Apply(twice(8), half));
+>}
+先算 twice(8) 得 16，传给 Apply，half 得 8。委托是带签名的类型，可引用实例方法或静态方法。Action 没有返回值，Func 最后一个类型是返回值，Predicate 返回 bool。多播委托按顺序调用，直接取返回值只能得到最后一个结果。
+#为什么再加一层 event
+同一个 Health 对象被血条和音效系统观察。它们可以登记各自的方法，但谁都不该在外部假装“血量已经变化”。事件把订阅权留给外部，把何时通知的决定留在 Health 内。
+>public sealed class Health
+>{
+>    public int Value { get; private set; } = 100;
+>    public event Action<int> Changed;
+>    public void Hit(int damage)
+>    {
+>        int next = Math.Max(0, Value - Math.Max(0, damage));
+>        if (next == Value) return;
+>        Value = next;
+>        Changed?.Invoke(Value);
+>    }
+>}
+外部只能按公开访问器订阅和退订，无法随意覆盖或触发这个字段式事件。标准 .NET 写法是 event EventHandler<TEventArgs> Changed，回调接收 object sender 和事件参数 e。文本变化、集合变化都能表达成事件，Unity Button.onClick 使用 UnityEvent 的 AddListener。
+#闭包捕获的是变量
+>int count = 1;
+>Action read = () => Console.WriteLine(count);
+>count = 3;
+>read(); // 3
+匿名方法可写 delegate(int x) { return x + 1; }。Lambda 也能转成表达式树。for 循环创建按钮回调时在循环体内另存一份下标。需要取消时保留同一个委托实例，重新写一段相同的捕获表达式并不可靠。
+~委托定义谁可以被调用，事件约束谁能发布。检查发布者和订阅者谁活得久。
+?血条关闭后为什么角色还引用它？|检查 Health.Changed 的调用列表。OnEnable 订阅对应 OnDisable 退订。若只隐藏透明度就显式解绑。
+@refl|运行机制|反射、特性与扩展方法|用一张物品表理解运行时发现类型和编译时扩展语法的差别。|ctor save generic|Type Attribute Reflection 反射 扩展 拓展方法 IL CLR AOT JIT IL2CPP Mono|3 12 19
+#元数据与调用
+已知要检查字符串前缀，就直接调用 StartsWith。只有当方法名来自运行时配置，编译时不知道具体成员时，才需要考虑用反射去找。下面刻意绕一圈，展示反射多做了哪些工作。
+>var type = typeof(string);
+>var method = type.GetMethod("StartsWith", new[] { typeof(string) });
+>object result = method.Invoke("bag_01", new object[] { "bag" });
+typeof 引用已知类型，实例.GetType() 得实际类型。通过参数签名区分重载。Invoke 可能构造数组和装箱。特性类继承 Attribute，可描述导表列名，要有读取元数据的代码才产生实际行为。高频调用缓存委托或生成直接调用。
+#扩展方法的边界
+>public static class CountExtensions
+>{
+>    public static bool IsEmpty(this int count) => count == 0;
+>}
+扩展调用在编译期解析成静态方法，不能直接访问目标私有成员。普通参数可用 ref 或 out，接收者另有约束，如允许适用版本中的 this ref 值类型接收者。实例方法优先。
+#从源码到设备
+C# 先产生 IL 与元数据。常见桌面 CLR 可 JIT 到机器码。Unity Mono 与 IL2CPP 后端有不同限制，IL2CPP 将 IL 转成 C++ 再提前编译。只通过反射触达的成员可能被裁剪，检查 Preserve、link.xml 和目标平台 AOT 泛型实例化。
+~反射运行时读元数据，特性附加说明，扩展方法编译期绑定。
+?为什么编辑器正常，打包后找不到类型？|检查平台宏、程序集引用、代码裁剪和 AOT。用最小目标包验证，并仅保留真正依赖的反射入口。
+@async|运行机制|Task、线程与异步取消|一个 NPC 等待网络回复时，游戏需要继续渲染。|locks gc aiagent net|Task async await 线程 Thread 取消 超时 并发 多线程 lock|21
+#await 在哪暂停
+>async Task<string> ReadAsync(HttpClient client, string url, CancellationToken token)
+>{
+>    using (var res = await client.GetAsync(url, token)) {
+>        res.EnsureSuccessStatusCode();
+>        return await res.Content.ReadAsStringAsync();
+>    }
+>}
+代码需要 System.Threading、System.Threading.Tasks 与 System.Net.Http。调用同步执行到第一个尚未完成的 await，让出控制权，完成后继续。已完成的任务可能同步继续。这里 token 交给 GetAsync，取消是协作式的。复用客户端，调用方负责超时、取消及捕获异常。
+#与 Unity 配合
+NPC 在第 7 回合发出请求。回复到达时已经切到第 8 回合。即使请求成功、角色还在，旧计划也可能失效。把请求时的回合号一并保存，收到结果先比对，再改当前状态。
+协程按帧暂停，异步 I/O 等待外部结果，CPU 密集型工作可按平台支持放到工作线程。后台只操作纯数据，回到主线程再访问 Unity 对象。请求附回合序号，完成后检查是否仍有效。除事件入口外优先返回 Task，让上层 await 并处理异常。
+~异步不保证开线程。取消、超时、错误和过期结果分别处理。
+?为什么主线程 .Result 可能卡死？|主线程阻塞等任务，任务恢复又等待同一上下文。沿调用链使用 await，避免占住执行后续工作的线程。
+@solid|运行机制|SOLID 与组合设计|把会移动、能受伤、能交易拆成角色需要的能力。|strategy factory ctor|SOLID 里氏替换 开闭 单一职责 依赖倒置 接口隔离|44
+#用背包检验五个原则
+想象背包要同时支持新道具、新存档格式和自动测试。每个原则都要回答一个“改了这里，还得改哪里”的问题。
+^原则|拿背包来问|具体做法
+^S 单一职责|修改存档格式，需要改扣道具的代码吗？|把序列化放到存储层，物品数量规则留在 Model。
+^O 开闭原则|新增一种药水，原有道具分支会受影响吗？|为道具效果提供统一入口，注册新效果。注册处仍要配置。
+^L 里氏替换|换成限重背包，原调用者还能正确处理没装下的数量吗？|所有实现遵守相同的余量和错误契约。
+^I 接口隔离|只显示物品的列表，需要知道怎么删掉物品吗？|只提供读格子和订阅变化的接口。
+^D 依赖倒置|没有真实磁盘时，能测结算逻辑吗？|业务只依赖存档接口，测试时传入内存实现。
+!父类变量能装子类对象是语言能力。若父类承诺 Add 失败时返回余量，子类却吞掉物品或直接抛出未约定异常，调用仍能编译，但违反替换原则。
+#组合什么时候更合适
+可飞、可交易、可受伤是独立维度，深继承树会重复组合。给角色注入 IMove、ITrade 和 IDamageable，再按场景替换。没有第二个实现也没有测试替身需求的稳定内部逻辑可以保持简单。
+~找出变化点，写清契约，使用替身运行同一组边界测试。
+?如何测试里氏替换？|给全部背包实现传入同样的满包、部分堆叠、非法输入，验证返回值、总量守恒和事件语义。
+@delegateLab|容器与行为|逐行读懂事件与闭包|先在控制台运行这段 C#，看一次掉血如何通知两个监听者。|events observe bag|闭包错误 捕获 Lambda 订阅练习 重复执行
+#先猜输出，再看答案
+>using System;
+>class Demo
+>{
+>    static event Action<int> Changed;
+>    static void Draw(int hp) => Console.WriteLine("HP " + hp);
+>    static void Main()
+>    {
+>        int limit = 30;
+>        Action<int> warn = hp => { if (hp < limit) Console.WriteLine("低血量"); };
+>        Changed += Draw;
+>        Changed += warn;
+>        Changed?.Invoke(25);
+>        limit = 10;
+>        Changed?.Invoke(25);
+>        Changed -= Draw;
+>        Changed?.Invoke(8);
+>        Changed -= warn;
+>    }
+>}
+第 4 行的 Action<int> 限定接收一个整数且无返回值。第 9 行把匿名函数保存到 warn，后面才能用同一引用退订。第 10、11 行把两个监听者按顺序加进调用列表。
+第 12 行输出 HP 25 和低血量。第 13 行将 limit 改为 10，闭包读到的是修改后的变量，于是第 14 行只输出 HP 25。第 15 行移走 Draw，最后一次通知只输出低血量。试把第 11 行再写一遍，观察重复订阅如何改变结果。
+#纠正按钮下标全部相同
+>Action all = null;
+>for (int i = 0; i < 5; i++)
+>{
+>    int index = i;
+>    all += () => Console.WriteLine(index);
+>}
+>all?.Invoke();
+每次循环都新建一个局部 index，结果是 0 到 4。把第 4 行移进 Lambda 就变成调用时才取 i，循环已经结束，五个回调都会取到 5。把 Console.WriteLine 换为选择格子的函数，就对应背包按钮。
+~看见 Lambda 先问何时创建、捕获哪个变量、何时调用、能否解除。运行前把输出逐行写出来。
+?两个方法都想响应角色死亡，直接多呼叫一次不行吗？|直接调用适合固定依赖。事件适合独立、可增减的响应者。死亡判定和掉落提交仍要有确定顺序，不能让监听顺序隐式决定结算。

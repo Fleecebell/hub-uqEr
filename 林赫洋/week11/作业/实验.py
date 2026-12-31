@@ -23,7 +23,7 @@ except ImportError as exc:
     raise SystemExit(r"请用 D:\Miniconda3\envs\py312\python.exe 实验.py" + f"\n缺少依赖 {exc.name}")
 
 ROOT = Path(__file__).resolve().parent
-BOOK = ROOT.parents[1] / "AI课程与求职手册.html"
+BOOK = ROOT.parents[1] / "DevBase" / "course-data.zip"
 MODEL = ROOT.parents[1] / "week09/作业/models/Qwen2.5-0.5B-Instruct"
 SAMPLE = ROOT / "data/手册节选.json"
 CACHE = ROOT / "outputs/手册索引.json"
@@ -344,8 +344,16 @@ def serve(port, open_page):
     lock = Lock()
     rows = load_rows()
     runner = Harness(rows) if rows else None
-    page = BOOK.read_text(encoding="utf-8") if BOOK.exists() else sample_page(rows)
-    # 只改本机返回给浏览器的这份内容，不覆盖用户的原始 HTML。
+    if BOOK.exists():
+        # 复用知识库的课程和互动模板，仍然只在本机给本次实验生成页面。
+        from zipfile import ZipFile
+        template = BOOK.with_name("course-reader.tpl").read_text(encoding="utf-8")
+        with ZipFile(BOOK) as data:
+            page = re.sub(r"\{\{data-(lessons|aux|sizes|images)\}\}",
+                          lambda m: data.read(m[1] + ".json").decode("utf-8"), template)
+    else:
+        page = sample_page(rows)
+    # 注入作业问答组件，不写回知识库。
     page = page.replace("</body>", '<script src="/ask.js"></script></body>', 1).encode()
 
     class Handler(BaseHTTPRequestHandler):

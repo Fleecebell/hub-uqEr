@@ -1,0 +1,344 @@
+@bag|架构实战|MVC 背包系统|从捡到 3 个苹果开始，跟一遍数据如何变化、格子如何刷新，以及关闭面板后物品去了哪里。|observe events practice panel pool dict save|背包架构 库存 拾取 堆叠 移动 交换 Backpack Inventory MVC|45
+#从拾取到刷新
+第一格已有 4 个苹果，每格最多装 5 个。再捡 3 个，剩下的会去哪儿？点「拾取苹果」，再按顺序看数据、通知和刷新。关上背包再捡一次，看看重新打开后发生了什么。
++bag
+#三个角色如何分工
+Model 持有每格的物品编号和数量，执行背包容量、叠放上限等规则。苹果图标和上限属于静态配置，玩家捡到几个属于存档。多个玩家可以各持有一个 Model。
+View 收集按钮点击，按传入的数据画格子。Controller 接收意图，调用 Model，订阅数据变化并把格子副本交给 View。这里选择由 Controller 监听，View 也可以直接订阅只读模型，但同一条刷新链只留一处订阅。
+!单例、静态控制器都不是 MVC 的要求。把业务规则放进按钮脚本，拾取和读档就会绕开规则。先让无界面的 C# 测试也能运行同一份增删逻辑。
+#模型与格子
+%InventoryModel.cs
+背包满了怎么办？背包放不下时要返回剩余量交还场景。读 TryAdd 的两层循环。pass 为 0 只看已有同类，pass 为 1 才看空位。take 取空余和手上数量中的较小值。返回 0 表示全部装下。模型只传变化的下标，监听者重新读取，避免外部直接写数组。
+Move 先校验下标和数量。同类合并时允许剩余，异类只接受整格交换。两格写完才发通知，观察者不会读到改了一半的数据。拆分可用 Move(0, 3, 1)，丢弃可用 Remove(3, 1)。用药先确认目标可用，再提交扣除和效果，避免中途失败吞物品。
+#控制器与订阅
+%InventoryController.cs
+第一次点击保存源格，第二次发起整格移动。Open 先防重复，再把 Click 和 Refresh 注册给两种事件，随后逐格补画。Close 清空选择并解除引用。多人同步时还要记录选中时的版本，不能把后来换进来的物品误移动。
+#面板、场景与存档
+%InventoryView.cs
+在 Canvas 下创建面板，配置 6 个 Button 和各自的 TMP 文本，两个数组按相同顺序拖入。Awake 中用局部变量保存索引。Bind 与 OnEnable 哪个先执行都能处理。按钮与面板在这个例子里同生共灭。
+%InventoryBootstrap.cs
+把入口脚本挂到常驻激活的对象，拖入面板。将保存按钮绑定到 Save。第一次运行为空，重新进入时先校验整份存档再应用。示例合并了配置表、格子渲染和保存职责到少量文件中，扩展时可把配置抽成 ScriptableObject，另用版本号和临时文件处理存档迁移与写入失败。
+%ItemPickup.cs
+拾取物挂 ItemPickup 与勾选 Is Trigger 的 Collider2D，拖入 owner。玩家使用 Player 标签和 Collider2D，至少一方有 Rigidbody2D，碰撞层允许接触。这个单人示例靠标签识别玩家，物品类型由编号决定。满包时保留余量，腾出空间后重新进入触发区。
+~规则在 Model，输入经 Controller，View 只画格子。先叠后空，剩余量归地面。打开时订阅并全量同步，平时按索引刷新，关闭时退订。
+?背包关闭时捡到物品，重新打开为什么能看见？|模型独立于面板存活。关闭只取消通知，拾取仍修改模型。打开时从模型完整拉一次快照，弥补期间错过的通知。
+?几千个格子如何减少开销？|数据保留全量，界面只复用可视区和缓冲区格子。滚动时重新绑定下标，变更时只更新受影响的可见格，异步加载图标要校验绑定版本。
+?怎么验证没有吞物品？|测空包、差一个满格、满包、异类交换和拆分失败。拾取前的背包总量加地面量应等于拾取后的两者之和。失败分支也要断言数据未变。
+@fsm|架构实战|有限状态机 FSM|把待机、移动、攻击、死亡看成互斥状态。逐步跟踪谁负责切换，谁执行每帧逻辑。|life move aiagent strategy|FMS FSM State Machine Idle Move Attack 状态模式|64
+#先看一条状态轨迹
++fsm
+图中输入和时间推进分开操作，每次推进 0.1 秒。下面的真实脚本每帧先判断输入，再把本帧的 deltaTime 交给当前状态。
+状态属于角色，转换由条件触发。待机发现有输入就退出，移动状态接管下一次更新。攻击的计时只在进入时归位，连续按攻击不会重置。死亡拥有最高优先级。
+#控制器和状态类
+%Machine.cs
+Mode 是键，states 查具体行为，Current 指向唯一活动状态。先验证目标存在，再退出旧状态和进入新状态。Enter 初始化，Tick 推进，Exit 释放该状态拥有的监听或特效。这段代码约定 Enter 和 Exit 里不要再调 Change，代码本身没有拦住嵌套切换。如果进入攻击又立刻切死亡，把请求先记下来，等当前切换结束后按优先级处理。
+!常见写法把每个状态分成 Enter、Tick、Exit 三个阶段。这里的 Tick 由 Machine 转发。普通状态对象可以 new，依赖由构造函数传入。它们不会自动收到 Unity 的 Update。
+计时也有边界。原示例用 float 从 0.4 连减四次 0.1，实测还剩一个很小的正数，攻击可能多停一帧。现在用 double 保存剩余秒数，并判断小于等于零。若要求严格按四个模拟步结束，就直接数整数步。
+#把状态机接上 Unity
+%PlayerDriver.cs
+将脚本挂在不依赖物理碰撞的演示对象上，启用旧 Input Manager 或 Both。方向键移动，空格攻击，K 切到死亡。MoveState 收到的是移动方法，不必直接查场景。若使用动态刚体，采样输入后改在固定步更新物理，攻击动画与逻辑通过明确的命中窗口对齐。
+#换成敌人会怎样
+巡逻发现玩家进入 6 米切追击，超过 8 米才返回，两个阈值能避免在边界反复切换。进入攻击锁定目标，命中前再次判断距离。复杂组合可以拆成移动层、武器层，或引入分层状态机和行为树。
+~先判断优先级，验证目标，旧 Exit → 新 Enter → Tick。状态数据在进入时重置，不重复切同一状态。
+?为什么不用一堆 bool？|若攻击和死亡互斥，两个布尔量会允许两者同时为真。枚举只表示一个当前状态。能独立组合的状态如中毒可另建效果系统。
+?Animator 已经有状态机，为什么还写 FSM？|Animator 管动画混合与过渡，玩法层决定能否出招、何时扣血和取消。明确谁有最终决定权，可避免动画变化影响规则。
+@observe|架构实战|观察者模式与开门事件|一个按钮如何同时通知门、音效和任务系统，而不用逐个引用它们？|events bag life|observer 发布订阅 开门 事件中心 DoorEvents
+#先分清谁知道谁
+按钮知道门号和请求入口。门、音效、任务各订阅相应消息。按下按钮时，发布者沿委托调用列表逐个调用，新增记录器只需订阅。直接调用适合明确的一对一命令，广播适合一个结果有多个可选响应。
++door
+#按钮发出请求
+%StoreButton.cs
+在 Button 的 On Click 列表拖入挂有 StoreButton 的对象，选 OnClick。target 填门号。这里只发出请求，不表示动作一定成功。
+%Door.cs
+在空父物体挂 Door，子物体包括门板和碰撞体，拖给 panel。启用时监听，停用时解除。问号表示没有监听者就跳过。只关子物体能让父节点继续接收消息。若脚本直接把自身停用，它将无法再靠同一个监听打开自己。
+#请求和事实的区别
+当开门要求钥匙时，由一个控制器验证条件并改变门的逻辑状态，成功后再发 Opened 供任务计数。若直接把 Requested 当成完成事件，没钥匙也会涨进度。静态类没有实例，别把静态事件中心叫作单例对象。跨场景应明确事件作用域。
+!长寿命发布者会通过委托保留订阅者的托管引用，可能造成无效回调和滞留。销毁 Unity 原生对象与回收托管包装对象是两件事。如果双方一起失去所有外部引用，循环引用本身并不必然泄漏。
+~一个状态变化通知多个观察者。先订阅，再发布，按生命周期退订。请求和完成使用不同语义。
+?为什么重开面板后一次点击响三次？|检查每次显示是否重复 +=，关闭路径是否真的调用了 -=。只改 CanvasGroup 不会触发 OnDisable。记录订阅次数，重复开关十次验证。
+?事件是异步的吗？|这里 Invoke 在调用线程依次执行，慢监听会拖慢发布者。若某个监听抛出未处理异常，后续调用也可能中断。
+@pool|架构实战|对象池与子弹复用|当每秒生成几十颗子弹，先区分创建成本、活跃更新成本与空闲内存。|gc profiler factory events|对象池 ObjectPool Get Release 子弹 预热 频繁创建销毁子弹 复用
+#借出和回收
++pool
+Instantiate 要创建对象、复制组件并执行初始化，Destroy 会安排销毁并触发清理。短时间密集调用可能让主线程和内存分配都出现尖峰。让 8 个空闲对象同时服务 12 次请求，池空就需要再建 4 个。归还时超出空闲上限的实例会被销毁。预热应同时借出一批再归还，否则可能一直取到同一颗。按每秒发射量乘平均寿命估计稳态在场数，再实测峰值。
+#创建池与发射
+%BulletPool.cs
+使用提供 UnityEngine.Pool 的版本。把 BulletPool 挂在固定且缩放为 1 的节点上，拖入根节点默认停用的 Bullet 预制体，按钮绑定 Fire。构造参数分别负责创建、获取回调、归还回调、超量销毁、重复检查、内部初始容量和最大空闲数。8 的容量本身不创建子弹，下面两个循环才预热。
+#回收前清理什么
+%Bullet.cs
+Launch 先写入位置、速度和寿命再激活。超时和命中都经过 Finish，leased 防同一次借出重复归还。切勿在 OnDisable 再无条件 Release。池随固定父节点一并销毁，Clear 只清空闲对象。
+若要测碰撞，在预制体上配置 2D 触发器，确保一方有 Rigidbody2D；高速物理弹可换用固定步刚体运动和扫掠检测。拖尾、目标、事件、补间、异步回调都应重置。旧回调可携带租用序号，过期直接丢弃。
+#把模式搬到其他对象
+怪物归还时清掉仇恨和状态，特效停止并清粒子，伤害数字重置透明度与缩放。UI 列表项要换数据、图标和索引。不同预制体独立成池。比较相同刷怪序列的峰值帧耗时、GC.Alloc 和常驻内存，预热耗时单列。
+~用额外常驻内存换取较少的创建销毁。Get 时初始化，Release 前清理，超过上限再销毁。
+?池子越大越好吗？|低频大对象长期闲置会占内存。容量结合使用峰值、冷却时长和切场景策略决定，必要时限制同时在场数。
+?为什么子弹换目标后还会被旧计时器回收？|旧任务捕获了同一对象引用。归还时取消任务，借出时更新版本号，回调同时校验引用和版本。
+@factory|架构实战|单例、工厂与依赖注入|加载配置、选择怪物种类、限制实例数量是三件不同的事。|pool solid bag|懒汉 饿汉 singleton 简单工厂 工厂方法 抽象工厂 依赖注入
+#谁拥有唯一实例
+把问题落在配置表上。启动时一定要用，就可以在类型初始化时创建静态只读实例，通常称为饿汉式。图鉴很少打开，想等玩家第一次查看再加载，就用懒汉式。下面先读 Instance，再找 lazy.Value 如何触发构造。
+普通类可用私有构造限制外部 new。静态只读字段在类型初始化时创建，Lazy<T> 把实际创建推迟到首次读取 Value。仅把构造函数设私有还没有提供访问入口，也没有声明对象的作用域。
+>public sealed class Catalog
+>{
+>    private Catalog() {}
+>    private static readonly System.Lazy<Catalog> lazy =
+>        new System.Lazy<Catalog>(() => new Catalog());
+>    public static Catalog Instance => lazy.Value;
+>}
+Unity 组件通过场景、预制体或 AddComponent 获得。在 Awake 检查重复实例，明确是否跨场景，OnDestroy 只清理指向自身的静态引用。关闭域重载时要显式重置静态状态。测试两个背包更适合分别注入模型。
+#谁决定具体类型
+简单工厂集中 switch，增加类型常要改分支。工厂方法由派生创建者重写构造步骤，抽象工厂创建一组相容产品，例如冰原怪物和冰原特效。下例采用注册表，每个创建函数可以实例化，也能从池取得。
+>var factories = new Dictionary<string, Func<GameObject>>();
+>factories["slime"] = () => UnityEngine.Object.Instantiate(slimePrefab);
+>if (factories.TryGetValue(kind, out var spawn))
+>    spawn().transform.position = point;
+#打开扩展点
+刷怪器只依赖生成接口，由关卡入口传入工厂。增加一种怪物可只加注册项，不改刷怪循环。工厂处理拿到哪类对象，对象池处理能否复用，单例处理生命周期，三者可以独立组合。
+~先确认需要哪一种变化。单例管唯一性，工厂管创建，注入让依赖可替换。
+?总厂加子厂一定满足开闭原则吗？|看增加类型时原业务是否仍需编辑。总厂硬编码所有子厂时仍然会改动。注册和数据配置把变化集中到入口。
+@strategy|架构实战|技能、Buff 与战斗模式|用一次火球攻击区分策略、命令、状态、装饰器与数据驱动。|fsm solid factory bag|技能系统 策略 命令 适配器 建造者 装饰器 Buff MVP MVVM ECS
+#一次技能释放
+场景里有两只怪物，用的是同一种火球术。A 刚刚施放，B 应当还能施放。把剩余冷却写进共享配置，会让 B 也进入冷却。要把不变的技能定义和每个角色自己的施法状态分开。
+配置存冷却和基础伤害，角色实例存剩余冷却与目标。输入生成施法命令，控制器检查当前状态和资源，再调用伤害策略，最后发布命中结果。暴击随机种子和实际结算值需要记入回放。
+>Func<int,int> armor = raw => Math.Max(0, raw - 5);
+>Func<int,int> vulnerable = raw => armor(raw) * 2;
+>int result = vulnerable(20); // (20 - 5) × 2 = 30
+#变化发生在哪
+策略通过替换算法改变伤害计算。装饰器在原计算外叠加效果。先减甲再翻倍得 30，反过来得 35，因此 Buff 要规定顺序、层数、到期和刷新规则。命令封装一次操作及参数，方便排队或回放。撤销还要保留之前的数据。
+适配器把新旧输入接口转换成统一命令。建造者分阶段收集范围、元素、特效，构建前统一校验。状态模式根据当前阶段决定允许的操作。大批同类实体可用 ECS 把数据组件与处理系统分开，结合 Profiler 验证收益。
+#面板怎么刷新
+MVC 可让控制器协调模型和视图。MVP 常由 Presenter 面向视图接口主动更新，便于用假面板测试。MVVM 常由视图绑定可观察属性和命令，省掉部分手写同步，需要管理绑定释放与更新成本。按项目约定画出实际数据流。
+~命令保存一次请求，策略替换算法，状态约束行为，装饰器叠加能力。
+?持续伤害每帧减一个固定数会怎样？|高帧率机器扣得更多。按累计时间处理固定结算间隔，定义卡顿时补算次数的上限，销毁或回收时移除计时任务。
+@profiler|性能优化|Profiler 定位卡顿|60 FPS 留给一帧的预算约为 16.67 ms。找一帧 42 ms 的尖峰，沿时间轴确认是谁在做事，谁在等。|gc batch ui pool|性能分析 CPU GPU Timeline Hierarchy GC.Alloc BeginSample ProfilerMarker 耗时 帧率 卡顿
+#从现象定位到具体帧
+固定设备、画质、场景和操作路线。先在目标平台 Development Build 连接 Profiler，预热后录一段正常帧和卡顿帧。编辑器适合快速找线索，正式结论要回目标机复测。Deep Profile 会改变开销，只在小范围定位。
+CPU Usage 的 Timeline 展开主线程、渲染线程与工作线程，观察谁先开始等待。Hierarchy 的 Total 包含子调用，Self 排除子调用，Calls 是调用次数，GC Alloc 表示这段采样中记录的托管分配量。等待可能来自同步、帧率控制或 GPU，不能把等待时间直接算成 CPU 算法慢。
+#自己标出一段代码
+>using UnityEngine.Profiling;
+>// 以下放在需要测量的方法内
+>Profiler.BeginSample("Bag.Refresh");
+>try { RefreshInventory(); }
+>finally { Profiler.EndSample(); }
+在 CPU Usage 中搜索 Bag.Refresh，展开其父调用。BeginSample 之后即使提前 return 也由 finally 收尾。不要跨 yield 和 await 保留同步采样区间。相比逐行打日志，这里能看到嵌套关系和样本耗时。
+>using Unity.Profiling;
+>// 在类里声明一次
+>static readonly ProfilerMarker Refresh = new ProfilerMarker("Bag.Refresh");
+>void RepaintBag()
+>{
+>    using (Refresh.Auto()) { RefreshInventory(); }
+>}
+#半小时后越来越卡
+对比开局和第 30 分钟相同位置的帧。若 Calls 随打开面板次数增长，查监听和隐藏脚本。若分配高且周期出现回收峰，抓分配调用栈。若内存持续涨，Memory Profiler 两次快照对比对象数量与引用链。GPU 慢时先做降分辨率对照，再用 Frame Debugger 查透明层和重复绘制。
+~复现 → 目标机采样 → 对照正常帧 → 定位线程和调用链 → 单变量修改 → 同路线复测帧时间分布。
+?Total 8 ms 而 Self 0.2 ms，先改哪？|展开子调用找占比大的工作，结合 Calls 区分单次慢和次数多。不要把有包含关系的父子耗时相加。
+?怎么证明优化有效？|同设备同负载记录多轮，比较中位数、最慢 1% 附近的帧耗时和峰值内存，同时核对画面与逻辑正确。
+@gc|性能优化|GC、协程与日志开销|先分清创建托管对象、对象失去引用、回收器执行三件事。一次分配不会必然触发一次回收。|profiler pool types text async|垃圾回收 装箱 字符串 Debug.Log 关闭日志 logEnabled WaitForSeconds GC Alloc StartCoroutine 协程 iterator|2
+#哪些操作需要排查
+先问两个不同的问题。每帧分配了多少新内存，决定了分配压力。旧对象还被谁引用，决定了它现在能不能被回收。每帧临时分配 1 KB，以 60 FPS 跑一分钟，累计产生约 3600 KB 的分配量，常驻内存不一定增长同样多。
+引用类型实例、临时数组、装箱、捕获变量的闭包和动态拼接字符串都可能产生托管分配。局部 new Vector3 通常只构造值，放入 object 时才会发生装箱。Unity 的原生资源另有所有权，Destroy 与托管回收时间不同。
+!SetActive 本身不能作为一定有 GC 的依据。检查触发的 OnEnable、OnDisable、UI 布局与业务分配。对象池只减少部分重复初始化，过大的池会长期持有内存。Unity 的 GC 策略不要直接套桌面 .NET 的分代模型。
+#协程到底分配了什么
+包含 yield 的迭代器方法调用通常生成保存状态和跨帧局部变量的对象。StartCoroutine 驱动它直到第一次挂起。后续由主循环恢复，重计算仍可能卡主线程。yield return null 等下一帧，返回数字不能用来表示等待若干秒。
+>private static readonly WaitForSeconds Gap = new WaitForSeconds(0.5f);
+>IEnumerator Pulse()
+>{
+>    while (true) {
+>        RefreshStatus();
+>        yield return Gap;
+>    }
+>}
+可缓存固定时长的 WaitForSeconds，按缩放游戏时间等待，恢复发生在满足条件后的帧。变化时长用独立计时器。WaitForSecondsRealtime 依赖真实时间且含等待状态，避免多协程共用同一个可变指令。WaitUntil 依赖条件委托，也留意捕获。停止时保存启动返回的 Coroutine 句柄。
+#怎样关闭 Debug.Log
+>Debug.unityLogger.logEnabled = false; // 同时影响该日志器的警告和错误
+发布版想保留报错，保持日志器启用，改用级别过滤。即便关闭输出，普通方法的参数也会先求值。
+>Debug.unityLogger.logEnabled = true;
+>Debug.unityLogger.filterLogType =
+>    Debug.isDebugBuild ? LogType.Log : LogType.Warning;
+若调试字符串很贵，用条件方法封装，未定义相应符号时调用点和参数求值一起省掉。保留关键异常，日志参数里不要放必须执行的业务操作。
+>[System.Diagnostics.Conditional("UNITY_EDITOR")]
+>[System.Diagnostics.Conditional("DEVELOPMENT_BUILD")]
+>static void Trace(string msg) => UnityEngine.Debug.Log(msg);
+~分配看 GC.Alloc，回收看帧峰，长期持有查引用链。关闭输出仍可能先构造参数。
+?为什么缓存等待对象后仍有分配？|每次启动的迭代器、协程内部临时集合和日志仍可能分配。把启动与多次恢复分开采样。
+@batch|性能优化|Draw Call 与合批|CPU 组织绘制命令，GPU 处理顶点、片元等工作。合批是否值得，要先看瓶颈在哪一侧。|ui render profiler|合批 DrawCall Batches SetPass GPU Instancing SRP Batcher 材质 图集
+#三种计数不能互换
+Draw Call 表示一次提交绘制的调用。Batch 是引擎组织的绘制批，受渲染路径影响。SetPass 关注切换和准备着色器 Pass 等状态的开销。一个物体可能因阴影和多个 Pass 被画多次。100 个物体无法直接推算出固定的调用次数。
+#选哪条渲染路径
+静态合批可为不相对运动的几何组织共享缓冲，代价是额外内存。动态合批在支持的管线中用 CPU 变换小网格，现代平台可能得不偿失。GPU Instancing 让许多同网格同材质实例共享提交，用实例参数表示位置颜色。SRP Batcher 复用兼容 Shader 变体的状态准备，调用数可以不变。
+渲染管线、材质属性、光照数据和排序都会影响选择。用 Frame Debugger 对照相邻绘制，检查 Shader、纹理、关键字和破批原因。在目标机再比较 Render Thread 和 GPU 时间。
+#用一排树做实验
+放置相同树木，先使用共享材质，再为每棵树访问 renderer.material 改色，检查材质实例数和绘制事件。需要差异时评估实例属性与管线兼容性。盲目合并超大网格还可能让不可见部分失去细粒度剔除。
+~少提交、少切换、少算像素是三种目标。合批主要关注前两者，Overdraw 关注同一像素反复处理。
+?Draw Call 降了但帧率没变？|可能受帧率上限、GPU 填充、主线程逻辑或同步限制。对照帧时间及 GPU 耗时，检查是否用更多顶点换了更少提交。
+@ui|性能优化|UGUI 合批与 Canvas 拆分|同一张图集里的两个图标为什么仍会被拆成两批？先看它们之间有没有必须按顺序画的文字。|batch hide profiler bag|UI 优化 Canvas 动静分离 Overdraw Rebuild Layout 图集 合批 RectTransform
+#图集、层级和重叠
++ui
+把图标 A、文字 B、图标 C 按次序画。若 B 与两边都重叠且使用不同材质，就不能随便把 C 挪到 B 前。图集只解决纹理兼容的一部分；字体材质、遮罩、Canvas 边界等同样会拆分。父节点相同并不能保证同批。
+Overdraw 表示同一个像素被重复覆盖。哪怕同一批画了十层半透明图，像素仍可能多次混合。用场景视图 Overdraw 找覆盖，再看 Frame Debugger 的实际事件。不要为了合批破坏视觉层级。
+#一次改变会触发哪些工作
+布局计算决定尺寸与位置，Graphic 重建可更新顶点或材质，Canvas 还要整理可批绘制的数据。某元素变化可能让所在 Canvas 重新分析批次，不等于所有控件每次都重新生成网格。即使布局没变，可见 UI 仍参与帧渲染。
+#按更新频率拆分
+静态背景放主 Canvas，把每帧移动的血条和飘字放在子 Canvas，背包独立按需更新。子 Canvas 隔离批次重建，但跨边界无法合批，父级布局、尺寸或缩放变化仍可传导。避免每个格子一个 Canvas。
+分别测试单 Canvas 和分区方案，固定 100 个图标只动 1 个，比较 Canvas.BuildBatch、布局、顶点与批次。减少深层嵌套 LayoutGroup，装饰图关闭 Raycast Target，不交互的 Canvas 不必放 GraphicRaycaster。
+~图集看纹理，批次看兼容和排序，Overdraw 看像素覆盖，动静分离看变化范围。
+?同父节点文字一定能合批吗？|不能保证。看字体图集、材质、裁剪、层级与中间重叠元素。调整顺序后通过帧调试器确认图像仍正确。
+@hide|性能优化|UI 显隐、遮罩与文字|临时淡出、关闭整页、永久移除需要不同的生命周期。|ui gc life|CanvasGroup Canvas Group Alpha Outline Mask RectMask2D Auto Size 打字机 TMP 鼠标|66 67
+#根据是否还要运行选择
+^需求|先尝试|还要处理什么
+^淡出两秒|CanvasGroup.alpha|透明度归零后检查射线与交互
+^暂时停画|禁用独立 Canvas|其他脚本、输入及子画布可能仍在运行
+^关闭整页|SetActive(false)|重开时同步数据，按需要重启协程
+^频繁复用|缓存面板或池化条目|回收时退订、取消请求、清理临时状态
+用于淡出时设置 CanvasGroup.alpha，同时关闭 interactable 与 blocksRaycasts，淡入时恢复。透明不保证脚本、射线和布局停工。移出屏幕也可能继续更新。禁用独立 Canvas 组件可停止该画布出图并保留几何数据，检查子 Canvas 和业务脚本是否仍在运行。
+彻底挂起层级可用 SetActive(false)，会触发 OnDisable 并停止该对象上的协程。禁用单个 MonoBehaviour 与隐藏整个 GameObject 不同。长期不用的内容可释放，高频反复开关先缓存。若只改透明度，应显式调用 Controller.Close。
+#遮罩和轮廓
+矩形滚动窗口优先评估 RectMask2D，按矩形裁剪兼容的 UI。异形裁剪可用 Mask，涉及模板写入与恢复。传统 UGUI Outline 通过增加偏移顶点形成边缘，会增加几何和填充工作，未必多一次绘制。TMP 材质描边另看着色器及材质实例。
+Auto Size 在适配字号时可能多次计算布局，固定尺寸且频繁变化的数字优先定字号。多语言超长文本可以保留自适应并限制范围。
+#修正打字机脚本
+>IEnumerator Show(TMPro.TMP_Text label, string line, float interval)
+>{
+>    label.text = line;
+>    label.maxVisibleCharacters = 0;
+>    label.ForceMeshUpdate();
+>    int count = label.textInfo.characterCount;
+>    var delay = new WaitForSeconds(interval);
+>    for (int i = 1; i <= count; i++) {
+>        label.maxVisibleCharacters = i;
+>        yield return delay;
+>    }
+>}
+比起每步 Substring，这里只提交一次完整文本。重新开始前停止旧协程，跳过时直接显示全部。悬停提示可实现 IPointerEnterHandler 和 IPointerExitHandler，核对 EventSystem、Raycaster 与遮挡层。
+~淡出处理透明与输入，挂起管理生命周期，关闭渲染可单独停 Canvas，释放要检查引用。
+?面板看不见却挡住按钮怎么办？|查透明 Graphic、CanvasGroup 的 blocksRaycasts、子节点忽略父组和其他覆盖层。用事件系统实际射线结果定位。
+@life|引擎与玩法|生命周期与物理步长|脚本收到哪些消息取决于激活状态、启用状态和时间步长。|fsm gc observe|Awake OnEnable Start FixedUpdate Six Update Update LateUpdate OnDisable OnDestroy 生命周期 MonoBehaviour
+#从挂载到销毁
+GameObject 是容器，Transform 记录空间关系，MonoBehaviour 接收引擎消息。首次激活时 Awake 缓存自身组件；每次可用时 OnEnable 订阅；首次启用后的第一轮 Update 前 Start 做跨对象初始化。停用触发 OnDisable，曾经激活过的对象被销毁时可收到 OnDestroy。
+!原笔记中的 Six Update 应为 FixedUpdate。Start 通常只跑一次，重新启用不会再跑。不同对象的同名回调不要依赖偶然次序。运行时创建或初始停用也会改变可观察顺序。
+#一帧可以有几次物理更新
++life
+通常在 Update 采输入，FixedUpdate 推进刚体，LateUpdate 在角色更新后跟随相机。固定更新消耗累计的游戏时间，卡顿时可能补多步，也可能受最大步长限制。速度乘秒数得到位移；Unity 的一些物理 API 已按步长积分，别重复乘。
+#特殊的空引用
+UnityEngine.Object 的托管包装对象可能还在，但原生对象已销毁。Unity 重载的 == null 会检测这种情况，?. 和 ?? 使用 C# 引用空判断，不能直接替代。Destroy 通常在当前更新循环后生效，需立即阻止重复交互时先置业务标志。
+~Awake 缓存，OnEnable 绑定，Start 初始化协作，FixedUpdate 物理，Update 输入，LateUpdate 跟随，OnDisable 解绑。
+?为什么快速按键偶尔丢失？|固定步本帧可能没发生。Update 缓存按下事件，在下一次物理步消费一次。多次有意义的操作用队列而非单个布尔值。
+@move|引擎与玩法|角色移动、输入与碰撞|按住两个方向时向量长度变成 √2。限制最大长度，保留摇杆轻推的强度。|life fsm math camera|2D 物理 触发器 碰撞检测 输入 Rigidbody2D CharacterController|62 63 65 68
+#读输入和推进刚体
+>Vector2 wish;
+>void Update() {
+>    wish = Vector2.ClampMagnitude(new Vector2(
+>        Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical")), 1f);
+>}
+>void FixedUpdate() {
+>    body.MovePosition(body.position + wish * speed * Time.fixedDeltaTime);
+>}
+示例使用旧输入系统，body 为缓存的运动学 Rigidbody2D，按碰撞需求配置接触。当前按住且上一帧未按就是上升沿。新 Input System 可绑定 Move 和 performed 事件。3D CharacterController.Move 接收位移，重力需要自行累计。
+#为什么收不到触发
+先选对 2D 或 3D 物理世界，检查两边碰撞体是否启用、层矩阵、至少一方的物理体与刚体配对规则。勾 Is Trigger 用 OnTriggerEnter2D(Collider2D other)，实体接触用 OnCollisionEnter2D(Collision2D hit)。3D 去掉 2D 后缀，类型也要改。
+高速弹在两次离散检测间可能跨过薄墙。缩短步长会增加 CPU 开销，可评估连续碰撞或在上一位置和当前位置间做投射。用 LayerMask 筛层并限定距离。
+~采样与物理解耦，限制对角速度，分清触发与接触，再查物理世界和层。
+?Normalize 和 ClampMagnitude 有何差别？|小于 1 的非零向量归一化也变成单位向量。限制最大长度可保留小幅输入。
+@camera|引擎与玩法|镜头、动画与游戏 3C|玩家说“走路发飘”，可能是镜头滞后、动画滑步或输入曲线的问题。|move math design|Camera Cinemachine Animator Root Motion Lerp 平滑跟随|60 61 108 109
+#先隔离角色与相机
+把相机临时固定，先看角色自己是否抖动。如果固定后角色平稳，再看跟随逻辑是否在读取上一帧的位置。这样一次只改变一个条件，能把相机、输入与刚体更新时序分开。
+关掉平滑，用固定镜头测从按键到角色位置变化，再打开跟随检查滞后。世界目标点 = target.position + offset；角色车尾视角可用 target.TransformPoint(localOffset)。鼠标水平角累积，俯仰角限幅。Cinemachine 可配置跟随、阻尼与镜头切换，组件名随包版本变化。
+>void LateUpdate() {
+>    float t = 1f - Mathf.Exp(-damping * Time.deltaTime);
+>    transform.position = Vector3.Lerp(transform.position, target.position + offset, t);
+>}
+反复从当前位置 Lerp 是指数逼近。要匀速用 MoveTowards，要固定时长用固定起点和 elapsed/duration。跟随刚体抖动时检查插值和更新阶段。
+#动画由谁驱动位移
+Clip 保存随时间变化的曲线，Animator Controller 用参数、状态和过渡组合片段，Blend Tree 可以按速度混合走跑。Avatar 使兼容人形骨架间重定向，IK 反求关节姿态适配脚底。明确由脚本还是 Root Motion 主导位移，避免重复相加。
+~3C 是角色、控制、镜头的反馈关系。先拆开验证，再同步输入、位移与动画。
+?动画事件可以直接结算伤害吗？|本地原型可用来标记时机。混合、打断和联机回放要校验攻击编号、有效窗口与是否已结算。
+@render|引擎与玩法|渲染流水线与图形学|从一个三角形走到屏幕像素，理解坐标、深度、纹理和透明混合。|math batch profiler ui|Shader Mesh GPU MVP 光栅化 纹理 Mipmap URP HDRP
+#顶点走过的空间
+想象角色手上有一把剑。剑尖相对剑柄的位置是模型坐标，挂到角色手上后得到世界坐标。相机跟角色一起向右走时，世界坐标变了，剑尖在屏幕上却可以留在原处。观察矩阵就是把世界重新表达为“从相机看过去”。
+Mesh 保存顶点、索引、法线与 UV，材质给 Shader 提供参数。以列向量记法，P·V·M·p 先由模型到世界，再到观察空间、裁剪空间，裁剪和透视除法后映射到屏幕。光栅化生成片元并插值属性，片元着色器采样纹理和计算光照，配合深度、模板、混合等测试和写入。
+#透明为什么麻烦
+不透明表面通常写深度，可挡住后面片元。半透明常关闭深度写入，依赖从后往前的顺序。普通非预乘透明混合为 前景 × α + 背景 × (1−α)，交换顺序会改变颜色。阴影贴图从光源视角再绘制深度，增加额外工作。
+#带宽与管线
+完整 2D Mipmap 链约为原纹理的 4/3，远处选小层可减少闪烁与采样压力。纯屏幕 UI 可按缩放需求决定是否保留。Built-in 为内置管线，URP 侧重跨平台，HDRP 提供高规格光照特性。切换前核对 Shader、材质、后处理与目标硬件。
+~几何看顶点与剔除，像素看分辨率和过绘，提交看批次与状态。逐一降档对照。
+?降分辨率后明显变快说明什么？|提示像素着色、带宽或后处理可能受限。分别关闭透明特效和全屏处理，再用 GPU 时间确认。
+@save|工程实践|资源、配置表与存档|从 Excel 读到一把武器，背包只记录 ID，显示时按地址取图标。|bag async gc|Excel Resources Addressables AssetBundle ScriptableObject 存档 场景索引|58 69
+#分开配置与进度
+当你把药水描述从“回血”改为“回复 10 点生命”，旧存档不必逐份改文字。配置表按 ID 101 存名字、效果和图标。玩家存档只记第 3 格是 101、数量 2。若新版本删掉了 101，读档应先做迁移或给出明确占位，防止静默丢失道具。
+编辑期用 ExcelDataReader 等工具导表，检查空 ID、重复键、非法上限、跨表引用，导出 JSON 或 ScriptableObject。运行时按 ID 建字典。存档另存版本号、格子和数量，写到 persistentDataPath，保留旧版本备份，校验后替换。不要把改动资产当作玩家持久化。
+#图标什么时候卸载
+Resources 按路径取打包资源，小原型容易上手。AssetBundle 按包管理文件及依赖，需明确加载顺序和版本。Addressables 在地址之上管理依赖与引用，获取句柄要有对应释放点。手动 Instantiate 后仍需保证原资源句柄覆盖实例使用期；用 InstantiateAsync 创建则配套 ReleaseInstance。
+界面滚动时，同一格可能已换物品。异步完成先校验请求版本，过期结果只释放。引用降到零后同包其他资源仍可阻止立即回收。按共同生命周期分包。
+#场景与构建
+SceneManager.GetActiveScene().buildIndex 取得活动场景的构建索引，调整构建顺序后索引会变化。正式存档用稳定标识。异步切场景时分阶段预加载、激活和释放旧资源。资源更新依赖目录和版本，逻辑热更还涉及 AOT、平台政策与兼容验证。
+~配置按 ID 复用，存档记录差异，资源由生命周期明确的持有者管理。
+?切场景后贴图还在内存怎么办？|查静态引用、对象池、未归还句柄和共包依赖。对比切换前后快照的引用链。
+@design|工程实践|从游戏创意到可测的原型|把阅读笔记里的游戏设计文档缩成一个可验证的玩法问题。|camera bag aiagent|GDD 创意 叙事 游戏设计 文档 Git 工程协作|104 105 106 107 110
+#用一句话描述循环
+玩家在四个地点间收集线索，判断谁的口信可信，决定是否赴约，再看到关系变化。先用一对 NPC、一条失效消息和两种结局验证理解。角色想要什么、受到什么阻碍、行动造成什么结果构成叙事骨架。
+#一页 GDD 包含什么
+写清目标玩家、核心动作、成功和失败条件、镜头输入、数据表、反馈、异常路径与验收办法。给策划一条可改参数，给程序一条完整数据流，给美术列状态资源，给测试一例边界。记录试玩者是否在无提示时能讲出失约原因。
+#提交与复现
+Unity 协作提交 Assets 和对应 .meta、Packages、ProjectSettings，忽略可再生成的 Library、Temp。移动资产保留 GUID。减少多人同时修改大场景，用 Prefab 拆分所有权。提交前从干净工作区验证丢失引用、构建场景和目标平台。
+~先做最小可玩循环，记录可观察行为，再决定扩大范围。
+?怎么讲个人贡献？|说明自己提出的问题、实作或修改的模块、验证证据、尚未解决的边界。把工具辅助与独立完成部分分开。
+@aiagent|工程实践|AI 小镇与 NavMesh 寻路|从「去公园见面」到角色抵达，模型决定意图，游戏维护事实与可执行动作。|path fsm async memory|NavMesh Agent 游戏AI 自主决策 行为树 NPC DeepSeek 项目面试|59
+#从目的地到路径
+笔记中的 NevMesh 应为 NavMesh。旧 Navigation 面板流程与 AI Navigation 包分开。使用 Surface 的场景配置可行走几何与层，按代理半径、坡度和台阶烘焙，跨越断点配置 Link。先确认代理贴在网格上，再调用 SetDestination。等待 pathPending 结束后还要判断路径状态和剩余距离。
+2D XY 小镇可直接选格网 A*，若用导航网格先验证平面和收集源，不能假定 2D 碰撞体自动参与默认 3D 烘焙。FSM 管执行，行为树的选择节点尝试可用分支，顺序节点按步骤推进，效用评分比较饥饿与赴约需求。
+#已经描述的项目与下一步
+按你的描述，角色能读游戏时间，在四地间移动、决策和对话。面试演示选一个能复现的片段，记录输入时刻、决策结果、目标点与实际到达。没有拿到 Unity 项目源码，以下是设计建议。
+提出 Move(placeId) 后，客户端验证目标白名单、营业时间和路径。请求带 NPC、回合号和世界版本，返回过晚就忽略。到达由实际运动状态确认，失败写原因并尝试替代。对话中的约定须双方确认，记实际发生与听说的来源，避免角色全知。
+#如何做对照
+固定初始居民、时间和同一组约定，比较有无记忆检索的履约率、错误目标率、每个游戏日请求量与延迟。单独统计接口失败。保留失败轨迹，不把计划写成已经验证的成绩。
+~意图 → 合法性 → 寻路执行 → 结果回写。关联 NPC、时间与回合号。
+?两个 NPC 同时抢最后一个座位？|由权威世界层原子检查并预留，带超时和取消。第二个请求得到明确失败结果后重排计划。
+@practice|工程实践|背包到战斗的联调练习|用一把消耗弹药的武器连起背包、状态机和对象池。每一次练习只改变一个条件。|fsm bag pool events profiler|项目实战 代码练习 背包状态机 武器 架构测试
+#场景怎么搭
+建立空 2D 场景和 EventSystem，Canvas 内放带 InventoryView 的面板。将六组按钮和文字按相同下标绑定。把 InventoryBootstrap 放在独立根对象，指定面板。地面放带 ItemPickup 的道具，先用 itemId=1 充当弹药。按背包章节检查刚体和触发器。背包面板关闭后仍要保留入口对象。
+在玩家上挂 PlayerDriver。另建一个不随玩家移动的池节点，挂 BulletPool 并指定已停用的预制体。原始 Fire 从池节点发射，接入后应从枪口发射，保留固定池父节点，避免飞行中的子弹跟着玩家转。
+#给对象池增加带起点的接口
+>public void FireAt(Vector3 origin, Vector3 direction)
+>{
+>    Bullet b = pool.Get();
+>    b.Launch(this, origin, direction.normalized * 10f);
+>}
+把这段放进 BulletPool 类。用相同的子弹实例轮流从两个位置发射，确认旧位置和速度不会残留。先确保预制体、对象池和发射点已经准备好，若发射有失败路径，要让接口报告失败并回滚扣除。
+#在状态进入时只结算一次
+>public sealed class Weapon
+>{
+>    readonly InventoryModel bag;
+>    readonly System.Action fire;
+>    public Weapon(InventoryModel bag, System.Action fire)
+>    {
+>        this.bag = bag;
+>        this.fire = fire;
+>    }
+>    public bool TryFire(int slot)
+>    {
+>        if ((uint)slot >= bag.Size || bag[slot].id != 1) return false;
+>        if (!bag.Remove(slot, 1)) return false;
+>        fire();
+>        return true;
+>    }
+>}
+在场景入口 Start 里构造 new Weapon(owner.Bag, () => pool.FireAt(muzzle.position, muzzle.right))，把 Weapon 引用传给攻击状态。把原先 0.4 秒的 Enter 改为 left = weapon.TryFire(0) ? 0.4f : 0f，失败后在 Tick 退出。这里只演示固定使用第 0 格，做成正式功能时将弹药栏或查找逻辑独立出来。
+#怎样验证每个模块的责任
+不挂 Unity 组件也能测扣除。给 Weapon 注入记录次数的 Action，初始格子有 2 个，连续调用 3 次，期望 true、true、false，计数为 2。再回 Unity 按住攻击一秒，验证只有按下瞬间触发一次。关闭面板再攻击，重开后核对数字。若弹药少了两次，先看 Enter 是否重入、按钮是否重复注册。
+~沿输入、状态、规则、表现四个阶段记日志。纯 C# 验证不变量，Unity 验证实际绑定与时序。
+?怎样避免动画和逻辑各扣一次弹？|规定一次施法只有一个结算入口和一个攻击编号。其他系统消费成功通知，只更新表现。需要弹道到达时才结算伤害则另存命中状态。
+@panel|工程实践|UI 管理、列表与输入路由|把界面显示、返回键、异步图标和数据绑定分成可检查的步骤。|bag hide ui save|UI管理器 UI框架 虚拟列表 滚动 ScrollRect RectTransform 锚点 Canvas Scaler
+#坐标与适配
+Anchor 描述相对父矩形的参考点或拉伸区间。Pivot 表示自己的旋转和缩放中心。锚点重合且居中时，anchoredPosition 表示自身枢轴离该点的偏移。锚点分离时改用左右上下偏距理解宽高。Canvas Scaler 可选按参考分辨率缩放，分别测宽屏与窄屏。
+屏幕点转面板局部坐标用 RectTransformUtility.ScreenPointToLocalPointInRectangle。Overlay 传空相机，其他模式用对应事件相机。成功落在平面上不代表位于矩形内部，还要检查 rect.Contains。
+#窗口打开关闭要成对
+管理器用字典从窗口 ID 找实例，返回栈保存可关闭的模态窗口。打开时设置排序、恢复交互、订阅与同步数据。关闭时撤销订阅、取消加载、回收列表项并恢复上层焦点。不可交互的装饰层不应拦截射线。缓存对象与永久释放要有不同入口。
+#一千个物品只画十几个
+>int first = Mathf.Max(0, Mathf.FloorToInt(scrollY / rowHeight) - 1);
+>for (int i = 0; i < rows.Length; ++i) {
+>    int index = first + i;
+>    bool valid = index < data.Count;
+>    rows[i].gameObject.SetActive(valid);
+>    if (valid) rows[i].Bind(index, data[index]);
+>}
+图中只演示 5 个可见行。代码再加缓冲，假设行高固定、顶部对齐，rows 的长度要覆盖可见区域以及上下各一行。first 往前减 1 是为了多保留上面一行。内容高度由总行数决定。只有首行变化才复绑，Bind 负责把行位置移动到对应数据下标，先清掉旧图和选中态。按钮监听只注册一次，点击时读行当前绑定的编号。
+~面板生命周期成对处理。滚动时数据总量与可见实例数分离。
+?为什么滑得快时图片串行？|请求发出时保存绑定版本和物品 ID，完成时两者仍一致才赋图。复用行需要先显示占位图并正确释放过期资源。

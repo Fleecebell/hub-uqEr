@@ -1,5 +1,5 @@
 流程：
-    林赫洋/AI课程与求职手册.html → 本机运行作业/实验.py → 问手册.js 复用原书目录
+    林赫洋/DevBase 的课程数据与实验模板 → 本机运行作业/实验.py → 问手册.js 复用课程目录
     → 首次提问把可定位的公开课程段落与地址写入本机 outputs/手册索引.json
     → Harness 先看技能索引 → 问候直接回应，查书才 read_skill(handbook-qa)
     → 加载 handbook-qa/SKILL.md 的选段要求和检索设置 → 在指定课程或全书找候选

@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>DevBase · 个人开发知识库</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><style>/*style*/</style></head>
+<body>
+<header><button id="brand" data-go="bag" title="回到 MVC 背包"><svg viewBox="0 0 36 36" width="32" fill="none" stroke-width="2.6" stroke-linejoin="round"><path fill="currentColor" d="M2 10 18 1l16 9v16l-16 9L2 26Z"/><path stroke="var(--paper)" d="m3 10 15 9 15-9M18 19v15M10 6l16 9v8"/></svg>DevBase</button><nav id="tabs"></nav><div class="spacer"></div>
+<button id="searchOpen" data-do="search"><i data-i="search"></i>搜索知识库<kbd>Ctrl K</kbd></button><button class="askBtn" data-do="ask"><i data-i="ask"></i>问知识库</button><button class="icon" id="theme" data-do="theme" title="切换明暗主题"></button><button class="icon" data-do="settings" title="使用说明、设置与备份"><i data-i="settings"></i></button></header>
+<aside id="left"><div id="shelf"></div><div id="tree"></div><footer><button data-do="stars"><i data-i="star"></i>我的收藏</button><button data-do="exam"><i data-i="cards"></i>复习题库</button></footer></aside>
+<div id="workspace"><main id="page"></main><aside id="right"></aside></div>
+<section id="assistant" hidden><div class="heading">问知识库<button data-do="askclose" class="exit" aria-label="关闭问答">×</button></div><div id="chat" role="log" aria-label="问答记录"></div><form id="askform"><div id="attachment" hidden></div><div class="line"><select id="engine" aria-label="回答方式"><option value="local">本地查找</option><option value="rag">DeepSeek · 结合知识库</option><option value="direct">DeepSeek · 直接回答</option></select><button type="button" data-do="erase">清空</button></div><textarea id="prompt" aria-label="问题" maxlength="3000" placeholder="提问或查找文章，Enter 发送"></textarea><div class="line"><label><input id="context" type="checkbox" checked> 关联当前小节</label><button id="send" class="primary">查找</button></div><small id="privacy"></small></form></section>
+<dialog id="dlg"><div class="heading"><span id="dialogTitle"></span><button class="exit" data-do="exit" title="关闭">×</button></div><div id="inside"></div></dialog>
+<button id="pick" hidden data-do="pick">问这段内容 ↗</button><div id="toast" role="status"></div><input type="file" hidden id="import" accept=".json">
+<script>'use strict';const DATA=/*bundle*/;const READER=/*reader*/;
+/*logic*/</script>
+<!--course-previews-->
+</body></html>
