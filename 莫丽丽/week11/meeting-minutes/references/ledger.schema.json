@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Meeting minutes evidence ledger segment",
+  "type": "object",
+  "required": ["segment_id", "source"],
+  "properties": {
+    "segment_id": {"type": "string", "description": "Stable chunk id, e.g. S1-00:00:00-00:30:00"},
+    "source": {"type": "string", "description": "Audio file name or document name"},
+    "time_range": {
+      "type": "object",
+      "properties": {
+        "start": {"type": "string", "description": "HH:MM:SS"},
+        "end": {"type": "string", "description": "HH:MM:SS"}
+      }
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "properties": {
+          "name": {"type": "string"},
+          "summary": {"type": "string"},
+          "evidence": {"type": "string"}
+        }
+      }
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["text"],
+        "properties": {
+          "text": {"type": "string"},
+          "rationale": {"type": "string"},
+          "scope": {"type": "string"},
+          "conditions": {"type": "string"},
+          "status": {"enum": ["已确认", "待确认", "已否决", "已推迟", "未说明"]},
+          "source": {"type": "string"}
+        }
+      }
+    },
+    "actions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["action"],
+        "properties": {
+          "action": {"type": "string"},
+          "deliverable": {"type": "string"},
+          "owner": {"type": "string"},
+          "due": {"type": "string"},
+          "status": {"enum": ["未开始", "进行中", "已完成", "受阻", "已取消", "未说明"]},
+          "dependencies": {"type": "string"},
+          "source": {"type": "string"}
+        }
+      }
+    },
+    "parking_lot": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["topic"],
+        "properties": {
+          "topic": {"type": "string"},
+          "reason": {"type": "string"},
+          "owner": {"type": "string"},
+          "revisit": {"type": "string"},
+          "source": {"type": "string"}
+        }
+      }
+    },
+    "risks": {"type": "array", "items": {"type": "string"}},
+    "open_questions": {"type": "array", "items": {"type": "string"}},
+    "warnings": {"type": "array", "items": {"type": "string"}}
+  }
+}

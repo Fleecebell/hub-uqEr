@@ -1,0 +1,116 @@
+{
+  "measured_at": "2026-12-24T04:19:09",
+  "token_counter": "Qwen3-0.6B tokenizer",
+  "course_original": {
+    "skills": [
+      "annual_report_check",
+      "company_compare",
+      "risk_scan"
+    ],
+    "index_tokens": 152,
+    "all_bodies_tokens": 1500
+  },
+  "homework_skill_alone": {
+    "skill": "financial_claim_audit",
+    "index_tokens": 87,
+    "body_tokens": 954,
+    "reference_tokens": 1241
+  },
+  "combined_four_skill_bundle": {
+    "skills": [
+      "annual_report_check",
+      "company_compare",
+      "financial_claim_audit",
+      "risk_scan"
+    ],
+    "index_tokens": 226,
+    "all_bodies_tokens": 2454,
+    "body_tokens_by_skill": {
+      "annual_report_check": 438,
+      "company_compare": 575,
+      "financial_claim_audit": 954,
+      "risk_scan": 487
+    }
+  },
+  "marginal_index_tokens_when_added_to_course": 74,
+  "trigger_cases": [
+    {
+      "question": "请做财报核验：这段萤石网络 2024 年报摘要的数字和页码引用是否准确？",
+      "expected": [
+        "financial_claim_audit"
+      ],
+      "got": [
+        "financial_claim_audit"
+      ]
+    },
+    {
+      "question": "帮我查年报出处：2024 年 OCF 54,838.82 万元那句话在第几页？",
+      "expected": [
+        "financial_claim_audit"
+      ],
+      "got": [
+        "financial_claim_audit"
+      ]
+    },
+    {
+      "question": "帮我验算这家公司财报里的同比增长。",
+      "expected": [
+        "financial_claim_audit"
+      ],
+      "got": [
+        "financial_claim_audit"
+      ]
+    },
+    {
+      "question": "做引用核对：年报的页码对不对？",
+      "expected": [
+        "financial_claim_audit"
+      ],
+      "got": [
+        "financial_claim_audit"
+      ]
+    },
+    {
+      "question": "萤石网络 2024 年的营业收入是多少",
+      "expected": [],
+      "got": []
+    },
+    {
+      "question": "帮我对比一下太极股份和海康威视的营收",
+      "expected": [
+        "company_compare"
+      ],
+      "got": [
+        "company_compare"
+      ]
+    },
+    {
+      "question": "太极股份最近有什么风险",
+      "expected": [
+        "risk_scan"
+      ],
+      "got": [
+        "risk_scan"
+      ]
+    },
+    {
+      "question": "太极 2024 年报速览，六项指标都给我",
+      "expected": [
+        "annual_report_check"
+      ],
+      "got": [
+        "annual_report_check"
+      ]
+    },
+    {
+      "question": "核对这张图片的尺寸",
+      "expected": [],
+      "got": []
+    },
+    {
+      "question": "这段文字引用准不准",
+      "expected": [],
+      "got": []
+    }
+  ]
+}

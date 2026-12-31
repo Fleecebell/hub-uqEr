@@ -1,0 +1,12 @@
+{
+  "word": "meticulous",
+  "phonetic": "/məˈtɪkjələs/",
+  "pos": "adj.",
+  "definition": "一丝不苟的，极其细致的，注重细节的",
+  "examples": [
+    {"en": "She kept meticulous records of every experiment she ran.", "zh": "她对自己做过的每一项实验都做了极其细致的记录。"},
+    {"en": "The restoration of the painting required meticulous attention to detail.", "zh": "这幅画的修复需要对细节一丝不苟的关注。"},
+    {"en": "He is meticulous about cleaning his kitchen after cooking.", "zh": "他做完饭后总是一丝不苟地把厨房收拾干净。"}
+  ],
+  "synonyms": ["careful", "thorough", "painstaking", "scrupulous", "precise", "fastidious"]
+}

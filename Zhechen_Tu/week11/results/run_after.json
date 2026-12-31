@@ -1,0 +1,93 @@
+{
+  "skill": "check-course-weeks",
+  "sha256": "2bbc568cf5a40b2fe19af0a6255ee615a830897f6cf2742793dc4cc5009b228b",
+  "model": "qwen2.5:1.5b",
+  "question": "请检查截至第10周的课程作业有没有漏交，列出待审批的周次。",
+  "plan": {
+    "tool": "check",
+    "through": 10
+  },
+  "utc": "2026-12-25T19:31:11.684414+00:00",
+  "rows": [
+    {
+      "week": "week01",
+      "status": "主分支已有",
+      "prs": [
+        19
+      ]
+    },
+    {
+      "week": "week02",
+      "status": "主分支已有",
+      "prs": [
+        36
+      ]
+    },
+    {
+      "week": "week03",
+      "status": "主分支已有",
+      "prs": [
+        52
+      ]
+    },
+    {
+      "week": "week04",
+      "status": "主分支已有",
+      "prs": [
+        59
+      ]
+    },
+    {
+      "week": "week05",
+      "status": "主分支已有",
+      "prs": [
+        80
+      ]
+    },
+    {
+      "week": "week06",
+      "status": "主分支已有",
+      "prs": [
+        89
+      ]
+    },
+    {
+      "week": "week07",
+      "status": "主分支已有",
+      "prs": [
+        114
+      ]
+    },
+    {
+      "week": "week08",
+      "status": "待审批",
+      "prs": [
+        174
+      ]
+    },
+    {
+      "week": "week09",
+      "status": "主分支已有",
+      "prs": [
+        160
+      ]
+    },
+    {
+      "week": "week10",
+      "status": "主分支已有",
+      "prs": [
+        159
+      ]
+    }
+  ],
+  "mode": "live",
+  "attention": [
+    {
+      "week": "week08",
+      "status": "待审批",
+      "prs": [
+        174
+      ]
+    }
+  ]
+}

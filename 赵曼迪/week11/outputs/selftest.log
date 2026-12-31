@@ -1,0 +1,107 @@
+﻿[1] 长期记忆
+  ✓ 空库无条目
+  ✓ 合法偏好写入
+  ✓ 同 key 取代
+  ✓ 只有一条 active
+  ✓ 旧条目保留为 superseded
+  ✓ 敏感内容拒绝
+  ✓ 低置信拒绝
+  ✓ 非法 kind 拒绝
+  ✓ 偏好无条件召回
+  ✓ 关键词可搜到 fact
+  ✓ 重开数据库记忆仍在
+  ✓ 写入日志包含拒绝记录
+[2] 上下文账本与压缩
+  ✓ 输入预算=budget-reserve
+  ✓ 起点=输入预算*threshold
+  ✓ 工具调用+结果为同一单元
+  ✓ 正常返回消息
+  ✓ 账本四块合计等于 total
+  ✓ 超阈值触发压缩
+  ✓ 压缩后最后用户仍在
+  ✓ 压缩后不超起点(或文档记录)
+  ✓ 当前用户原话仍在（旧 user 可被截掉）
+  ✓ 新用户问题保留
+  ✓ summary 生成摘要并插入
+  ✓ summary 调用了摘要器
+  ✓ 同一旧内容摘要缓存复用
+  ✓ 没有 externalize 策略暴露
+[3] 主循环（假 LLM）
+  ✓ 返回最终回答
+  ✓ 执行了 calculate
+  ✓ 工具调用消息先回填
+  ✓ 工具结果带 tool_call_id
+  ✓ 历史尾部为最终回答
+  ✓ 记忆在当轮 user 尾部
+  ✓ 命中技能正文附在当轮 user
+  ✓ 技能事件记录命中名称
+  ✓ 固定 system 含技能索引
+  ✓ 发出 tools schema
+  ✓ 事件含 tool_start/tool_result/final
+  ✓ 坏 JSON 工具参数返回失败观察
+  ✓ 步数耗尽的收尾调用不带 tools
+  ✓ 收尾回答写入 final_answer
+[4] 工具注册表
+  ✓ 工具总数为 12
+  ✓ 名称顺序稳定且无重复
+  ✓ 实现与 schema 完全对齐
+  ✓ 除零返回结构化失败
+  ✓ 错误参数返回 param
+  ✓ 未知工具不抛异常
+  ✓ schema 有 description: classify_title
+  ✓ schema 有 description: extract_events
+  ✓ schema 有 description: match_text
+  ✓ schema 有 description: calculate
+  ✓ schema 有 description: percentage
+  ✓ schema 有 description: convert_unit
+  ✓ schema 有 description: search_public_web
+  ✓ schema 有 description: memory_search
+  ✓ schema 有 description: memory_write
+  ✓ schema 有 description: inspect_testcase_template
+  ✓ schema 有 description: write_testcase_file
+  ✓ schema 有 description: read_attachment_text
+  ✓ percent=25
+  ✓ unit conversion
+[5] 技能系统
+  ✓ 默认技能目录识别 6 个技能
+  ✓ 技能名唯一且 kebab-case
+  ✓ 索引含全部技能和常驻说明
+  ✓ 触发词命中事件抽取技能
+  ✓ 触发词命中记忆偏好技能
+  ✓ 无关问题不加载技能
+  ✓ 命中时返回名称和正文块
+  ✓ 按名加载正文
+  ✓ 未知技能返回空串
+  ✓ 临时目录解析并跳过坏文件
+  ✓ 索引按 name 稳定排序
+  ✓ 临时技能按触发词命中
+[6] 图片附件与本地 OCR
+  ✓ 非法图片被拒：empty.png
+  ✓ 非法图片被拒：fake.png
+  ✓ 合法 PNG 保存成功
+  ✓ OCR 状态成功
+  ✓ OCR 提取到英文/数字
+  ✓ 读取持久元数据
+  ✓ 拒绝路径式 id
+  ✓ 上下文带 OCR 声明和原识别文字
+  ✓ 附件文本只附在 user 末尾
+  ✓ 公开元数据带预览 URL 且不含绝对路径
+[7] 需求文档 / Excel 模板 → 测试用例文件
+  ✓ txt 需求文档附件解析
+  ✓ txt 文档进入上下文带声明
+  ✓ xlsx 模板上传并本地解析
+  ✓ inspect 识别模板表头
+  ✓ inspect 识别下拉/说明/字段映射
+  ✓ 无模板 id 时自动用 harness 默认模板
+  ✓ write_testcase_file 成功
+  ✓ 无模板 id 时默认模板写出成功
+  ✓ 输出在新目录且非模板原文件
+  ✓ 用例表头/首条数据写入
+  ✓ 列表步骤转编号文本
+  ✓ 执行状态默认待执行
+  ✓ 需求覆盖表写入
+  ✓ 输入模板未改
+  ✓ 可写用户指定的任意目录（不再限制 outputs/testcases）
+  ✓ read_attachment_text 分段读
+
+结果：98 通过 / 0 失败

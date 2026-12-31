@@ -1,0 +1,229 @@
+{
+  "question": "请用 extract_events 工具抽取下面这段公告的事件类型、触发词和论元：据腾讯美股30日消息，据知情人士透露，理想汽车告诉潜在投资者，计划把美国首次公开募股（IPO）发行价定在招股区间顶端，甚至更高水平。 该公司正以每股8-10美元发行9500万股股票。",
+  "mode": "function_call",
+  "final_answer": "## 结论\n\n这段文本抽取到 1 个事件：**公司上市（IPO）**，触发词指向“IPO 发行价”，核心论元包括理想汽车、每股 8–10 美元、披露时间“30日”。两个后端（BERT-CRF 与 linear）结果在事件类型和主要论元上一致，但触发词位置和角色名称不同，且**发行股数（9500 万股）未被抽入论元**，属漏抽。\n\n## 工具依据\n\n**默认后端（crf）**\n- 事件类型：公司上市\n- 触发词：`IPO）发行价`（字符 43–50）\n- 论元：披露时间=30日；被投资方=理想汽车；每股交易价格=8-10美元\n\n**对照后端（linear）**\n- 事件类型：公司上市\n- 触发词：`股`（字符 41–42）—— 明显比 crf 的“IPO 发行价”更弱、语义承载度低，触发词定位不如 crf 合理\n- 论元：披露时间=30日；上市公司=理想汽车；每股交易价格=8-10美元\n\n**关键差异与漏项**\n1. 两者都把理想汽车标注为角色，但角色名不同（crf=被投资方，linear=上市公司）；从语义看“上市公司/发行主体”更贴切，“被投资方”对 IPO 场景是角色错配。\n2. 9500 万股（发行股数）在两个后端均未被抽为论元。\n3. 招股区间顶端/更高水平这一发行价格指引、以及“据知情人士透露”这一非正式信源属性，都不在抽取到的事件和论元中。\n\n## 不确定性\n\n- 抽取模型是在教学数据上训练的，输出仅为参考信号，不是事实核验；该段是二手转述的新闻（“知情人士透露”），并非公告原文，字段结论不等于事实。\n- 若需要更完整的事件结构，可考虑把文本拆成短句分别抽取（例如单独送“该公司正以每股8-10美元发行9500万股股票”），观察发行股数能否被召回；也可以两次抽取中更可信的 crf 结果为准，把角色“被投资方”手工校正为“发行主体/上市公司”。",
+  "steps": [
+    {
+      "step": 1,
+      "tool": "extract_events",
+      "args": {
+        "text": "据腾讯美股30日消息，据知情人士透露，理想汽车告诉潜在投资者，计划把美国首次公开募股（IPO）发行价定在招股区间顶端，甚至更高水平。 该公司正以每股8-10美元发行9500万股股票。"
+      },
+      "observation": "【事件抽取｜crf】抽取到 1 个事件：\n[\n  {\n    \"type\": \"公司上市\",\n    \"trigger\": {\n      \"text\": \"IPO）发行价\",\n      \"start\": 43,\n      \"end\": 50\n    },\n    \"args\": [\n      {\n        \"role\": \"披露时间\",\n        \"text\": \"30日\",\n        \"start\": 5,\n        \"end\": 8\n      },\n      {\n        \"role\": \"被投资方\",\n        \"text\": \"理想汽车\",\n        \"start\": 19,\n        \"end\": 23\n      },\n      {\n        \"role\": \"每股交易价格\",\n        \"text\": \"8-10美元\",\n        \"start\": 74,\n        \"end\": 80\n      }\n    ]\n  }\n]",
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 17400,
+      "tokens": {
+        "prompt": 1877,
+        "completion": 151,
+        "cache_hit": 1664,
+        "calls": 1
+      }
+    },
+    {
+      "step": 2,
+      "tool": "extract_events",
+      "args": {
+        "text": "据腾讯美股30日消息，据知情人士透露，理想汽车告诉潜在投资者，计划把美国首次公开募股（IPO）发行价定在招股区间顶端，甚至更高水平。 该公司正以每股8-10美元发行9500万股股票。",
+        "backend": "linear"
+      },
+      "observation": "【事件抽取｜linear】抽取到 1 个事件：\n[\n  {\n    \"type\": \"公司上市\",\n    \"trigger\": {\n      \"text\": \"股\",\n      \"start\": 41,\n      \"end\": 42\n    },\n    \"args\": [\n      {\n        \"role\": \"披露时间\",\n        \"text\": \"30日\",\n        \"start\": 5,\n        \"end\": 8\n      },\n      {\n        \"role\": \"上市公司\",\n        \"text\": \"理想汽车\",\n        \"start\": 19,\n        \"end\": 23\n      },\n      {\n        \"role\": \"每股交易价格\",\n        \"text\": \"8-10美元\",\n        \"start\": 74,\n        \"end\": 80\n      }\n    ]\n  }\n]",
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 1074,
+      "tokens": {
+        "prompt": 2213,
+        "completion": 232,
+        "cache_hit": 1920,
+        "calls": 1
+      }
+    }
+  ],
+  "step_count": 2,
+  "error_count": 0,
+  "total_ms": 24198,
+  "total_tokens": {
+    "prompt": 2624,
+    "completion": 501,
+    "cache_hit": 2432,
+    "calls": 1
+  },
+  "context_rounds": [
+    {
+      "budget": 64000,
+      "reserve": 4000,
+      "threshold": 0.8,
+      "strategy": "truncate",
+      "counter": "本地Tokenizer内容估算",
+      "trigger": 48000,
+      "input_budget": 60000,
+      "system_tokens": 332,
+      "tools_tokens": 1040,
+      "memory_tokens": 71,
+      "history_tokens": 123,
+      "total_tokens": 1566,
+      "total_before": 1566,
+      "history_before": 123,
+      "compacted": false,
+      "action": "none",
+      "removed_units": 0,
+      "summarized": false,
+      "summary_tokens": 0,
+      "over_budget": false,
+      "usage": {
+        "prompt": 1877,
+        "completion": 151,
+        "cache_hit": 1664,
+        "calls": 1
+      },
+      "blocks": {
+        "system": 332,
+        "tools": 1040,
+        "memory": 71,
+        "history": 123
+      }
+    },
+    {
+      "budget": 64000,
+      "reserve": 4000,
+      "threshold": 0.8,
+      "strategy": "truncate",
+      "counter": "本地Tokenizer内容估算",
+      "trigger": 48000,
+      "input_budget": 60000,
+      "system_tokens": 332,
+      "tools_tokens": 1040,
+      "memory_tokens": 71,
+      "history_tokens": 503,
+      "total_tokens": 1946,
+      "total_before": 1946,
+      "history_before": 503,
+      "compacted": false,
+      "action": "none",
+      "removed_units": 0,
+      "summarized": false,
+      "summary_tokens": 0,
+      "over_budget": false,
+      "usage": {
+        "prompt": 2213,
+        "completion": 232,
+        "cache_hit": 1920,
+        "calls": 1
+      },
+      "blocks": {
+        "system": 332,
+        "tools": 1040,
+        "memory": 71,
+        "history": 503
+      }
+    },
+    {
+      "budget": 64000,
+      "reserve": 4000,
+      "threshold": 0.8,
+      "strategy": "truncate",
+      "counter": "本地Tokenizer内容估算",
+      "trigger": 48000,
+      "input_budget": 60000,
+      "system_tokens": 332,
+      "tools_tokens": 1040,
+      "memory_tokens": 71,
+      "history_tokens": 886,
+      "total_tokens": 2329,
+      "total_before": 2329,
+      "history_before": 886,
+      "compacted": false,
+      "action": "none",
+      "removed_units": 0,
+      "summarized": false,
+      "summary_tokens": 0,
+      "over_budget": false,
+      "usage": {
+        "prompt": 2624,
+        "completion": 501,
+        "cache_hit": 2432,
+        "calls": 1
+      },
+      "blocks": {
+        "system": 332,
+        "tools": 1040,
+        "memory": 71,
+        "history": 886
+      }
+    }
+  ],
+  "turns": [
+    {
+      "role": "user",
+      "content": "请用 extract_events 工具抽取下面这段公告的事件类型、触发词和论元：据腾讯美股30日消息，据知情人士透露，理想汽车告诉潜在投资者，计划把美国首次公开募股（IPO）发行价定在招股区间顶端，甚至更高水平。 该公司正以每股8-10美元发行9500万股股票。",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "user",
+      "memory": "【长期记忆｜本轮注入】\n以下是之前保存的偏好和结论；若与新的工具结果冲突，以新结果为准。\n- [preference] pref.report_style: 回答先给结论，再给工具依据，最后说明不确定性。  (来源 web:manual，2026-12-23)"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_00_pXpZomkjMTwgZ4QZhvhS8558",
+          "type": "function",
+          "function": {
+            "name": "extract_events",
+            "arguments": "{\"text\": \"据腾讯美股30日消息，据知情人士透露，理想汽车告诉潜在投资者，计划把美国首次公开募股（IPO）发行价定在招股区间顶端，甚至更高水平。 该公司正以每股8-10美元发行9500万股股票。\"}"
+          }
+        }
+      ],
+      "tool_call_id": null,
+      "name": null,
+      "kind": "assistant_tool_calls",
+      "memory": ""
+    },
+    {
+      "role": "tool",
+      "content": "【事件抽取｜crf】抽取到 1 个事件：\n[\n  {\n    \"type\": \"公司上市\",\n    \"trigger\": {\n      \"text\": \"IPO）发行价\",\n      \"start\": 43,\n      \"end\": 50\n    },\n    \"args\": [\n      {\n        \"role\": \"披露时间\",\n        \"text\": \"30日\",\n        \"start\": 5,\n        \"end\": 8\n      },\n      {\n        \"role\": \"被投资方\",\n        \"text\": \"理想汽车\",\n        \"start\": 19,\n        \"end\": 23\n      },\n      {\n        \"role\": \"每股交易价格\",\n        \"text\": \"8-10美元\",\n        \"start\": 74,\n        \"end\": 80\n      }\n    ]\n  }\n]",
+      "tool_calls": null,
+      "tool_call_id": "call_00_pXpZomkjMTwgZ4QZhvhS8558",
+      "name": "extract_events",
+      "kind": "tool_result",
+      "memory": ""
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_00_j2UOvelkcof0MtQG3T2c2198",
+          "type": "function",
+          "function": {
+            "name": "extract_events",
+            "arguments": "{\"text\": \"据腾讯美股30日消息，据知情人士透露，理想汽车告诉潜在投资者，计划把美国首次公开募股（IPO）发行价定在招股区间顶端，甚至更高水平。 该公司正以每股8-10美元发行9500万股股票。\", \"backend\": \"linear\"}"
+          }
+        }
+      ],
+      "tool_call_id": null,
+      "name": null,
+      "kind": "assistant_tool_calls",
+      "memory": ""
+    },
+    {
+      "role": "tool",
+      "content": "【事件抽取｜linear】抽取到 1 个事件：\n[\n  {\n    \"type\": \"公司上市\",\n    \"trigger\": {\n      \"text\": \"股\",\n      \"start\": 41,\n      \"end\": 42\n    },\n    \"args\": [\n      {\n        \"role\": \"披露时间\",\n        \"text\": \"30日\",\n        \"start\": 5,\n        \"end\": 8\n      },\n      {\n        \"role\": \"上市公司\",\n        \"text\": \"理想汽车\",\n        \"start\": 19,\n        \"end\": 23\n      },\n      {\n        \"role\": \"每股交易价格\",\n        \"text\": \"8-10美元\",\n        \"start\": 74,\n        \"end\": 80\n      }\n    ]\n  }\n]",
+      "tool_calls": null,
+      "tool_call_id": "call_00_j2UOvelkcof0MtQG3T2c2198",
+      "name": "extract_events",
+      "kind": "tool_result",
+      "memory": ""
+    },
+    {
+      "role": "assistant",
+      "content": "## 结论\n\n这段文本抽取到 1 个事件：**公司上市（IPO）**，触发词指向“IPO 发行价”，核心论元包括理想汽车、每股 8–10 美元、披露时间“30日”。两个后端（BERT-CRF 与 linear）结果在事件类型和主要论元上一致，但触发词位置和角色名称不同，且**发行股数（9500 万股）未被抽入论元**，属漏抽。\n\n## 工具依据\n\n**默认后端（crf）**\n- 事件类型：公司上市\n- 触发词：`IPO）发行价`（字符 43–50）\n- 论元：披露时间=30日；被投资方=理想汽车；每股交易价格=8-10美元\n\n**对照后端（linear）**\n- 事件类型：公司上市\n- 触发词：`股`（字符 41–42）—— 明显比 crf 的“IPO 发行价”更弱、语义承载度低，触发词定位不如 crf 合理\n- 论元：披露时间=30日；上市公司=理想汽车；每股交易价格=8-10美元\n\n**关键差异与漏项**\n1. 两者都把理想汽车标注为角色，但角色名不同（crf=被投资方，linear=上市公司）；从语义看“上市公司/发行主体”更贴切，“被投资方”对 IPO 场景是角色错配。\n2. 9500 万股（发行股数）在两个后端均未被抽为论元。\n3. 招股区间顶端/更高水平这一发行价格指引、以及“据知情人士透露”这一非正式信源属性，都不在抽取到的事件和论元中。\n\n## 不确定性\n\n- 抽取模型是在教学数据上训练的，输出仅为参考信号，不是事实核验；该段是二手转述的新闻（“知情人士透露”），并非公告原文，字段结论不等于事实。\n- 若需要更完整的事件结构，可考虑把文本拆成短句分别抽取（例如单独送“该公司正以每股8-10美元发行9500万股股票”），观察发行股数能否被召回；也可以两次抽取中更可信的 crf 结果为准，把角色“被投资方”手工校正为“发行主体/上市公司”。",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "final",
+      "memory": ""
+    }
+  ]
+}

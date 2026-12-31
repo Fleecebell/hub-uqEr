@@ -1,0 +1,13 @@
+{
+  "tools": {
+    "ffmpeg": "F:/software/EVCapture/EVCapture/ffmpeg.exe",
+    "ffprobe": "F:/software/EVCapture/EVCapture/ffprobe.exe"
+  },
+  "asr": {
+    "backend": "faster-whisper",
+    "language": null,
+    "chunk_seconds": 900,
+    "overlap_seconds": 5,
+    "retries": 2
+  }
+}

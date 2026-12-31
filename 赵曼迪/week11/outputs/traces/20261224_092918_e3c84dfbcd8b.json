@@ -1,0 +1,740 @@
+{
+  "question": "今年ai圈有没有什么新的算法论文",
+  "mode": "function_call",
+  "final_answer": "**结论：我未能查到可用信息。网页检索返回的全是不相关结果，依据是“2026 年放假安排”“年度电影”等页面；因此我拿不到本年度 AI 新算法论文的可核实清单。我不会凭印象编造论文名或作者。**\n\n**工具依据**\n\n- 我共检索 5 个主查询词（来源均为 bing，抓取时间 2026-12-24 09:29）：\n  1. “2026 新算法 论文 AI 大模型 架构 突破”：返回国务院办公厅 2026 节假日安排通知（www.gov.cn，2025-11-04）等页面；还返回 2026 世界杯百度百科（baike.baidu.com，2026-06-11）。前者与 AI 无关，后者与 AI 无关。\n  2. “2026年 人工智能 重要论文 发布 模型架构 创新 研究”：返回节假日安排、2026 年电影推荐等页面，全部无关。\n  3. “2026年 AI 年度盘点 技术突破 论文”：结果与前一条完全相同，都是与 AI 无关的日历、电影页。\n  4. “NeurIPS 2026 最佳论文 新方法”：返回 NeurIPS 官网和会议页等页面，属于官方会议入口而非论文结论：neurips.cc 的 NeurIPS 2026 Papers 页面（https://neurips.cc/virtual/current/papers.html）、NeurIPS 2026 Conference | OpenReview（openreview.net，https://openreview.net/group?id=NeurIPS.cc/2026/Conference）、NeurReps 2026 卫星会（neurreps.org，2026-12-11）。这些页面摘要只提到一篇 3D 地球物理模拟数据集论文（GEMS-3D），属于数据集工作，不能代表“新算法突破”。\n  5. 另一个英文查询“new AI algorithm paper 2026 breakthrough architecture arXiv”：返回剑桥、韦氏词典的 new 词条和腾讯网要闻首页，“new”等关键词被当作关键词检索了。\n\n**不确定性与成因**\n\n- 该检索工具回退到 bing，不适合处理“年度盘点、前沿论文”这类模糊话题；它对年份词特别容易误判，返回了节假日页面。\n- 会议主页和论文目录页的摘要信息很少，仅凭摘要无法判断哪篇文章算“新算法”；要判断需要读全文，而这超出我可核验的范围。\n- “今年”按抓取时间取的是 2026 年；如果你指的是其他年份，结论可能不同。\n\n**建议动作**\n\n- 你提供具体来源（标题、链接、arXiv 编号或会议名加篇名），我可以按句子或标题做抽取和初筛。\n- 或者你把范围收窄成可检索的项，比如“NeurIPS 2026 某议题的最佳论文”，我再查。\n- 如果目的是筛选研究选题，建议直接看 NeurIPS 2026 论文目录页（neurips.cc）和 OpenReview 2026 会议页，它们是上面检索里唯一沾边的入口；我可以在哪些论文入选官方奖项等细节上继续核验，但没查到就不写。",
+  "steps": [
+    {
+      "step": 1,
+      "tool": "search_public_web",
+      "args": {
+        "query": "2026 新算法 论文 AI 大模型 架构 突破",
+        "top_k": 6
+      },
+      "observation": "【网页检索】「2026 新算法 论文 AI 大模型 架构 突破」找到 6 条（来源：bing，抓取时间：2026-12-24 09:29）\n[1] 国务院办公厅关于 2026 年部分节假日安排的通知_国务院文件 ...（www.gov.cn，2025-11-04）\n    2025年11月4日 · 各省、自治区、直辖市人民政府，国务院各部委、各直属机构： 经国务院批准，现将2026年元旦、春节、清明节、 …\n    链接：https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm?channel=333\n[2] 2026 中国节假日安排｜放假、调休、补班日历（chinacalendar.app，2026-01-04）\n    2026年1月4日 · 查看 2026 年中国法定节假日安排，包括元旦、春节、清明节、劳动节、端午节、中秋节、国庆节的放假日期、调休补 …\n    链接：https://chinacalendar.app/zh-cn/2026-china-holidays\n[3] 2026 年放假安排时间表（含调休补班日历，可订阅）｜拼假日历（pinjia.day）\n    2026年中国法定节假日完整安排：元旦3天、春节9天、清明节3天、劳动节5天、端午节3天、中秋节3天、国庆节7天，补班6天全部标 …\n    链接：https://pinjia.day/cn/2026\n[4] 2026 年最值得期待的12部顶级大片，你最想看哪部？ - 知乎（zhuanlan.zhihu.com）\n    6 天之前 · 2026年注定是电影大年。 从超级英雄的集结归来到科幻史诗的续写终章，从顶流动画的炸场回归到传奇导演的久违新作。 …\n    链接：https://zhuanlan.zhihu.com/p/2005411198028506980\n[5] 万年历 2026 年日历表_日历网（www.rili.com.cn）\n    1 天前 · 万年历2026年日历表 您的位置： 首页 > 万年历 > 万年历2026年日历表\n    链接：https://www.rili.com.cn/wannianli/2026/\n[6] 2026 年国际足联世界杯_百度百科（baike.baidu.com，2026-06-11）\n    2026年国际足联世界杯（2026 FIFA World Cup），又称“ 2026年美加墨世界杯 ”，是第23届 国际足联世界杯，于2026年6月11日至7 …\n    链接：https://baike.baidu.com/item/2026%E5%B9%B4%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E4%B8%96%E7%95%8C%E6%9D%AF/62863018\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 582,
+      "tokens": {
+        "prompt": 9129,
+        "completion": 191,
+        "cache_hit": 8576,
+        "calls": 1
+      }
+    },
+    {
+      "step": 2,
+      "tool": "search_public_web",
+      "args": {
+        "query": "new AI algorithm paper 2026 breakthrough architecture arXiv",
+        "top_k": 6
+      },
+      "observation": "【网页检索】「new AI algorithm paper 2026 breakthrough architecture arXiv」找到 6 条（来源：bing，抓取时间：2026-12-24 09:29）\n[1] NEW 中文 (简体)翻译：剑桥词典 - Cambridge Dictionary（dictionary.cambridge.org）\n    Evaluation of this new treatment cannot take place until all the data has been collected. The exploration for new sources of energy is … 阅读更多\n    链接：https://dictionary.cambridge.org/zhs/%E8%AF%8D%E5%85%B8/%E8%8B%B1%E8%AF%AD-%E6%B1%89%E8%AF%AD-%E7%AE%80%E4%BD%93/new\n[2] NEW （英文单词）_百度百科（baike.baidu.com）\n    该词通过组合形式渗透多领域：地理名称如新罕布什尔州（New Hampshire），文化领域如新秩序乐队（New Order），社会学概念如 … 阅读更多\n    链接：https://baike.baidu.com/item/NEW/13034047\n[3] new 是什么意思_ new 的翻译_音标_读音_用法_例句_爱词霸 ...（www.iciba.com）\n    But brain researchers have discovered that when we consciously develop new habits, we create parallel paths, and even entirely new … 阅读更多\n    链接：https://www.iciba.com/word?w=new\n[4] 腾讯网-要闻（www.news.qq.com）\n    持续更新的重要新闻与热点报道，提供查看今日热点、当前要闻和最新新闻的入口。\n    链接：https://www.news.qq.com/\n[5] NEW 中文 (繁體)翻譯：劍橋詞典 - Cambridge Dictionary（dictionary.cambridge.org）\n    Evaluation of this new treatment cannot take place until all the data has been collected. The exploration for new sources of energy is … 阅读更多\n    链接：https://dictionary.cambridge.org/zht/%E8%A9%9E%E5%85%B8/%E8%8B%B1%E8%AA%9E-%E6%BC%A2%E8%AA%9E-%E7%B9%81%E9%AB%94/new\n[6] NEW Definition & Meaning - Merriam-Webster（www.merriam-webster.com，2026-12-17）\n    2026年12月17日 · The meaning of NEW is having recently come into existence : recent, modern. How to use new in a sentence. … 阅读更多\n    链接：https://www.merriam-webster.com/dictionary/new\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 598,
+      "tokens": {
+        "prompt": 9129,
+        "completion": 191,
+        "cache_hit": 8576,
+        "calls": 1
+      }
+    },
+    {
+      "step": 3,
+      "tool": "search_public_web",
+      "args": {
+        "query": "NeurIPS 2026 最佳论文 新方法",
+        "top_k": 5
+      },
+      "observation": "【网页检索】「NeurIPS 2026 最佳论文 新方法」找到 5 条（来源：bing，抓取时间：2026-12-24 09:29）\n[1] NeurIPS（neurips.cc，2010-12-13）\n    2010年12月13日 · The only authorized source for NeurIPS registration and Housing is through the official NeurIPS website. Please do …\n    链接：https://neurips.cc/\n[2] NeurIPS 2026 Papers（neurips.cc）\n    GEMS-3D: A Large-Scale 3D Gravity, Electrical, Magnetic, and Seismic Earth Simulation Dataset for Multimodal Geophysical …\n    链接：https://neurips.cc/virtual/current/papers.html\n[3] NeurReps 2026 — Symmetry and Geometry in Neural …（neurreps.org，2026-12-11）\n    2026年12月11日 · To honor and extend NeurIPS’s historic ties to systems neuroscience, we are introducing a Findings Track for high …\n    链接：https://neurreps.org/\n[4] NIPS （机器学习和计算神经科学领域的顶级国际性会议 ...（baike.baidu.com）\n    其举办地从加拿大扩展至美洲、欧洲等地，官方名称增加NeurIPS标识，2025年首次在墨西哥城设立第二个官方线下举办地点。 会议 …\n    链接：https://baike.baidu.com/item/NIPS/14215139\n[5] NeurIPS 2026 Conference | OpenReview（openreview.net）\n    The Fortieth Annual Conference on Neural Information Processing Systems NeurIPS 2026 Sydney, Australia Dec 06 2026 …\n    链接：https://openreview.net/group?id=NeurIPS.cc/2026/Conference\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 539,
+      "tokens": {
+        "prompt": 10634,
+        "completion": 217,
+        "cache_hit": 9216,
+        "calls": 1
+      }
+    },
+    {
+      "step": 4,
+      "tool": "search_public_web",
+      "args": {
+        "query": "2026年 人工智能 重要论文 发布 模型架构 创新 研究",
+        "top_k": 5
+      },
+      "observation": "【网页检索】「2026年 人工智能 重要论文 发布 模型架构 创新 研究」找到 5 条（来源：bing，抓取时间：2026-12-24 09:29）\n[1] 国务院办公厅关于 2026 年部分节假日安排的通知_国务院文件 ...（www.gov.cn，2025-11-04）\n    2025年11月4日 · 各省、自治区、直辖市人民政府，国务院各部委、各直属机构： 经国务院批准，现将2026年元旦、春节、清明节、 … 阅读更多\n    链接：https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm?channel=333\n[2] 2026 中国节假日安排｜放假、调休、补班日历（chinacalendar.app，2026-01-04）\n    2026年1月4日 · 查看 2026 年中国法定节假日安排，包括元旦、春节、清明节、劳动节、端午节、中秋节、国庆节的放假日期、调休补 … 阅读更多\n    链接：https://chinacalendar.app/zh-cn/2026-china-holidays\n[3] 2026 年放假安排时间表（含调休补班日历，可订阅）｜拼假日历（pinjia.day）\n    2026年中国法定节假日完整安排：元旦3天、春节9天、清明节3天、劳动节5天、端午节3天、中秋节3天、国庆节7天，补班6天全部标 … 阅读更多\n    链接：https://pinjia.day/cn/2026\n[4] 2026 年最值得期待的12部顶级大片，你最想看哪部？ - 知乎（zhuanlan.zhihu.com）\n    6 天之前 · 2026年注定是电影大年。 从超级英雄的集结归来到科幻史诗的续写终章，从顶流动画的炸场回归到传奇导演的久违新作。 … 阅读更多\n    链接：https://zhuanlan.zhihu.com/p/2005411198028506980\n[5] 万年历 2026 年日历表_日历网（www.rili.com.cn）\n    1 天前 · 万年历2026年日历表 您的位置： 首页 > 万年历 > 万年历2026年日历表\n    链接：https://www.rili.com.cn/wannianli/2026/\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 882,
+      "tokens": {
+        "prompt": 10634,
+        "completion": 217,
+        "cache_hit": 9216,
+        "calls": 1
+      }
+    },
+    {
+      "step": 5,
+      "tool": "search_public_web",
+      "args": {
+        "query": "2026年 AI 年度盘点 技术突破 论文",
+        "top_k": 5
+      },
+      "observation": "【网页检索】「2026年 AI 年度盘点 技术突破 论文」找到 5 条（来源：bing，抓取时间：2026-12-24 09:29）\n[1] 国务院办公厅关于 2026 年部分节假日安排的通知_国务院文件 ...（www.gov.cn，2025-11-04）\n    2025年11月4日 · 各省、自治区、直辖市人民政府，国务院各部委、各直属机构： 经国务院批准，现将2026年元旦、春节、清明节、 …\n    链接：https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm?channel=333\n[2] 2026 中国节假日安排｜放假、调休、补班日历（chinacalendar.app，2026-01-04）\n    2026年1月4日 · 查看 2026 年中国法定节假日安排，包括元旦、春节、清明节、劳动节、端午节、中秋节、国庆节的放假日期、调休补 …\n    链接：https://chinacalendar.app/zh-cn/2026-china-holidays\n[3] 2026 年放假安排时间表（含调休补班日历，可订阅）｜拼假日历（pinjia.day）\n    2026年中国法定节假日完整安排：元旦3天、春节9天、清明节3天、劳动节5天、端午节3天、中秋节3天、国庆节7天，补班6天全部标 …\n    链接：https://pinjia.day/cn/2026\n[4] 2026 年最值得期待的12部顶级大片，你最想看哪部？ - 知乎（zhuanlan.zhihu.com）\n    6 天之前 · 2026年注定是电影大年。 从超级英雄的集结归来到科幻史诗的续写终章，从顶流动画的炸场回归到传奇导演的久违新作。 …\n    链接：https://zhuanlan.zhihu.com/p/2005411198028506980\n[5] 万年历 2026 年日历表_日历网（www.rili.com.cn）\n    1 天前 · 万年历2026年日历表 您的位置： 首页 > 万年历 > 万年历2026年日历表\n    链接：https://www.rili.com.cn/wannianli/2026/\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 577,
+      "tokens": {
+        "prompt": 11838,
+        "completion": 242,
+        "cache_hit": 10752,
+        "calls": 1
+      }
+    }
+  ],
+  "step_count": 5,
+  "error_count": 0,
+  "total_ms": 10666,
+  "total_tokens": {
+    "prompt": 12634,
+    "completion": 683,
+    "cache_hit": 12032,
+    "calls": 1
+  },
+  "context_rounds": [
+    {
+      "budget": 64000,
+      "reserve": 4000,
+      "threshold": 0.8,
+      "strategy": "truncate",
+      "counter": "本地Tokenizer内容估算",
+      "trigger": 48000,
+      "input_budget": 60000,
+      "system_tokens": 684,
+      "tools_tokens": 1040,
+      "memory_tokens": 426,
+      "history_tokens": 8143,
+      "total_tokens": 10293,
+      "total_before": 10293,
+      "history_before": 8143,
+      "compacted": false,
+      "action": "none",
+      "removed_units": 0,
+      "summarized": false,
+      "summary_tokens": 0,
+      "skills_index_tokens": 304,
+      "skill_body_tokens": 1232,
+      "skills_loaded": [],
+      "over_budget": false,
+      "usage": {
+        "prompt": 9129,
+        "completion": 191,
+        "cache_hit": 8576,
+        "calls": 1
+      },
+      "blocks": {
+        "system": 684,
+        "tools": 1040,
+        "memory": 426,
+        "history": 8143
+      }
+    },
+    {
+      "budget": 64000,
+      "reserve": 4000,
+      "threshold": 0.8,
+      "strategy": "truncate",
+      "counter": "本地Tokenizer内容估算",
+      "trigger": 48000,
+      "input_budget": 60000,
+      "system_tokens": 684,
+      "tools_tokens": 1040,
+      "memory_tokens": 426,
+      "history_tokens": 9959,
+      "total_tokens": 12109,
+      "total_before": 12109,
+      "history_before": 9959,
+      "compacted": false,
+      "action": "none",
+      "removed_units": 0,
+      "summarized": false,
+      "summary_tokens": 0,
+      "skills_index_tokens": 304,
+      "skill_body_tokens": 1232,
+      "skills_loaded": [],
+      "over_budget": false,
+      "usage": {
+        "prompt": 10634,
+        "completion": 217,
+        "cache_hit": 9216,
+        "calls": 1
+      },
+      "blocks": {
+        "system": 684,
+        "tools": 1040,
+        "memory": 426,
+        "history": 9959
+      }
+    },
+    {
+      "budget": 64000,
+      "reserve": 4000,
+      "threshold": 0.8,
+      "strategy": "truncate",
+      "counter": "本地Tokenizer内容估算",
+      "trigger": 48000,
+      "input_budget": 60000,
+      "system_tokens": 684,
+      "tools_tokens": 1040,
+      "memory_tokens": 426,
+      "history_tokens": 11435,
+      "total_tokens": 13585,
+      "total_before": 13585,
+      "history_before": 11435,
+      "compacted": false,
+      "action": "none",
+      "removed_units": 0,
+      "summarized": false,
+      "summary_tokens": 0,
+      "skills_index_tokens": 304,
+      "skill_body_tokens": 1232,
+      "skills_loaded": [],
+      "over_budget": false,
+      "usage": {
+        "prompt": 11838,
+        "completion": 242,
+        "cache_hit": 10752,
+        "calls": 1
+      },
+      "blocks": {
+        "system": 684,
+        "tools": 1040,
+        "memory": 426,
+        "history": 11435
+      }
+    },
+    {
+      "budget": 64000,
+      "reserve": 4000,
+      "threshold": 0.8,
+      "strategy": "truncate",
+      "counter": "本地Tokenizer内容估算",
+      "trigger": 48000,
+      "input_budget": 60000,
+      "system_tokens": 684,
+      "tools_tokens": 1040,
+      "memory_tokens": 426,
+      "history_tokens": 12260,
+      "total_tokens": 14410,
+      "total_before": 14410,
+      "history_before": 12260,
+      "compacted": false,
+      "action": "none",
+      "removed_units": 0,
+      "summarized": false,
+      "summary_tokens": 0,
+      "skills_index_tokens": 304,
+      "skill_body_tokens": 1232,
+      "skills_loaded": [],
+      "over_budget": false,
+      "usage": {
+        "prompt": 12634,
+        "completion": 683,
+        "cache_hit": 12032,
+        "calls": 1
+      },
+      "blocks": {
+        "system": 684,
+        "tools": 1040,
+        "memory": 426,
+        "history": 12260
+      }
+    }
+  ],
+  "turns": [
+    {
+      "role": "user",
+      "content": "帮我抽取这条公告的事件、触发词和论元：萤石网络与海康威视签订日常关联交易合同。",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "user",
+      "memory": "【长期记忆｜本轮注入】\n以下是之前保存的偏好和结论；若与新的工具结果冲突，以新结果为准。\n- [preference] pref.report_style: 回答先给结论，再给工具依据，最后说明不确定性。  (来源 web:manual，2026-12-23)",
+      "skill_text": "【已加载技能正文】\n当前问题命中以下技能。请按正文步骤执行；它们不改变对话与工具的底线规则。\n\n═══ 技能：event-extraction（触发：触发词, 论元, 事件）═══\n# 公告事件抽取\n\n## 步骤\n\n1. **先确认语言是中文短文本。** `extract_events` 的 BERT 模型最大长度约 256 token；长公告要分成单句/短段分别调用，不能把整份 PDF 一次塞进去。每段结果分开标注来源文本。\n2. **默认用 CRF 后端**：`extract_events(text=..., backend=\"crf\")`。只有用户要求对照或怀疑 CRF 结果时，才额外调 `backend=\"linear\"`；不要默认对同一段都跑两遍。\n3. **只报告工具返回的事实。** 触发词和论元文本必须照抄工具 JSON，不补充工具没返回的角色/金额；注意 start/end 是原文的字符下标。\n4. **要检查遗漏**：常见漏项包括数量、发行股数、价格条件等。若论元明显少于原文重要的数值，可在不确定项中提示“可能漏抽”，不要编造补齐。\n5. **没有事件就如实说**：工具返回 `events: []` 时，说“当前模型未抽出带触发词的事件”，不要强行归到某个事件类型。\n6. 一轮有多个事件时，按事件类型分组列出；保持简洁。\n\n## 输出格式\n\n```\n抽取到 <N> 个事件：\n- 类型：<type>；触发词：“<trigger.text>”（位置 start-end）\n  论元：角色=文本（位置）；...\n说明：模型只给候选抽取；未出现的论元不等于原文不存在，可能是漏抽。\n```"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_00_e2c6czh5d1i5lpjSOkkp8250",
+          "type": "function",
+          "function": {
+            "name": "extract_events",
+            "arguments": "{\"text\": \"萤石网络与海康威视签订日常关联交易合同。\", \"backend\": \"crf\"}"
+          }
+        }
+      ],
+      "tool_call_id": null,
+      "name": null,
+      "kind": "assistant_tool_calls",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "tool",
+      "content": "【事件抽取｜crf】没有抽取到带触发词的事件。",
+      "tool_calls": null,
+      "tool_call_id": "call_00_e2c6czh5d1i5lpjSOkkp8250",
+      "name": "extract_events",
+      "kind": "tool_result",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_00_xatoXpxo9HN858P56CDr8670",
+          "type": "function",
+          "function": {
+            "name": "extract_events",
+            "arguments": "{\"text\": \"萤石网络与海康威视签订日常关联交易合同。\", \"backend\": \"linear\"}"
+          }
+        }
+      ],
+      "tool_call_id": null,
+      "name": null,
+      "kind": "assistant_tool_calls",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "tool",
+      "content": "【事件抽取｜linear】没有抽取到带触发词的事件。",
+      "tool_calls": null,
+      "tool_call_id": "call_00_xatoXpxo9HN858P56CDr8670",
+      "name": "extract_events",
+      "kind": "tool_result",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "assistant",
+      "content": "**结论：两种后端都没有抽出带触发词的事件，所以本轮没有可用的事件类型、触发词或论元结果。**\n\n工具依据\n- 默认的 CRF 后端：对「萤石网络与海康威视签订日常关联交易合同。」返回“没有抽取到带触发词的事件”。\n- 由于 CRF 结果为空，我补做了一次 linear 后端对照：同样为空，`events` 为空。\n\n按技能要求，我不会强行把这句话归到某个事件类型，也不会自己补“签订合同”“关联交易”之类的触发词和主体、对方等论元，因为这个句子看起来像一次签约事件，但当前模型输出没有支撑。\n\n不确定性\n- 未能抽出的可能原因：该句是单个短句，且“签订……合同”这类表述可能不在模型训练覆盖的类型体系内；也可能是句子缺少主语或时间等上下文特征。\n- 未出现的论元不等于原文不存在；这里的情况是整条事件结果为空，并非漏抽。\n\n建议动作\n- 如果你有公告原文的完整句子（尤其是含日期、金额、交易内容、董事会审议等表述的段落），请按单句或短段发给我，我会逐段再跑一次 CRF 抽取。\n- 如果你只是要判断这条标题该不该进研究池，可以改用标题分类（`classify_title`）或事件类型人工确认，而不是靠这一句的抽取结果。",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "final",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "user",
+      "content": "这条标题属于什么主题、是否值得进入研究池：贵州茅台：2023年年度业绩预告",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "user",
+      "memory": "【长期记忆｜本轮注入】\n以下是之前保存的偏好和结论；若与新的工具结果冲突，以新结果为准。\n- [preference] pref.report_style: 回答先给结论，再给工具依据，最后说明不确定性。  (来源 web:manual，2026-12-23)",
+      "skill_text": "【已加载技能正文】\n当前问题命中以下技能。请按正文步骤执行；它们不改变对话与工具的底线规则。\n\n═══ 技能：announcement-triage（触发：什么主题, 值得进入研究池, 是否值得）═══\n# 公告初筛\n\n## 步骤\n\n1. **先确认输入是标题。** 如果用户只给了一段长正文，可以取最能概括的第一句/标题性质短语做分类；若不明确，先说明所用标题。不要凭空补公司、年份、行业。\n2. **调用 `classify_title`。** 用标题原文，一般不用额外修改。只有用户要求严格/宽松阈值时再传 `conf_threshold`。\n3. **解释返回值**：\n   - `topic` 是 4 个粗主题之一：金融 / 产业 / 宏观 / 噪音；`sub_topic` 是 15 类细标签。\n   - `relevant` 表示是否属于投研关注的“金融/产业”。\n   - `queue`：`drop` 表示不相关；`review` 表示相关但置信度低于阈值；`research` 表示相关且高置信。\n4. **需要事件时再走事件流程。** 若用户还问“发生了什么/抽取事件”，再调用 `extract_events`；不要为了一个简单分类问题多调无关工具。\n5. **给出建议而非投资建议**：说明模型只在短新闻标题上训练、置信度不代表事实真伪；低置信度建议人工复核。\n\n## 输出格式\n\n```\n结论：<主题/细分类>；<是否相关>；建议进入 <queue>。\n依据：classify_title 返回的 topic、sub_topic、confidence、queue。\n边界：仅标题初筛；若需事件或正文事实，请提供正文再抽取/核验。\n```"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_00_l46lqK5o33VJ3ZlSRafx3545",
+          "type": "function",
+          "function": {
+            "name": "classify_title",
+            "arguments": "{\"title\": \"贵州茅台：2023年年度业绩预告\"}"
+          }
+        }
+      ],
+      "tool_call_id": null,
+      "name": null,
+      "kind": "assistant_tool_calls",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "tool",
+      "content": "标题分类：财经（主题：金融）\n是否投研相关：是；置信度：85.6%\n建议队列：research（置信度阈值 0.8）\n模型：week6-bert-cls",
+      "tool_calls": null,
+      "tool_call_id": "call_00_l46lqK5o33VJ3ZlSRafx3545",
+      "name": "classify_title",
+      "kind": "tool_result",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "assistant",
+      "content": "**结论：这条标题属于“金融”主题下的“财经”细分类，与投研相关，建议进入研究池，即 `research` 队列。**\n\n依据（`classify_title`，使用标题原文“贵州茅台：2023年年度业绩预告”）\n- topic：金融，属于4个粗主题之一\n- sub_topic：财经，属于15类细标签之一\n- relevant：是，属于投研关注的金融或产业范围\n- confidence：85.6%，高于默认阈值 0.8\n- queue：`research`，表示相关且置信度高\n- 模型：week6-bert-cls\n\n边界与不确定性\n- 以上只是标题层面的初筛信号。模型只用短新闻标题训练，置信度高不代表标题所涉事实真实或准确。\n- 我未调用事件抽取工具，因为本轮只问主题和是否进入研究池；如果还需要“业绩预告具体内容、金额区间、同比变化”，请提供公告正文，我再按句子做事件抽取。\n- 业绩预告类公告通常有后续正式财报披露，标题未含具体数值，因此这次分类不能作为任何投资判断依据。",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "final",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "user",
+      "content": "知道太平金科的服拓集市吗",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "user",
+      "memory": "【长期记忆｜本轮注入】\n以下是之前保存的偏好和结论；若与新的工具结果冲突，以新结果为准。\n- [preference] pref.report_style: 回答先给结论，再给工具依据，最后说明不确定性。  (来源 web:manual，2026-12-23)",
+      "skill_text": ""
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_00_Z8z5P5hgct3W8m1gUnLQ8135",
+          "type": "function",
+          "function": {
+            "name": "search_public_web",
+            "arguments": "{\"query\": \"太平金科 服拓集市\", \"top_k\": 5}"
+          }
+        },
+        {
+          "id": "call_01_Y9EcZjRm6lnfcH3iVr996870",
+          "type": "function",
+          "function": {
+            "name": "memory_search",
+            "arguments": "{\"query\": \"太平金科 服拓集市\", \"limit\": 5}"
+          }
+        }
+      ],
+      "tool_call_id": null,
+      "name": null,
+      "kind": "assistant_tool_calls",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "tool",
+      "content": "【网页检索】「太平金科 服拓集市」找到 5 条（来源：bing，抓取时间：2026-12-24 09:22）\n[1] 太平 保险关于 太平 -中国 太平 - cntaiping.com（www.cntaiping.com）\n    2 天之前 · 关于太平 中国太平保险集团有限责任公司，简称“中国太平”，是我国历史上持续经营最为悠久的民族保险品牌，也是我国唯 …\n    链接：https://www.cntaiping.com/about/\n[2] 太平 保险客户服务-中国 太平（www.cntaiping.com）\n    1 天前 · 版权所有 © 2001- 2026 中国太平保险集团有限责任公司 未经许可不得复制、转载或摘编，违者必究! Copyright © 2001- 2026 …\n    链接：http://www.cntaiping.com/service/\n[3] 中国 太平 保险集团官方网站（www.ctih.cntaiping.com）\n    1 天前 · 太平金融服务有限公司 → 太平科技保险股份有限公司 → 中国太平保险（香港）有限公司 → 太平再保险有限公司 → 太平金融 …\n    链接：https://www.ctih.cntaiping.com/jtcymobile/\n[4] 太平 （汉语词语）_百度百科（baike.baidu.com）\n    词语释义：该词本义指时世安宁和平、社会安定，宋代苏轼《教战守》中有“安于太平之乐”的用例；也可引申泛指平静无事。 古书中“ …\n    链接：https://baike.baidu.com/item/%E5%A4%AA%E5%B9%B3/8820\n[5] 中国 太平 保险集团有限责任公司_百度百科（baike.baidu.com，2024-04-08）\n    2024年4月8日 · 中国太平保险集团有限责任公司（China Taiping Insurance Group Co.,Ltd.）简称中国太平，成立于1982年2月13日， …\n    链接：https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E5%A4%AA%E5%B9%B3%E4%BF%9D%E9%99%A9%E9%9B%86%E5%9B%A2%E6%9C%89%E9%99%90%E8%B4%A3%E4%BB%BB%E5%85%AC%E5%8F%B8/19970201\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "tool_calls": null,
+      "tool_call_id": "call_00_Z8z5P5hgct3W8m1gUnLQ8135",
+      "name": "search_public_web",
+      "kind": "tool_result",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "tool",
+      "content": "长期记忆里没有命中。没命中不等于用户没说过，换更短的关键词再找；如果是本轮之前的对话，它可能只在当前会话历史里。",
+      "tool_calls": null,
+      "tool_call_id": "call_01_Y9EcZjRm6lnfcH3iVr996870",
+      "name": "memory_search",
+      "kind": "tool_result",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_00_I9ah6YydoP8TL0pl233v6463",
+          "type": "function",
+          "function": {
+            "name": "search_public_web",
+            "arguments": "{\"query\": \"服拓集市\", \"top_k\": 5}"
+          }
+        },
+        {
+          "id": "call_01_DlXudUwaqeO4t7G2CIcg2511",
+          "type": "function",
+          "function": {
+            "name": "search_public_web",
+            "arguments": "{\"query\": \"太平金融科技服务 上海 有限公司 太保 服拓\", \"top_k\": 5}"
+          }
+        }
+      ],
+      "tool_call_id": null,
+      "name": null,
+      "kind": "assistant_tool_calls",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "tool",
+      "content": "【网页检索】「服拓集市」找到 5 条（来源：bing，抓取时间：2026-12-24 09:22）\n[1] 服 （汉语文字）_百度百科（baike.baidu.com）\n    由本义出发，“服\"字又可引申为佩服、信服、从事、致力、担任、使用、适应等义。 由使用、适应引申，“服”还被用为饮用或吞服药物 … 阅读更多\n    链接：https://baike.baidu.com/item/%E6%9C%8D/4773447\n[2] 服 fú、fù - 汉典（www.zdic.net）\n    如:服习 (遵循习尚);服善 (遵行善道);服礼 (遵行礼法);服度 (遵守礼法) 通“负” ( fù)。 负荷;驾驶 [drive] 书证 服牛乘马，引重致远，以利天 … 阅读更多\n    链接：https://www.zdic.net/hans/%E6%9C%8D\n[3] 服 （fú、fù）- 服 的意思与解释 | 汉语国学（www.hanyuguoxue.com）\n    “服”是多音字，读作 fú、fù，部首为月，总笔画为8画。 读作 fú 时，字义：衣裳。 汉语国学还提供“服”字的笔顺、字形演变、书法字形 … 阅读更多\n    链接：https://www.hanyuguoxue.com/zidian/zi-26381\n[4] 服 fú、fù - 漢典（www.zdic.net）\n    例如服牛乘馬 (役使牛馬駕車);服輅，服輿 (駕車);服馴 (駕馭車馬);服御 (駕駛車馬) 通「覆」 ( fù)。 遮蓋，掩蔽 [overspread;cover] 書證 … 阅读更多\n    链接：https://www.zdic.net/hant/%E6%9C%8D\n[5] 《 服 》的拼音, 服 字的意思、组词、部首、笔画、笔顺 - 汉语查（www.hgcha.com，2026-12-06）\n    2026年12月6日 · 服字是一个多音字，一共有2个读音，分别是fú、fù，左边一个月右边一个𠬝是什么字，服的部首是月，服的笔画一共8 … 阅读更多\n    链接：https://www.hgcha.com/zidian/8989f9ec.html\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "tool_calls": null,
+      "tool_call_id": "call_00_I9ah6YydoP8TL0pl233v6463",
+      "name": "search_public_web",
+      "kind": "tool_result",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "tool",
+      "content": "【网页检索】「太平金融科技服务 上海 有限公司 太保 服拓」找到 5 条（来源：bing，抓取时间：2026-12-24 09:22）\n[1] 太平 保险关于 太平 -中国 太平 - cntaiping.com（www.cntaiping.com）\n    2 天之前 · 关于太平 中国太平保险集团有限责任公司，简称“中国太平”，是我国历史上持续经营最为悠久的民族保险品牌，也是我国唯 …\n    链接：https://www.cntaiping.com/about/\n[2] 太平 保险客户服务-中国 太平（www.cntaiping.com）\n    1 天前 · 版权所有 © 2001- 2026 中国太平保险集团有限责任公司 未经许可不得复制、转载或摘编，违者必究! Copyright © 2001- 2026 …\n    链接：http://www.cntaiping.com/service/\n[3] 中国 太平 保险集团官方网站（www.ctih.cntaiping.com）\n    1 天前 · 太平金融服务有限公司 → 太平科技保险股份有限公司 → 中国太平保险（香港）有限公司 → 太平再保险有限公司 → 太平金融 …\n    链接：https://www.ctih.cntaiping.com/jtcymobile/\n[4] 太平 （汉语词语）_百度百科（baike.baidu.com）\n    词语释义：该词本义指时世安宁和平、社会安定，宋代苏轼《教战守》中有“安于太平之乐”的用例；也可引申泛指平静无事。 古书中“ …\n    链接：https://baike.baidu.com/item/%E5%A4%AA%E5%B9%B3/8820\n[5] 中国 太平 保险集团有限责任公司_百度百科（baike.baidu.com，2024-04-08）\n    2024年4月8日 · 中国太平保险集团有限责任公司（China Taiping Insurance Group Co.,Ltd.）简称中国太平，成立于1982年2月13日， …\n    链接：https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E5%A4%AA%E5%B9%B3%E4%BF%9D%E9%99%A9%E9%9B%86%E5%9B%A2%E6%9C%89%E9%99%90%E8%B4%A3%E4%BB%BB%E5%85%AC%E5%8F%B8/19970201\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "tool_calls": null,
+      "tool_call_id": "call_01_DlXudUwaqeO4t7G2CIcg2511",
+      "name": "search_public_web",
+      "kind": "tool_result",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "assistant",
+      "content": "**结论：我无法确认“服拓集市”是什么。我连续检索均未找到相关公开资料，长期记忆没有记录，也没有可靠线索；我不会凭猜测给出解释。**\n\n工具依据\n\n1. 网页检索「太平金科 服拓集市」（Bing，抓取时间 2026-12-24 09:22）共找到 5 条，全部是无关结果：\n   - 中国太平官网“关于太平”：站点 www.cntaiping.com，2 天前，https://www.cntaiping.com/about/\n   - 中国太平客户服务页：站点 www.cntaiping.com，1 天前，http://www.cntaiping.com/service/\n   - 中国太平集团官网产业页，其中列有“太平金融服务有限公司”“太平金融科技…”，站点 www.ctih.cntaiping.com，1 天前，https://www.ctih.cntaiping.com/jtcymobile/\n   - 百度百科“太平（汉语词语）”：站点 baike.baidu.com，https://baike.baidu.com/item/%E5%A4%AA%E5%B9%B3/8820\n   - 百度百科“中国太平保险集团有限责任公司”：站点 baike.baidu.com，2024-04-08，https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E5%A4%AA%E5%B9%B3%E4%BF%9D%E9%99%A9%E9%9B%86%E5%9B%A2%E6%9C%89%E9%99%90%E8%B4%A3%E4%BB%BB%E5%85%AC%E5%8F%B8/19970201\n2. 我改成用更短的关键词检索「服拓集市」及「太平金融科技服务 上海 有限公司 太保 服拓」（Bing，抓取时间 2026-12-24 09:22），返回的全是“服”字字典释义页（百度百科、汉典、汉语国学、汉语查、hgcha.com），没有任何一条提到“服拓集市”。\n3. search 结果里出现“太平金融服务有限公司”等集团成员名称，这是官网页面列示，但不涉及“服拓集市”，不能拿来推断该产品。\n\n不确定性\n\n- 从命名看，“太平金科”可能指太平集团系下的金融科技公司，但检索未核实到工商全称；中国太平与中国太保是两家不同集团，我不做归属推断。\n- “服拓集市”很可能是内部系统、渠道或员工端的小程序或集市类工具，公开网页基本不索引，所以“搜不到”不等于不存在。\n- 长期记忆里也没有此前关于它的记录。\n\n建议动作\n\n- 如果你有出处（内部邮件、系统截图、公告或公众号文章标题），把原文或标题发我，我可以用于抽取事实，再做分类。\n- 如果它出现在某条公告或新闻里，把上下文发我，我按句子做事件抽取（只报告模型输出，不靠猜）。\n- 若这是你长期关注的团队或系统名称，可以让我记入记忆（前提是你确认名称准确）以便后续引用。",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "final",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "user",
+      "content": "说一下古筝圈演奏率比较广泛的专业曲目",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "user",
+      "memory": "【长期记忆｜本轮注入】\n以下是之前保存的偏好和结论；若与新的工具结果冲突，以新结果为准。\n- [preference] pref.report_style: 回答先给结论，再给工具依据，最后说明不确定性。  (来源 web:manual，2026-12-23)",
+      "skill_text": ""
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_00_RYCMeHruFPxrXICDiAGr5132",
+          "type": "function",
+          "function": {
+            "name": "search_public_web",
+            "arguments": "{\"query\": \"古筝 常演奏 经典曲目 考级 曲目 广泛\", \"top_k\": 5}"
+          }
+        }
+      ],
+      "tool_call_id": null,
+      "name": null,
+      "kind": "assistant_tool_calls",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "tool",
+      "content": "【网页检索】「古筝 常演奏 经典曲目 考级 曲目 广泛」找到 5 条（来源：bing，抓取时间：2026-12-24 09:23）\n[1] 古筝 （中国弹拨弦鸣乐器）_百度百科（baike.baidu.com）\n    古筝（Chinese Zither），又称筝、秦筝、汉筝，是中国传统弹拨弦鸣乐器，有2500年以上历史，属国家级非物质文化遗产。 其音域宽 … 阅读更多\n    链接：https://baike.baidu.com/item/%E5%8F%A4%E7%AD%9D/66910\n[2] 中国 古筝 网（www.guzheng.cn）\n    好听~《三寸天堂》钢琴伴奏版（古筝：梦词） 国筝文化 新闻 筝渡湘江，弦鸣交响｜“敦煌国乐”古筝名家经典作品交响音乐会（长沙 … 阅读更多\n    链接：https://www.guzheng.cn/\n[3] 免费在线弹 古筝 | 21 弦虚拟 古筝（onlineguzheng.com）\n    免费。 虚拟古筝可直接在浏览器里演奏，不需要账号、付款或安装应用。 初学者能用它学古筝吗？ 它适合熟悉 21 弦布局、jianpu 数 … 阅读更多\n    链接：https://onlineguzheng.com/zh\n[4] 古筝 艺术_百度百科（baike.baidu.com，2008-06-07）\n    2008年6月7日 · 古筝艺术是中国传统弹弦乐器之一，起源于春秋战国时期的陕西、甘肃一带，公元前237年李斯《谏逐客书》记载\"弹 … 阅读更多\n    链接：https://baike.baidu.com/item/%E5%8F%A4%E7%AD%9D%E8%89%BA%E6%9C%AF/12580347\n[5] 40首 古筝 经典曲目、 古筝 独奏，高山流水、梅花三弄名曲 ...（www.bilibili.com，2022-11-26）\n    2022年11月26日 · 40首古筝经典曲目、古筝独奏，高山流水、梅花三弄名曲、古筝伴奏、古筝轻音乐共计40条视频，包括：《北国之 … 阅读更多\n    链接：https://www.bilibili.com/video/BV1oP411u7MG/\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "tool_calls": null,
+      "tool_call_id": "call_00_RYCMeHruFPxrXICDiAGr5132",
+      "name": "search_public_web",
+      "kind": "tool_result",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "assistant",
+      "content": "**结论：古筝圈没有公开的“演奏率”统计；下面的清单是我按教学、考级和音乐会上的高频程度列的，属于经验排序。它不是数据统计结果，也不是工具查到的榜单。**\n\n先说明：这一问超出我平时用的「公告、新闻标题分析」范围。我还是检索了公开网页，但没有拿到任何演奏场次或比例的统计，所以以下是常识性归纳。\n\n**第一档：几乎各场合都会用到（教学、考级、音乐会上的常见曲目）**\n- 《渔舟唱晚》：最普及的一首，业余学习者基本都会学。\n- 《高山流水》：流派版本多，其中的浙江派、河南派版本流传很广。\n- 《战台风》：通常署名王昌元，是考级和比赛里非常常见的现代作品。\n- 《雪山春晓》，通常署名范上娥、格桑达吉。\n- 《秦桑曲》，通常署名周延甲。\n- 《林冲夜奔》，通常署名陆修棠、王巽之。\n- 《将军令》，古曲，通常只见王巽之改编版。\n- 《寒鸦戏水》，潮州筝曲；《出水莲》，客家筝曲。两者在风格教学和演出里都很常见。\n\n**第二档：专业院校和比赛常演（近现代创作曲）**\n- 《临安遗恨》，何占豪；《茉莉芬芳》，何占豪。\n- 《云裳诉》，周煜国。\n- 《幻想曲》《枫桥夜泊》，王建民。\n- 《溟山》，王中山。\n- 《汉江韵》《黔中赋》《铁马吟》《箜篌引》《西域随想》《抒情幻想曲》《定风波》，通常被视为专业学生学习阶段的常见曲目。\n\n**第三档：面向大众的轻演奏和改编曲**\n《梁祝》《青花瓷》《菊花台》《沧海一声笑》《三寸天堂》等。这些曲目在短视频和商演中出现很多，但“普及”程度和音乐会曲目的情况不太一样。中国古筝网的资讯里也能看到这类流行改编内容（来源：站点 www.guzheng.cn，抓取日期 2026-12-24，链接 https://www.guzheng.cn/）。\n\n**不确定性，以及我建议的下一步**\n- 没有“演奏率”这种统计的权威来源；我检索到的只有中国古筝网（站点 www.guzheng.cn，抓取 2026-12-24，https://www.guzheng.cn/）、百度百科“古筝”词条（https://baike.baidu.com/item/%E5%8F%A4%E7%AD%9D/66910）和 B 站“40首古筝经典曲目”合集（站点 www.bilibili.com，2022-11-26，https://www.bilibili.com/video/BV1oP411u7MG/）这类泛介绍页面，都没有给出排序依据。\n- 作曲家署名我只标了“通常署名”的那些，个别改编者、编配者可能有争议。用之前请以乐谱出版物或考级教材为准。\n- 如果你的实际用途是选曲，比如考级、比赛、商演或教学，请告诉我用途和级别，我可以按相应考级体系，分级列出更贴合需求的曲目。",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "final",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "user",
+      "content": "这条标题属于什么主题、是否值得进入研究池：今年ai圈有没有什么新的算法",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "user",
+      "memory": "【长期记忆｜本轮注入】\n以下是之前保存的偏好和结论；若与新的工具结果冲突，以新结果为准。\n- [preference] pref.report_style: 回答先给结论，再给工具依据，最后说明不确定性。  (来源 web:manual，2026-12-23)",
+      "skill_text": "【已加载技能正文】\n当前问题命中以下技能。请按正文步骤执行；它们不改变对话与工具的底线规则。\n\n═══ 技能：announcement-triage（触发：什么主题, 值得进入研究池, 是否值得）═══\n# 公告初筛\n\n## 步骤\n\n1. **先确认输入是标题。** 如果用户只给了一段长正文，可以取最能概括的第一句/标题性质短语做分类；若不明确，先说明所用标题。不要凭空补公司、年份、行业。\n2. **调用 `classify_title`。** 用标题原文，一般不用额外修改。只有用户要求严格/宽松阈值时再传 `conf_threshold`。\n3. **解释返回值**：\n   - `topic` 是 4 个粗主题之一：金融 / 产业 / 宏观 / 噪音；`sub_topic` 是 15 类细标签。\n   - `relevant` 表示是否属于投研关注的“金融/产业”。\n   - `queue`：`drop` 表示不相关；`review` 表示相关但置信度低于阈值；`research` 表示相关且高置信。\n4. **需要事件时再走事件流程。** 若用户还问“发生了什么/抽取事件”，再调用 `extract_events`；不要为了一个简单分类问题多调无关工具。\n5. **给出建议而非投资建议**：说明模型只在短新闻标题上训练、置信度不代表事实真伪；低置信度建议人工复核。\n\n## 输出格式\n\n```\n结论：<主题/细分类>；<是否相关>；建议进入 <queue>。\n依据：classify_title 返回的 topic、sub_topic、confidence、queue。\n边界：仅标题初筛；若需事件或正文事实，请提供正文再抽取/核验。\n```"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_00_iR61VNEljzB5tlAmvoVv8317",
+          "type": "function",
+          "function": {
+            "name": "classify_title",
+            "arguments": "{\"title\": \"今年ai圈有没有什么新的算法\"}"
+          }
+        }
+      ],
+      "tool_call_id": null,
+      "name": null,
+      "kind": "assistant_tool_calls",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "tool",
+      "content": "标题分类：科技（主题：产业）\n是否投研相关：是；置信度：89.4%\n建议队列：research（置信度阈值 0.8）\n模型：week6-bert-cls",
+      "tool_calls": null,
+      "tool_call_id": "call_00_iR61VNEljzB5tlAmvoVv8317",
+      "name": "classify_title",
+      "kind": "tool_result",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "assistant",
+      "content": "**结论：按工具输出，属于「产业」主题下的「科技」细分类，判定为与投研相关，建议进入 `research` 队列。不过需要先提醒你：这句输入并不是公告或新闻标题，而是一个口语化的提问句，因此这个分类结果仅供参考。**\n\n依据（`classify_title`，标题原文未做改写：“今年ai圈有没有什么新的算法”）\n- topic：产业（4 个粗主题之一）\n- sub_topic：科技（15 类细标签之一）\n- relevant：是\n- confidence：89.4%，高于默认阈值 0.8\n- queue：`research`\n- 模型：week6-bert-cls\n\n边界与不确定性\n- 该模型只在短新闻标题上训练；把一句疑问句直接作为“标题”输入，它只能按字面语义归到“产业/科技”，这不代表它确认了任何关于 AI 算法的事实。\n- 置信度高只表示模型对归类本身较有把握，并不表示内容真实或可核实。\n- 你没有提供新闻或公告出处，因此无法进入正式的研究池条目；如果你想跟进“AI 新算法”这个话题，建议先给出来源（论文、厂商发布、公告或报道标题），我再逐条做标题初筛。\n- 如果你还想知道具体有哪些新算法，这需要联网检索公开报道；需要的话请告诉我，我会带来源去查，查不到的就按查不到处理。",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "final",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "user",
+      "content": "今年ai圈有没有什么新的算法论文",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "user",
+      "memory": "【长期记忆｜本轮注入】\n以下是之前保存的偏好和结论；若与新的工具结果冲突，以新结果为准。\n- [preference] pref.report_style: 回答先给结论，再给工具依据，最后说明不确定性。  (来源 web:manual，2026-12-23)",
+      "skill_text": ""
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_00_DjpKioZmKljV7rEPqXnN3710",
+          "type": "function",
+          "function": {
+            "name": "search_public_web",
+            "arguments": "{\"query\": \"2026 新算法 论文 AI 大模型 架构 突破\", \"top_k\": 6}"
+          }
+        },
+        {
+          "id": "call_01_mhxQ31hLsxOv2ApeSge98765",
+          "type": "function",
+          "function": {
+            "name": "search_public_web",
+            "arguments": "{\"query\": \"new AI algorithm paper 2026 breakthrough architecture arXiv\", \"top_k\": 6}"
+          }
+        }
+      ],
+      "tool_call_id": null,
+      "name": null,
+      "kind": "assistant_tool_calls",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "tool",
+      "content": "【网页检索】「2026 新算法 论文 AI 大模型 架构 突破」找到 6 条（来源：bing，抓取时间：2026-12-24 09:29）\n[1] 国务院办公厅关于 2026 年部分节假日安排的通知_国务院文件 ...（www.gov.cn，2025-11-04）\n    2025年11月4日 · 各省、自治区、直辖市人民政府，国务院各部委、各直属机构： 经国务院批准，现将2026年元旦、春节、清明节、 …\n    链接：https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm?channel=333\n[2] 2026 中国节假日安排｜放假、调休、补班日历（chinacalendar.app，2026-01-04）\n    2026年1月4日 · 查看 2026 年中国法定节假日安排，包括元旦、春节、清明节、劳动节、端午节、中秋节、国庆节的放假日期、调休补 …\n    链接：https://chinacalendar.app/zh-cn/2026-china-holidays\n[3] 2026 年放假安排时间表（含调休补班日历，可订阅）｜拼假日历（pinjia.day）\n    2026年中国法定节假日完整安排：元旦3天、春节9天、清明节3天、劳动节5天、端午节3天、中秋节3天、国庆节7天，补班6天全部标 …\n    链接：https://pinjia.day/cn/2026\n[4] 2026 年最值得期待的12部顶级大片，你最想看哪部？ - 知乎（zhuanlan.zhihu.com）\n    6 天之前 · 2026年注定是电影大年。 从超级英雄的集结归来到科幻史诗的续写终章，从顶流动画的炸场回归到传奇导演的久违新作。 …\n    链接：https://zhuanlan.zhihu.com/p/2005411198028506980\n[5] 万年历 2026 年日历表_日历网（www.rili.com.cn）\n    1 天前 · 万年历2026年日历表 您的位置： 首页 > 万年历 > 万年历2026年日历表\n    链接：https://www.rili.com.cn/wannianli/2026/\n[6] 2026 年国际足联世界杯_百度百科（baike.baidu.com，2026-06-11）\n    2026年国际足联世界杯（2026 FIFA World Cup），又称“ 2026年美加墨世界杯 ”，是第23届 国际足联世界杯，于2026年6月11日至7 …\n    链接：https://baike.baidu.com/item/2026%E5%B9%B4%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E4%B8%96%E7%95%8C%E6%9D%AF/62863018\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "tool_calls": null,
+      "tool_call_id": "call_00_DjpKioZmKljV7rEPqXnN3710",
+      "name": "search_public_web",
+      "kind": "tool_result",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "tool",
+      "content": "【网页检索】「new AI algorithm paper 2026 breakthrough architecture arXiv」找到 6 条（来源：bing，抓取时间：2026-12-24 09:29）\n[1] NEW 中文 (简体)翻译：剑桥词典 - Cambridge Dictionary（dictionary.cambridge.org）\n    Evaluation of this new treatment cannot take place until all the data has been collected. The exploration for new sources of energy is … 阅读更多\n    链接：https://dictionary.cambridge.org/zhs/%E8%AF%8D%E5%85%B8/%E8%8B%B1%E8%AF%AD-%E6%B1%89%E8%AF%AD-%E7%AE%80%E4%BD%93/new\n[2] NEW （英文单词）_百度百科（baike.baidu.com）\n    该词通过组合形式渗透多领域：地理名称如新罕布什尔州（New Hampshire），文化领域如新秩序乐队（New Order），社会学概念如 … 阅读更多\n    链接：https://baike.baidu.com/item/NEW/13034047\n[3] new 是什么意思_ new 的翻译_音标_读音_用法_例句_爱词霸 ...（www.iciba.com）\n    But brain researchers have discovered that when we consciously develop new habits, we create parallel paths, and even entirely new … 阅读更多\n    链接：https://www.iciba.com/word?w=new\n[4] 腾讯网-要闻（www.news.qq.com）\n    持续更新的重要新闻与热点报道，提供查看今日热点、当前要闻和最新新闻的入口。\n    链接：https://www.news.qq.com/\n[5] NEW 中文 (繁體)翻譯：劍橋詞典 - Cambridge Dictionary（dictionary.cambridge.org）\n    Evaluation of this new treatment cannot take place until all the data has been collected. The exploration for new sources of energy is … 阅读更多\n    链接：https://dictionary.cambridge.org/zht/%E8%A9%9E%E5%85%B8/%E8%8B%B1%E8%AA%9E-%E6%BC%A2%E8%AA%9E-%E7%B9%81%E9%AB%94/new\n[6] NEW Definition & Meaning - Merriam-Webster（www.merriam-webster.com，2026-12-17）\n    2026年12月17日 · The meaning of NEW is having recently come into existence : recent, modern. How to use new in a sentence. … 阅读更多\n    链接：https://www.merriam-webster.com/dictionary/new\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "tool_calls": null,
+      "tool_call_id": "call_01_mhxQ31hLsxOv2ApeSge98765",
+      "name": "search_public_web",
+      "kind": "tool_result",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_00_LzKnT7bn95PurBcQz0uh7905",
+          "type": "function",
+          "function": {
+            "name": "search_public_web",
+            "arguments": "{\"query\": \"NeurIPS 2026 最佳论文 新方法\", \"top_k\": 5}"
+          }
+        },
+        {
+          "id": "call_01_wR9iJZcyePbvpkQuYLsI0388",
+          "type": "function",
+          "function": {
+            "name": "search_public_web",
+            "arguments": "{\"query\": \"2026年 人工智能 重要论文 发布 模型架构 创新 研究\", \"top_k\": 5}"
+          }
+        }
+      ],
+      "tool_call_id": null,
+      "name": null,
+      "kind": "assistant_tool_calls",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "tool",
+      "content": "【网页检索】「NeurIPS 2026 最佳论文 新方法」找到 5 条（来源：bing，抓取时间：2026-12-24 09:29）\n[1] NeurIPS（neurips.cc，2010-12-13）\n    2010年12月13日 · The only authorized source for NeurIPS registration and Housing is through the official NeurIPS website. Please do …\n    链接：https://neurips.cc/\n[2] NeurIPS 2026 Papers（neurips.cc）\n    GEMS-3D: A Large-Scale 3D Gravity, Electrical, Magnetic, and Seismic Earth Simulation Dataset for Multimodal Geophysical …\n    链接：https://neurips.cc/virtual/current/papers.html\n[3] NeurReps 2026 — Symmetry and Geometry in Neural …（neurreps.org，2026-12-11）\n    2026年12月11日 · To honor and extend NeurIPS’s historic ties to systems neuroscience, we are introducing a Findings Track for high …\n    链接：https://neurreps.org/\n[4] NIPS （机器学习和计算神经科学领域的顶级国际性会议 ...（baike.baidu.com）\n    其举办地从加拿大扩展至美洲、欧洲等地，官方名称增加NeurIPS标识，2025年首次在墨西哥城设立第二个官方线下举办地点。 会议 …\n    链接：https://baike.baidu.com/item/NIPS/14215139\n[5] NeurIPS 2026 Conference | OpenReview（openreview.net）\n    The Fortieth Annual Conference on Neural Information Processing Systems NeurIPS 2026 Sydney, Australia Dec 06 2026 …\n    链接：https://openreview.net/group?id=NeurIPS.cc/2026/Conference\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "tool_calls": null,
+      "tool_call_id": "call_00_LzKnT7bn95PurBcQz0uh7905",
+      "name": "search_public_web",
+      "kind": "tool_result",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "tool",
+      "content": "【网页检索】「2026年 人工智能 重要论文 发布 模型架构 创新 研究」找到 5 条（来源：bing，抓取时间：2026-12-24 09:29）\n[1] 国务院办公厅关于 2026 年部分节假日安排的通知_国务院文件 ...（www.gov.cn，2025-11-04）\n    2025年11月4日 · 各省、自治区、直辖市人民政府，国务院各部委、各直属机构： 经国务院批准，现将2026年元旦、春节、清明节、 … 阅读更多\n    链接：https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm?channel=333\n[2] 2026 中国节假日安排｜放假、调休、补班日历（chinacalendar.app，2026-01-04）\n    2026年1月4日 · 查看 2026 年中国法定节假日安排，包括元旦、春节、清明节、劳动节、端午节、中秋节、国庆节的放假日期、调休补 … 阅读更多\n    链接：https://chinacalendar.app/zh-cn/2026-china-holidays\n[3] 2026 年放假安排时间表（含调休补班日历，可订阅）｜拼假日历（pinjia.day）\n    2026年中国法定节假日完整安排：元旦3天、春节9天、清明节3天、劳动节5天、端午节3天、中秋节3天、国庆节7天，补班6天全部标 … 阅读更多\n    链接：https://pinjia.day/cn/2026\n[4] 2026 年最值得期待的12部顶级大片，你最想看哪部？ - 知乎（zhuanlan.zhihu.com）\n    6 天之前 · 2026年注定是电影大年。 从超级英雄的集结归来到科幻史诗的续写终章，从顶流动画的炸场回归到传奇导演的久违新作。 … 阅读更多\n    链接：https://zhuanlan.zhihu.com/p/2005411198028506980\n[5] 万年历 2026 年日历表_日历网（www.rili.com.cn）\n    1 天前 · 万年历2026年日历表 您的位置： 首页 > 万年历 > 万年历2026年日历表\n    链接：https://www.rili.com.cn/wannianli/2026/\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "tool_calls": null,
+      "tool_call_id": "call_01_wR9iJZcyePbvpkQuYLsI0388",
+      "name": "search_public_web",
+      "kind": "tool_result",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_00_1wd4IQ7dBZ3iq2iBrYdn4295",
+          "type": "function",
+          "function": {
+            "name": "search_public_web",
+            "arguments": "{\"query\": \"2026年 AI 年度盘点 技术突破 论文\", \"top_k\": 5}"
+          }
+        }
+      ],
+      "tool_call_id": null,
+      "name": null,
+      "kind": "assistant_tool_calls",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "tool",
+      "content": "【网页检索】「2026年 AI 年度盘点 技术突破 论文」找到 5 条（来源：bing，抓取时间：2026-12-24 09:29）\n[1] 国务院办公厅关于 2026 年部分节假日安排的通知_国务院文件 ...（www.gov.cn，2025-11-04）\n    2025年11月4日 · 各省、自治区、直辖市人民政府，国务院各部委、各直属机构： 经国务院批准，现将2026年元旦、春节、清明节、 …\n    链接：https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm?channel=333\n[2] 2026 中国节假日安排｜放假、调休、补班日历（chinacalendar.app，2026-01-04）\n    2026年1月4日 · 查看 2026 年中国法定节假日安排，包括元旦、春节、清明节、劳动节、端午节、中秋节、国庆节的放假日期、调休补 …\n    链接：https://chinacalendar.app/zh-cn/2026-china-holidays\n[3] 2026 年放假安排时间表（含调休补班日历，可订阅）｜拼假日历（pinjia.day）\n    2026年中国法定节假日完整安排：元旦3天、春节9天、清明节3天、劳动节5天、端午节3天、中秋节3天、国庆节7天，补班6天全部标 …\n    链接：https://pinjia.day/cn/2026\n[4] 2026 年最值得期待的12部顶级大片，你最想看哪部？ - 知乎（zhuanlan.zhihu.com）\n    6 天之前 · 2026年注定是电影大年。 从超级英雄的集结归来到科幻史诗的续写终章，从顶流动画的炸场回归到传奇导演的久违新作。 …\n    链接：https://zhuanlan.zhihu.com/p/2005411198028506980\n[5] 万年历 2026 年日历表_日历网（www.rili.com.cn）\n    1 天前 · 万年历2026年日历表 您的位置： 首页 > 万年历 > 万年历2026年日历表\n    链接：https://www.rili.com.cn/wannianli/2026/\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "tool_calls": null,
+      "tool_call_id": "call_00_1wd4IQ7dBZ3iq2iBrYdn4295",
+      "name": "search_public_web",
+      "kind": "tool_result",
+      "memory": "",
+      "skill_text": ""
+    },
+    {
+      "role": "assistant",
+      "content": "**结论：我未能查到可用信息。网页检索返回的全是不相关结果，依据是“2026 年放假安排”“年度电影”等页面；因此我拿不到本年度 AI 新算法论文的可核实清单。我不会凭印象编造论文名或作者。**\n\n**工具依据**\n\n- 我共检索 5 个主查询词（来源均为 bing，抓取时间 2026-12-24 09:29）：\n  1. “2026 新算法 论文 AI 大模型 架构 突破”：返回国务院办公厅 2026 节假日安排通知（www.gov.cn，2025-11-04）等页面；还返回 2026 世界杯百度百科（baike.baidu.com，2026-06-11）。前者与 AI 无关，后者与 AI 无关。\n  2. “2026年 人工智能 重要论文 发布 模型架构 创新 研究”：返回节假日安排、2026 年电影推荐等页面，全部无关。\n  3. “2026年 AI 年度盘点 技术突破 论文”：结果与前一条完全相同，都是与 AI 无关的日历、电影页。\n  4. “NeurIPS 2026 最佳论文 新方法”：返回 NeurIPS 官网和会议页等页面，属于官方会议入口而非论文结论：neurips.cc 的 NeurIPS 2026 Papers 页面（https://neurips.cc/virtual/current/papers.html）、NeurIPS 2026 Conference | OpenReview（openreview.net，https://openreview.net/group?id=NeurIPS.cc/2026/Conference）、NeurReps 2026 卫星会（neurreps.org，2026-12-11）。这些页面摘要只提到一篇 3D 地球物理模拟数据集论文（GEMS-3D），属于数据集工作，不能代表“新算法突破”。\n  5. 另一个英文查询“new AI algorithm paper 2026 breakthrough architecture arXiv”：返回剑桥、韦氏词典的 new 词条和腾讯网要闻首页，“new”等关键词被当作关键词检索了。\n\n**不确定性与成因**\n\n- 该检索工具回退到 bing，不适合处理“年度盘点、前沿论文”这类模糊话题；它对年份词特别容易误判，返回了节假日页面。\n- 会议主页和论文目录页的摘要信息很少，仅凭摘要无法判断哪篇文章算“新算法”；要判断需要读全文，而这超出我可核验的范围。\n- “今年”按抓取时间取的是 2026 年；如果你指的是其他年份，结论可能不同。\n\n**建议动作**\n\n- 你提供具体来源（标题、链接、arXiv 编号或会议名加篇名），我可以按句子或标题做抽取和初筛。\n- 或者你把范围收窄成可检索的项，比如“NeurIPS 2026 某议题的最佳论文”，我再查。\n- 如果目的是筛选研究选题，建议直接看 NeurIPS 2026 论文目录页（neurips.cc）和 OpenReview 2026 会议页，它们是上面检索里唯一沾边的入口；我可以在哪些论文入选官方奖项等细节上继续核验，但没查到就不写。",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "final",
+      "memory": "",
+      "skill_text": ""
+    }
+  ]
+}

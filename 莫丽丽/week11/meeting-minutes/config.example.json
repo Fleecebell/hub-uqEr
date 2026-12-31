@@ -1,0 +1,38 @@
+{
+  "tools": {
+    "ffmpeg": "C:/path/to/ffmpeg.exe",
+    "ffprobe": "C:/path/to/ffprobe.exe",
+    "soffice": "C:/Program Files/LibreOffice/program/soffice.exe"
+  },
+  "asr": {
+    "backend": "faster-whisper",
+    "language": null,
+    "chunk_seconds": 900,
+    "overlap_seconds": 5,
+    "retries": 2,
+    "faster_whisper": {
+      "model": "large-v3",
+      "device": "auto",
+      "compute_type": "auto",
+      "beam_size": 5,
+      "vad_filter": true
+    },
+    "openai": {
+      "model": "whisper-1",
+      "diarize_model": "gpt-4o-transcribe-diarize",
+      "api_key_env": "OPENAI_API_KEY",
+      "base_url": null,
+      "max_upload_mb": 24,
+      "timeout_seconds": 900
+    },
+    "command": {
+      "argv": [
+        "C:/path/to/python.exe",
+        "C:/path/to/your_asr.py",
+        "{audio}",
+        "{output}"
+      ],
+      "timeout_seconds": 3600
+    }
+  }
+}

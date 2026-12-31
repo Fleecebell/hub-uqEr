@@ -1,0 +1,33 @@
+{
+  "note": "仅记录还原后课堂文件状态；原始包已由课程提供。",
+  "files": {
+    "code/README.md": {
+      "bytes": 27453,
+      "lines": 412,
+      "sha256": "ad6d78eaae5e5f7bb75d3e874377932d98d1e872b5e05b30cbae82d280592d79"
+    },
+    "code/service/app.py": {
+      "bytes": 34002,
+      "lines": 789,
+      "sha256": "cfd9960437fe43ad2b737c9e84188ee62359f04dc1d973d9bd945509cb001a0c"
+    },
+    "code/skills/registry.py": {
+      "bytes": 5839,
+      "lines": 138,
+      "sha256": "2b11fa534ce6405c8c7f327743484367271bcdc660c4812ab2ac04c5f0ec41fe"
+    },
+    "code/skills/test_registry.py": {
+      "bytes": 3558,
+      "lines": 92,
+      "sha256": "9d4880d2b4ad07040dcba0bb03a1ab89438d1bb39aeba8c6e856e2e737d017e0"
+    }
+  },
+  "code_skills_entries": [
+    "__init__.py",
+    "annual_report_check",
+    "company_compare",
+    "registry.py",
+    "risk_scan",
+    "test_registry.py"
+  ]
+}

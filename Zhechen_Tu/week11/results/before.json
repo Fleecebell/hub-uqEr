@@ -1,0 +1,81 @@
+{
+  "utc": "2026-12-25T19:29:07.896606+00:00",
+  "repo": "nlp-bpQPh/hub-uqEr",
+  "author": "tuzhechen2005",
+  "main": [
+    "week01",
+    "week02",
+    "week03",
+    "week04",
+    "week05",
+    "week06",
+    "week07",
+    "week09",
+    "week10"
+  ],
+  "prs": [
+    {
+      "number": 160,
+      "state": "MERGED",
+      "weeks": [
+        9
+      ]
+    },
+    {
+      "number": 159,
+      "state": "MERGED",
+      "weeks": [
+        10
+      ]
+    },
+    {
+      "number": 114,
+      "state": "MERGED",
+      "weeks": [
+        7
+      ]
+    },
+    {
+      "number": 89,
+      "state": "MERGED",
+      "weeks": [
+        6
+      ]
+    },
+    {
+      "number": 80,
+      "state": "MERGED",
+      "weeks": [
+        5
+      ]
+    },
+    {
+      "number": 59,
+      "state": "MERGED",
+      "weeks": [
+        4
+      ]
+    },
+    {
+      "number": 52,
+      "state": "MERGED",
+      "weeks": [
+        3
+      ]
+    },
+    {
+      "number": 36,
+      "state": "MERGED",
+      "weeks": [
+        2
+      ]
+    },
+    {
+      "number": 19,
+      "state": "MERGED",
+      "weeks": [
+        1
+      ]
+    }
+  ]
+}

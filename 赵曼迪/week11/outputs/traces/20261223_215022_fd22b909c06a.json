@@ -1,0 +1,556 @@
+{
+  "question": "目前AI圈有什么大新闻",
+  "mode": "function_call",
+  "final_answer": "**结论：这次没有查到可靠的「AI 圈大新闻」汇总。** 我向公开网页检索发送了 6 组不同关键词（中英文都有），返回的结果大多是官网首页、百科词条和词典页面，缺少带日期、可核实的最新报道。因此，下面只能列出少数带时效线索的条目，而且**它们都来自厂商自家页面或标签聚合页，不是新闻报道，不能当作“大新闻”结论。**\n\n**工具依据（search_public_web；来源为 bing；抓取时间 2026-12-23 21:50）**\n\n带时效线索的少量条目：\n| 线索 | 站点 | 日期 | 链接 |\n|---|---|---|---|\n| 元宝已接入最新混元 Hy4 模型，长程任务表现提升、首次引入视觉理解 | 元宝（腾讯） | 页面显示“1 天前” | http://ai.tencent.com/ |\n| Kimi K3.2 Flash 上线，支持 100 万 Token 上下文、原生图像/视频输入 | Kimi 官网 | 未标注 | https://www.kimi.com/ |\n| 「OpenAI 推出 Voyager 项目，首款模型 GPT-Ada 覆盖芯片设计、机器人等方向」 | IT之家 OpenAI 标签页 | 未标注具体日期 | https://www.ithome.com/tags/openai/ |\n| 「Google 2026 年 11 月 AI 更新汇总」 | Google Blog | 2026-11（月级） | https://blog.google/innovation-and-ai/technology/ai/ |\n| 千问（阿里 Qwen 入口页） | 千问官网 | 未标注 | https://www.qianwen.com/ |\n\n噪音型结果（已剔除，不计入）：ai-bot.cn 的 AI 工具导航站、IBM 的「什么是 AI」、「百度百科/汉典/教育部辞典」中关于“人工”“大”的词条解释，以及 ChatGPT 下载页等。\n\n**不确定性 / 建议动作**\n- 上述条目来自厂商官网、标签聚合页和月级更新页，**没有新闻正文，也没有明确发布日期，我无法核实真伪、先后顺序和重要性**。如果要引用，请先打开原链接阅读原文。\n- 检索工具对“最新/大新闻”这类宽泛时效查询的召回质量很差。建议收窄范围后再查，例如具体公司或方向，如“OpenAI 本周发布”“英伟达财报 AI 业务”“国产大模型 牌照/备案”“AI 芯片出口管制”。\n- 如果你需要，可以告诉我你关心的细分（模型发布 / 融资 / 监管 / 算力与芯片 / 应用落地），我可以再定向查一轮，或者你把看到的链接发给我，我用 extract_events 抽取事件类型和论元。",
+  "steps": [
+    {
+      "step": 1,
+      "tool": "search_public_web",
+      "args": {
+        "query": "AI 最新 重大新闻",
+        "top_k": 8
+      },
+      "observation": "【网页检索】「AI 最新 重大新闻」找到 8 条（来源：bing，抓取时间：2026-12-23 21:50）\n[1] AI 工具集官网 | 1000+ AI 工具集合，国内外 AI 工具集导航大全（ai-bot.cn）\n    13 小时之前 · AI工具集官网收录了国内外数百个AI工具，该导航网站包括AI写作工具、AI图像生成和背景移除、AI视频制作、AI音频转 …\n    链接：https://ai-bot.cn/\n[2] What is artificial intelligence ( AI )? - IBM（www.ibm.com，2026-11-23）\n    2026年11月23日 · Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, …\n    链接：https://www.ibm.com/think/topics/artificial-intelligence\n[3] Making AI helpful for everyone - Google AI - Google AI（developers.google.cn，2024-09-17）\n    2024年9月17日 · We approach AI boldly and responsibly, working together with experts, partners and other organizations so our …\n    链接：https://developers.google.cn/ai/\n[4] Kimi AI 官网：K3.2 Flash 上线，性价比更高（www.kimi.com）\n    体验 Kimi K3.2 Flash，一款更快、更具性价比的模型，适合日常任务。支持 100 万 Token 上下文窗口及原生图像和视频输入，在编程 …\n    链接：https://www.kimi.com/\n[5] 元宝-腾讯旗下全能 AI 助手（ai.tencent.com）\n    1 天前 · 元宝是腾讯推出的全能 AI 助手，已接入最新的混元 Hy4 模型。 新模型全面提升长程任务表现，首次引入视觉理解。 元宝可辅 …\n    链接：http://ai.tencent.com/\n[6] 目前有哪些主流的 AI ？ - 知乎（www.zhihu.com）\n    1、AI 写作类 ①ChatGPT： chat.openai.com 知名度最高的AI，最好用 ②Ntion AI： notion.ai 非常流畅好用的文档写作类工具 …\n    链接：https://www.zhihu.com/question/591009674\n[7] 千问-阿里 AI 助手（www.qianwen.com）\n    千问是阿里官方AI助手，提供最强Qwen大模型体验的第一入口，助力你的工作、学习、生活。 支持 AI 搜索、网页总结、AI PPT、AI …\n    链接：https://www.qianwen.com/\n[8] Official Google AI news and updates | Google Blog（blog.google）\n    The latest AI news we announced in November 2026 Here are Google’s latest AI updates from November 2026 By News from …\n    链接：https://blog.google/innovation-and-ai/technology/ai/\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 853,
+      "tokens": {
+        "prompt": 3324,
+        "completion": 134,
+        "cache_hit": 2432,
+        "calls": 1
+      }
+    },
+    {
+      "step": 2,
+      "tool": "search_public_web",
+      "args": {
+        "query": "人工智能 行业 大事件 模型发布",
+        "top_k": 8
+      },
+      "observation": "【网页检索】「人工智能 行业 大事件 模型发布」找到 8 条（来源：bing，抓取时间：2026-12-23 21:50）\n[1] 人工 （汉语词汇）_百度百科（baike.baidu.com）\n    该词包含三层基本含义：一指人造物（如人工湖），区别于自然物；二指人力劳作（如人工降雨），与机械力相对；三为工作量单位， … 阅读更多\n    链接：https://baike.baidu.com/item/%E4%BA%BA%E5%B7%A5/4377695\n[2] 人工 ：仝，不读gong，跟“全”差一笔，你知道它正确的读音吗？（www.toutiao.com，2024-03-13）\n    2024年3月13日 · 从上图中我们可以看到，“仝”字的汉语拼音读作【tóng】，读第二声，音同“同”。上下结构，部首是“人”字部，总笔画 … 阅读更多\n    链接：https://www.toutiao.com/article/7345448737164083753/\n[3] 人工 的意思|汉典「 人工 」词语解释（www.zdic.net）\n    人工 同音词 仁公rén gōng古代对地位尊贵者的敬称。 人功rén gōng人力。 壬公rén gōng见“ [ [壬夫]]”。 人公rén gōng周代三公之一， … 阅读更多\n    链接：https://www.zdic.net/hans/%E4%BA%BA%E5%B7%A5\n[4] 人工 （rén gōng）- 人工 的意思与解释 | 汉语国学（www.hanyuguoxue.com）\n    人工的拼音是rén gōng。 ① 用人力做的，相对于自然力而言。 也称为「人工儿」。 ② 工作时一人为一工，人工即人数。 ③ 人的工夫 … 阅读更多\n    链接：https://www.hanyuguoxue.com/cidian/ci-c21a24e92\n[5] 人工 （ 人工 ）_百度百科（baike.baidu.com）\n    百度百科是一部内容开放、自由的网络百科全书，旨在创造一个涵盖所有领域知识，服务所有互联网用户的中文知识性百科全书。在这 … 阅读更多\n    链接：https://baike.baidu.com/item/%E4%BA%BA%E5%B7%A5/22840788\n[6] < 人工 : ㄖㄣˊ ㄍㄨㄥ >辭典檢視 - 教育部《重編國語辭典 ...（dict.revised.moe.edu.tw，2021-07-22）\n    2021年7月22日 · 字詞:人工,注音:ㄖㄣˊ ㄍㄨㄥ,釋義:1.用人力做的，相對於自然力而言。 《二刻拍案驚奇》卷一九：「另結一枝開頭牡 … 阅读更多\n    链接：https://dict.revised.moe.edu.tw/dictView.jsp?ID=135704&amp;la=0&amp;powerMode=0\n[7] 人工 智能概述 - 清华大学出版社（www.tup.tsinghua.edu.cn，2025-02-14）\n    2025年2月14日 · 1.1.1 引言 人工智能(artificial intelligence, AI)是一门新兴学科,它的概念最早是在 1956 年的达特茅斯会议上正式提出的 … 阅读更多\n    链接：https://www.tup.tsinghua.edu.cn/upload/books/yz/107125-01.pdf\n[8] 人工 是什么意思_ 人工 的翻译_音标_读音_用法_例句_爱词霸 ...（www.iciba.com）\n    China was the first country in the world to synthesize crystalline insulin, a bioactive protein. 中国在世界上最早用人工方法合成一种有 … 阅读更多\n    链接：https://www.iciba.com/word?w=%E4%BA%BA%E5%B7%A5\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 638,
+      "tokens": {
+        "prompt": 3324,
+        "completion": 134,
+        "cache_hit": 2432,
+        "calls": 1
+      }
+    },
+    {
+      "step": 3,
+      "tool": "search_public_web",
+      "args": {
+        "query": "大模型 发布 新闻 2026年12月",
+        "top_k": 8
+      },
+      "observation": "【网页检索】「大模型 发布 新闻 2026年12月」找到 8 条（来源：bing，抓取时间：2026-12-23 21:50）\n[1] 大 （汉语文字）_百度百科（baike.baidu.com）\n    “大”可以用在很多方面，比如可以说“大苹果”“大西瓜”“大杯”等，《诗经》里面的“大兕”就是大犀牛的意思，这是从体积、重量、容量上 … 阅读更多\n    链接：https://baike.baidu.com/item/%E5%A4%A7/34128\n[2] 大 dà、dài、tài - 汉典（www.zdic.net）\n    大，读音dà、dài、tài，部首大，3画：指面积、体积、容量、数量、强度、力量超过一般或超过所比较的对象，与“ 小 ”相对：～厅。 … 阅读更多\n    链接：https://www.zdic.net/hans/%E5%A4%A7\n[3] 大 （dà、dài、tài）- 大 的意思与解释 | 汉语国学（www.hanyuguoxue.com）\n    “大”是多音字，读作 dà、dài、tài，部首为大，总笔画为3画。 读作 dà 时，字义：指面积、体积、容量、数量、强度、力量超过一般或 … 阅读更多\n    链接：https://www.hanyuguoxue.com/zidian/zi-22823\n[4] 大 - 維基詞典，自由的多語言詞典（zh.wiktionary.org）\n    4 天之前 · 大 （大部 +0畫，共3畫， 倉頡碼：大（K）， 四角號碼： 4003 0 或 4080 0， 部件組合： ⿻ 一 人 或 ⿸ 𠂇 ㇏） 康熙部首 … 阅读更多\n    链接：https://zh.wiktionary.org/zh-hant/%E5%A4%A7\n[5] 大大（文化术语）_百度百科（baike.baidu.com）\n    “大大”指与父亲，“大”则是指父亲同辈且比父亲年龄大的兄长夫妇，“大”既是可称呼父亲的兄长（也有称作”男大”），也可称呼父亲兄长 … 阅读更多\n    链接：https://baike.baidu.com/item/%E5%A4%A7%E5%A4%A7/3484544\n[6] 大字笔画、笔顺、笔划 - 大字怎么写?（www.hanzipi.com，2026-08-04）\n    2026年8月4日 · 查询汉字《大》的笔画顺序和规范笔划，通过《大》的笔顺动画学习正确的写法。\n    链接：https://www.hanzipi.com/%E5%A4%A7.html\n[7] < 大 : ㄉㄚˋ >辭典檢視 - 教育部《重編國語辭典修訂本》2021（dict.revised.moe.edu.tw，2021-07-22）\n    2021年7月22日 · 字詞:大,注音:ㄉㄚˋ,大部+0畫 共3畫 (常用字),釋義: [形] 1.在體積、面積、容量、數量、強度、深度、力量等方面超過 … 阅读更多\n    链接：https://dict.revised.moe.edu.tw/dictView.jsp?ID=1919&amp;la=0&amp;powerMode=0\n[8] < 大 : ㄊㄞˋ >辭典檢視 - 教育部《重編國語辭典修訂本》2021（dict.revised.moe.edu.tw，2021-07-22）\n    2021年7月22日 · 字詞:大,注音:ㄊㄞˋ,大部+0畫 共3畫 (常用字),釋義: [形] 至高無上的。 通「太」、「泰」。 清．江沅《說文釋例．卷 … 阅读更多\n    链接：https://dict.revised.moe.edu.tw/dictView.jsp?ID=2485&amp;la=0&amp;powerMode=0\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 585,
+      "tokens": {
+        "prompt": 5054,
+        "completion": 189,
+        "cache_hit": 3456,
+        "calls": 1
+      }
+    },
+    {
+      "step": 4,
+      "tool": "search_public_web",
+      "args": {
+        "query": "AI news December 2026 model release",
+        "top_k": 8
+      },
+      "observation": "【网页检索】「AI news December 2026 model release」找到 8 条（来源：bing，抓取时间：2026-12-23 21:50）\n[1] AI 工具集官网 | 1000+ AI 工具集合，国内外 AI 工具集导航大全（ai-bot.cn）\n    13 小时之前 · AI工具集官网收录了国内外数百个AI工具，该导航网站包括AI写作工具、AI图像生成和背景移除、AI视频制作、AI音频转 …\n    链接：https://ai-bot.cn/\n[2] What is artificial intelligence ( AI )? - IBM（www.ibm.com，2026-11-23）\n    2026年11月23日 · Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, …\n    链接：https://www.ibm.com/think/topics/artificial-intelligence\n[3] Making AI helpful for everyone - Google AI - Google AI（developers.google.cn，2024-09-17）\n    2024年9月17日 · We approach AI boldly and responsibly, working together with experts, partners and other organizations so our …\n    链接：https://developers.google.cn/ai/\n[4] Kimi AI 官网：K3.2 Flash 上线，性价比更高（www.kimi.com）\n    体验 Kimi K3.2 Flash，一款更快、更具性价比的模型，适合日常任务。支持 100 万 Token 上下文窗口及原生图像和视频输入，在编程 …\n    链接：https://www.kimi.com/\n[5] 元宝-腾讯旗下全能 AI 助手（ai.tencent.com）\n    1 天前 · 元宝是腾讯推出的全能 AI 助手，已接入最新的混元 Hy4 模型。 新模型全面提升长程任务表现，首次引入视觉理解。 元宝可辅 …\n    链接：http://ai.tencent.com/\n[6] 目前有哪些主流的 AI ？ - 知乎（www.zhihu.com）\n    1、AI 写作类 ①ChatGPT： chat.openai.com 知名度最高的AI，最好用 ②Ntion AI： notion.ai 非常流畅好用的文档写作类工具 …\n    链接：https://www.zhihu.com/question/591009674\n[7] 千问-阿里 AI 助手（www.qianwen.com）\n    千问是阿里官方AI助手，提供最强Qwen大模型体验的第一入口，助力你的工作、学习、生活。 支持 AI 搜索、网页总结、AI PPT、AI …\n    链接：https://www.qianwen.com/\n[8] Official Google AI news and updates | Google Blog（blog.google）\n    The latest AI news we announced in November 2026 Here are Google’s latest AI updates from November 2026 By News from …\n    链接：https://blog.google/innovation-and-ai/technology/ai/\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 681,
+      "tokens": {
+        "prompt": 5054,
+        "completion": 189,
+        "cache_hit": 3456,
+        "calls": 1
+      }
+    },
+    {
+      "step": 5,
+      "tool": "search_public_web",
+      "args": {
+        "query": "OpenAI 谷歌 发布 新模型 公告 本周",
+        "top_k": 8
+      },
+      "observation": "【网页检索】「OpenAI 谷歌 发布 新模型 公告 本周」找到 8 条（来源：bing，抓取时间：2026-12-23 21:50）\n[1] ChatGPT（chatgpt.com）\n    Continue with Google Continue with Apple Continue with phone OR\n    链接：https://chatgpt.com/\n[2] OpenAI（openai.smapply.org）\n    OpenAI’s mission is to ensure that artificial general intelligence (AGI) benefits all of humanity. In service of that mission, we …\n    链接：https://openai.smapply.org/\n[3] OpenAI _百度百科（baike.baidu.com，2015-12-11）\n    OpenAI是2015年12月11日由 萨姆·奥尔特曼 、 埃隆·马斯克 、 彼得·蒂尔 等科技领袖创立的一家研究和部署 人工智能 的公司 [474 …\n    链接：https://baike.baidu.com/item/OpenAI/19758408\n[4] Download ChatGPT（chatgpt.com）\n    OpenAI Research Safety API News Terms & Policies Terms of Use Privacy Policy Usage Policy Other policies OpenAI © 2015–2026 …\n    链接：https://chatgpt.com/download/\n[5] ChatGPT - Windows官方下载 | 微软应用商店 | Microsoft Store（apps.microsoft.com）\n    ChatGPT is your everyday AI assistant for Windows. Use Chat to ask questions, explore ideas, write, learn, and work through …\n    链接：https://apps.microsoft.com/detail/9plm9xgg6vks?hl=zh-CN&amp;gl=CN\n[6] OpenAI - GitHub（github.com）\n    OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: …\n    链接：https://github.com/openai/\n[7] ChatGPT | ChatGPT Learn（learn.chatgpt.com）\n    13 小时之前 · Get started Start with ChatGPT and bring your existing work with you. Foundations Learn the core patterns for …\n    链接：https://learn.chatgpt.com/docs\n[8] openai _ openai 最新动态_IT之家（www.ithome.com）\n    OpenAI 推出 Voyager 项目：向少数企业开放前沿 AI 能力，首款模型 GPT-Ada 覆盖芯片设计、机器人等方向 OpenAI 推出 Voyager …\n    链接：https://www.ithome.com/tags/openai/\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 591,
+      "tokens": {
+        "prompt": 6901,
+        "completion": 331,
+        "cache_hit": 5120,
+        "calls": 1
+      }
+    },
+    {
+      "step": 6,
+      "tool": "search_public_web",
+      "args": {
+        "query": "AI 芯片 算力 数据中心 投资 新闻",
+        "top_k": 8
+      },
+      "observation": "【网页检索】「AI 芯片 算力 数据中心 投资 新闻」找到 8 条（来源：bing，抓取时间：2026-12-23 21:50）\n[1] AI 工具集官网 | 1000+ AI 工具集合，国内外 AI 工具集导航大全（ai-bot.cn）\n    13 小时之前 · AI工具集官网收录了国内外数百个AI工具，该导航网站包括AI写作工具、AI图像生成和背景移除、AI视频制作、AI音频转 …\n    链接：https://ai-bot.cn/\n[2] What is artificial intelligence ( AI )? - IBM（www.ibm.com，2026-11-23）\n    2026年11月23日 · Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, …\n    链接：https://www.ibm.com/think/topics/artificial-intelligence\n[3] Making AI helpful for everyone - Google AI - Google AI（developers.google.cn，2024-09-17）\n    2024年9月17日 · We approach AI boldly and responsibly, working together with experts, partners and other organizations so our …\n    链接：https://developers.google.cn/ai/\n[4] Kimi AI 官网：K3.2 Flash 上线，性价比更高（www.kimi.com）\n    体验 Kimi K3.2 Flash，一款更快、更具性价比的模型，适合日常任务。支持 100 万 Token 上下文窗口及原生图像和视频输入，在编程 …\n    链接：https://www.kimi.com/\n[5] 元宝-腾讯旗下全能 AI 助手（ai.tencent.com）\n    1 天前 · 元宝是腾讯推出的全能 AI 助手，已接入最新的混元 Hy4 模型。 新模型全面提升长程任务表现，首次引入视觉理解。 元宝可辅 …\n    链接：http://ai.tencent.com/\n[6] 目前有哪些主流的 AI ？ - 知乎（www.zhihu.com）\n    1、AI 写作类 ①ChatGPT： chat.openai.com 知名度最高的AI，最好用 ②Ntion AI： notion.ai 非常流畅好用的文档写作类工具 …\n    链接：https://www.zhihu.com/question/591009674\n[7] 千问-阿里 AI 助手（www.qianwen.com）\n    千问是阿里官方AI助手，提供最强Qwen大模型体验的第一入口，助力你的工作、学习、生活。 支持 AI 搜索、网页总结、AI PPT、AI …\n    链接：https://www.qianwen.com/\n[8] Official Google AI news and updates | Google Blog（blog.google）\n    The latest AI news we announced in November 2026 Here are Google’s latest AI updates from November 2026 By News from …\n    链接：https://blog.google/innovation-and-ai/technology/ai/\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 704,
+      "tokens": {
+        "prompt": 6901,
+        "completion": 331,
+        "cache_hit": 5120,
+        "calls": 1
+      }
+    }
+  ],
+  "step_count": 6,
+  "error_count": 0,
+  "total_ms": 12737,
+  "total_tokens": {
+    "prompt": 8453,
+    "completion": 900,
+    "cache_hit": 7168,
+    "calls": 1
+  },
+  "context_rounds": [
+    {
+      "budget": 64000,
+      "reserve": 4000,
+      "threshold": 0.8,
+      "strategy": "truncate",
+      "counter": "本地Tokenizer内容估算",
+      "trigger": 48000,
+      "input_budget": 60000,
+      "system_tokens": 332,
+      "tools_tokens": 1040,
+      "memory_tokens": 284,
+      "history_tokens": 1743,
+      "total_tokens": 3399,
+      "total_before": 3399,
+      "history_before": 1743,
+      "compacted": false,
+      "action": "none",
+      "removed_units": 0,
+      "summarized": false,
+      "summary_tokens": 0,
+      "over_budget": false,
+      "usage": {
+        "prompt": 3324,
+        "completion": 134,
+        "cache_hit": 2432,
+        "calls": 1
+      },
+      "blocks": {
+        "system": 332,
+        "tools": 1040,
+        "memory": 284,
+        "history": 1743
+      }
+    },
+    {
+      "budget": 64000,
+      "reserve": 4000,
+      "threshold": 0.8,
+      "strategy": "truncate",
+      "counter": "本地Tokenizer内容估算",
+      "trigger": 48000,
+      "input_budget": 60000,
+      "system_tokens": 332,
+      "tools_tokens": 1040,
+      "memory_tokens": 284,
+      "history_tokens": 3852,
+      "total_tokens": 5508,
+      "total_before": 5508,
+      "history_before": 3852,
+      "compacted": false,
+      "action": "none",
+      "removed_units": 0,
+      "summarized": false,
+      "summary_tokens": 0,
+      "over_budget": false,
+      "usage": {
+        "prompt": 5054,
+        "completion": 189,
+        "cache_hit": 3456,
+        "calls": 1
+      },
+      "blocks": {
+        "system": 332,
+        "tools": 1040,
+        "memory": 284,
+        "history": 3852
+      }
+    },
+    {
+      "budget": 64000,
+      "reserve": 4000,
+      "threshold": 0.8,
+      "strategy": "truncate",
+      "counter": "本地Tokenizer内容估算",
+      "trigger": 48000,
+      "input_budget": 60000,
+      "system_tokens": 332,
+      "tools_tokens": 1040,
+      "memory_tokens": 284,
+      "history_tokens": 6004,
+      "total_tokens": 7660,
+      "total_before": 7660,
+      "history_before": 6004,
+      "compacted": false,
+      "action": "none",
+      "removed_units": 0,
+      "summarized": false,
+      "summary_tokens": 0,
+      "over_budget": false,
+      "usage": {
+        "prompt": 6901,
+        "completion": 331,
+        "cache_hit": 5120,
+        "calls": 1
+      },
+      "blocks": {
+        "system": 332,
+        "tools": 1040,
+        "memory": 284,
+        "history": 6004
+      }
+    },
+    {
+      "budget": 64000,
+      "reserve": 4000,
+      "threshold": 0.8,
+      "strategy": "truncate",
+      "counter": "本地Tokenizer内容估算",
+      "trigger": 48000,
+      "input_budget": 60000,
+      "system_tokens": 332,
+      "tools_tokens": 1040,
+      "memory_tokens": 284,
+      "history_tokens": 7702,
+      "total_tokens": 9358,
+      "total_before": 9358,
+      "history_before": 7702,
+      "compacted": false,
+      "action": "none",
+      "removed_units": 0,
+      "summarized": false,
+      "summary_tokens": 0,
+      "over_budget": false,
+      "usage": {
+        "prompt": 8453,
+        "completion": 900,
+        "cache_hit": 7168,
+        "calls": 1
+      },
+      "blocks": {
+        "system": 332,
+        "tools": 1040,
+        "memory": 284,
+        "history": 7702
+      }
+    }
+  ],
+  "turns": [
+    {
+      "role": "user",
+      "content": "这条标题属于什么主题、是否值得进入研究池：贵州茅台：2023年年度业绩预告",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "user",
+      "memory": "【长期记忆｜本轮注入】\n以下是之前保存的偏好和结论；若与新的工具结果冲突，以新结果为准。\n- [preference] pref.report_style: 回答先给结论，再给工具依据，最后说明不确定性。  (来源 web:manual，2026-12-23)"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_00_y1gNDFo3qI3AfneAnYyS1246",
+          "type": "function",
+          "function": {
+            "name": "classify_title",
+            "arguments": "{\"title\": \"贵州茅台：2023年年度业绩预告\"}"
+          }
+        }
+      ],
+      "tool_call_id": null,
+      "name": null,
+      "kind": "assistant_tool_calls",
+      "memory": ""
+    },
+    {
+      "role": "tool",
+      "content": "标题分类：财经（主题：金融）\n是否投研相关：是；置信度：85.6%\n建议队列：research（置信度阈值 0.8）\n模型：week6-bert-cls",
+      "tool_calls": null,
+      "tool_call_id": "call_00_y1gNDFo3qI3AfneAnYyS1246",
+      "name": "classify_title",
+      "kind": "tool_result",
+      "memory": ""
+    },
+    {
+      "role": "assistant",
+      "content": "**结论：属于「金融」主题（财经类），相关性为“是”，建议进入 research 研究池。**\n\n工具依据（classify_title，week6-bert-cls 标题分类器）：\n- 主题：金融（大类：财经）\n- 是否投研相关：是\n- 置信度：85.6%，达到 0.8 的阈值，因此队列为 **research**，未被降级到 review\n\n说明与不确定点：\n- 该模型是在教学数据上训练的短标题分类器，因此输出只是参考信号；这个标题结构清晰（公司名 + 年度 + 业绩预告），属于典型公告类，因此判定较可靠。\n- 这个“研究池”建议只表示标题层面值得立项跟踪。标题中没有给出业绩具体方向、幅度和公告全文，建议进一步获取公告原文后，再用 extract_events 抽取事件类型与论元（如业绩预增/预减、净利润区间等），以核实细节。\n- 我没有调用事件抽取或联网检索；如果需要，我可以继续。",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "final",
+      "memory": ""
+    },
+    {
+      "role": "user",
+      "content": "你好，",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "user",
+      "memory": "【长期记忆｜本轮注入】\n以下是之前保存的偏好和结论；若与新的工具结果冲突，以新结果为准。\n- [preference] pref.report_style: 回答先给结论，再给工具依据，最后说明不确定性。  (来源 web:manual，2026-12-23)"
+    },
+    {
+      "role": "assistant",
+      "content": "你好！我是「公告雷达」，专门处理投研公告、新闻标题和短文本。\n\n我可以帮你做以下事情：\n- **标题归类**：判断新闻或公告标题属于哪类主题，以及是否值得进入研究池（research、review、drop）\n- **事件抽取**：从公告正文中抽取事件类型、触发词和论元\n- **文本匹配与排序**：在多条候选句中找到与你的查询最相关的内容\n- **计算与换算**：进行金额、占比和单位换算\n- **查公开信息**：联网搜索时效性信息，并附上来源\n\n直接粘贴一条标题或公告正文，并告诉我你想做什么即可。需要提醒的是：我不做投资建议，分类和匹配模型的输出只是参考信号，最终决策需要结合公告原文。",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "final",
+      "memory": ""
+    },
+    {
+      "role": "user",
+      "content": "比较这两句话是否相似： 花呗能推迟还款吗 / 借呗可以延后还吗",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "user",
+      "memory": "【长期记忆｜本轮注入】\n以下是之前保存的偏好和结论；若与新的工具结果冲突，以新结果为准。\n- [preference] pref.report_style: 回答先给结论，再给工具依据，最后说明不确定性。  (来源 web:manual，2026-12-23)"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_00_lDvY9zgiAbRlQRyXlp6r6913",
+          "type": "function",
+          "function": {
+            "name": "match_text",
+            "arguments": "{\"query\": \"花呗能推迟还款吗\", \"candidates\": [\"借呗可以延后还吗\"], \"top_k\": 1, \"backend\": \"hybrid\"}"
+          }
+        },
+        {
+          "id": "call_01_1VnPSmAM1XkvDxWedgZh1065",
+          "type": "function",
+          "function": {
+            "name": "match_text",
+            "arguments": "{\"query\": \"花呗能推迟还款吗\", \"candidates\": [\"借呗可以延后还吗\"], \"top_k\": 1, \"backend\": \"cross\"}"
+          }
+        },
+        {
+          "id": "call_02_sE1uUj408LLRQW19A1o16830",
+          "type": "function",
+          "function": {
+            "name": "match_text",
+            "arguments": "{\"query\": \"花呗能推迟还款吗\", \"candidates\": [\"借呗可以延后还吗\"], \"top_k\": 1, \"backend\": \"bm25\"}"
+          }
+        }
+      ],
+      "tool_call_id": null,
+      "name": null,
+      "kind": "assistant_tool_calls",
+      "memory": ""
+    },
+    {
+      "role": "tool",
+      "content": "【文本匹配｜hybrid】共 1 个候选，返回前 1 个：\n1. 候选索引 0，分数 0.980839；借呗可以延后还吗\n   交叉编码器概率=0.9808；BiEncoder余弦=0.9986；BM25=3.4806",
+      "tool_calls": null,
+      "tool_call_id": "call_00_lDvY9zgiAbRlQRyXlp6r6913",
+      "name": "match_text",
+      "kind": "tool_result",
+      "memory": ""
+    },
+    {
+      "role": "tool",
+      "content": "【文本匹配｜cross】共 1 个候选，返回前 1 个：\n1. 候选索引 0，分数 0.980839；借呗可以延后还吗",
+      "tool_calls": null,
+      "tool_call_id": "call_01_1VnPSmAM1XkvDxWedgZh1065",
+      "name": "match_text",
+      "kind": "tool_result",
+      "memory": ""
+    },
+    {
+      "role": "tool",
+      "content": "【文本匹配｜bm25】共 1 个候选，返回前 1 个：\n1. 候选索引 0，分数 3.480600；借呗可以延后还吗",
+      "tool_calls": null,
+      "tool_call_id": "call_02_sE1uUj408LLRQW19A1o16830",
+      "name": "match_text",
+      "kind": "tool_result",
+      "memory": ""
+    },
+    {
+      "role": "assistant",
+      "content": "**结论：从语义匹配角度看，这两句话高度相似，交叉编码器给出的相似概率为 0.98，基本可视为同义问句。**\n\n工具依据（match_text，三路对照）：\n| 方式 | 结果 |\n|---|---|\n| hybrid（多路召回并向 RRF 融合后，由 CrossEncoder 精排） | 分数 0.9808 |\n| cross（仅使用 CrossEncoder） | 0.9808 |\n| bi（BiEncoder 余弦） | 0.9986 |\n| bm25（词面） | 3.4806（相对值，归一化后也显示词面重合较多） |\n\n解读：两句话的句式结构完全平行，都是“[产品名] + 能/可以 + 推迟/延后 + 还款 + 吗”，其中“推迟”和“延后”是同义词，因此模型判定为高度相似。\n\n不确定性（需要注意）：\n- 这个匹配模型是在 AFQMC 问句相似度数据上训练的，**输出只是语义参考，不是事实核验**。相似度高不等于两个问题在业务答案上等价。\n- “花呗”与“借呗”是两个不同产品，一个是消费信贷，一个是现金借贷；它们各自的还款规则、能否延期、是否上征信都可能不同。若要做业务判断，建议分别查询官方规则（可以让我去搜公开资料）。",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "final",
+      "memory": ""
+    },
+    {
+      "role": "user",
+      "content": "目前AI圈有什么大新闻",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "user",
+      "memory": "【长期记忆｜本轮注入】\n以下是之前保存的偏好和结论；若与新的工具结果冲突，以新结果为准。\n- [preference] pref.report_style: 回答先给结论，再给工具依据，最后说明不确定性。  (来源 web:manual，2026-12-23)"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_00_k5C7KrB3AS9SGcDmQapl8199",
+          "type": "function",
+          "function": {
+            "name": "search_public_web",
+            "arguments": "{\"query\": \"AI 最新 重大新闻\", \"top_k\": 8}"
+          }
+        },
+        {
+          "id": "call_01_3oIg1B8whAeHhLFEhU3R2584",
+          "type": "function",
+          "function": {
+            "name": "search_public_web",
+            "arguments": "{\"query\": \"人工智能 行业 大事件 模型发布\", \"top_k\": 8}"
+          }
+        }
+      ],
+      "tool_call_id": null,
+      "name": null,
+      "kind": "assistant_tool_calls",
+      "memory": ""
+    },
+    {
+      "role": "tool",
+      "content": "【网页检索】「AI 最新 重大新闻」找到 8 条（来源：bing，抓取时间：2026-12-23 21:50）\n[1] AI 工具集官网 | 1000+ AI 工具集合，国内外 AI 工具集导航大全（ai-bot.cn）\n    13 小时之前 · AI工具集官网收录了国内外数百个AI工具，该导航网站包括AI写作工具、AI图像生成和背景移除、AI视频制作、AI音频转 …\n    链接：https://ai-bot.cn/\n[2] What is artificial intelligence ( AI )? - IBM（www.ibm.com，2026-11-23）\n    2026年11月23日 · Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, …\n    链接：https://www.ibm.com/think/topics/artificial-intelligence\n[3] Making AI helpful for everyone - Google AI - Google AI（developers.google.cn，2024-09-17）\n    2024年9月17日 · We approach AI boldly and responsibly, working together with experts, partners and other organizations so our …\n    链接：https://developers.google.cn/ai/\n[4] Kimi AI 官网：K3.2 Flash 上线，性价比更高（www.kimi.com）\n    体验 Kimi K3.2 Flash，一款更快、更具性价比的模型，适合日常任务。支持 100 万 Token 上下文窗口及原生图像和视频输入，在编程 …\n    链接：https://www.kimi.com/\n[5] 元宝-腾讯旗下全能 AI 助手（ai.tencent.com）\n    1 天前 · 元宝是腾讯推出的全能 AI 助手，已接入最新的混元 Hy4 模型。 新模型全面提升长程任务表现，首次引入视觉理解。 元宝可辅 …\n    链接：http://ai.tencent.com/\n[6] 目前有哪些主流的 AI ？ - 知乎（www.zhihu.com）\n    1、AI 写作类 ①ChatGPT： chat.openai.com 知名度最高的AI，最好用 ②Ntion AI： notion.ai 非常流畅好用的文档写作类工具 …\n    链接：https://www.zhihu.com/question/591009674\n[7] 千问-阿里 AI 助手（www.qianwen.com）\n    千问是阿里官方AI助手，提供最强Qwen大模型体验的第一入口，助力你的工作、学习、生活。 支持 AI 搜索、网页总结、AI PPT、AI …\n    链接：https://www.qianwen.com/\n[8] Official Google AI news and updates | Google Blog（blog.google）\n    The latest AI news we announced in November 2026 Here are Google’s latest AI updates from November 2026 By News from …\n    链接：https://blog.google/innovation-and-ai/technology/ai/\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "tool_calls": null,
+      "tool_call_id": "call_00_k5C7KrB3AS9SGcDmQapl8199",
+      "name": "search_public_web",
+      "kind": "tool_result",
+      "memory": ""
+    },
+    {
+      "role": "tool",
+      "content": "【网页检索】「人工智能 行业 大事件 模型发布」找到 8 条（来源：bing，抓取时间：2026-12-23 21:50）\n[1] 人工 （汉语词汇）_百度百科（baike.baidu.com）\n    该词包含三层基本含义：一指人造物（如人工湖），区别于自然物；二指人力劳作（如人工降雨），与机械力相对；三为工作量单位， … 阅读更多\n    链接：https://baike.baidu.com/item/%E4%BA%BA%E5%B7%A5/4377695\n[2] 人工 ：仝，不读gong，跟“全”差一笔，你知道它正确的读音吗？（www.toutiao.com，2024-03-13）\n    2024年3月13日 · 从上图中我们可以看到，“仝”字的汉语拼音读作【tóng】，读第二声，音同“同”。上下结构，部首是“人”字部，总笔画 … 阅读更多\n    链接：https://www.toutiao.com/article/7345448737164083753/\n[3] 人工 的意思|汉典「 人工 」词语解释（www.zdic.net）\n    人工 同音词 仁公rén gōng古代对地位尊贵者的敬称。 人功rén gōng人力。 壬公rén gōng见“ [ [壬夫]]”。 人公rén gōng周代三公之一， … 阅读更多\n    链接：https://www.zdic.net/hans/%E4%BA%BA%E5%B7%A5\n[4] 人工 （rén gōng）- 人工 的意思与解释 | 汉语国学（www.hanyuguoxue.com）\n    人工的拼音是rén gōng。 ① 用人力做的，相对于自然力而言。 也称为「人工儿」。 ② 工作时一人为一工，人工即人数。 ③ 人的工夫 … 阅读更多\n    链接：https://www.hanyuguoxue.com/cidian/ci-c21a24e92\n[5] 人工 （ 人工 ）_百度百科（baike.baidu.com）\n    百度百科是一部内容开放、自由的网络百科全书，旨在创造一个涵盖所有领域知识，服务所有互联网用户的中文知识性百科全书。在这 … 阅读更多\n    链接：https://baike.baidu.com/item/%E4%BA%BA%E5%B7%A5/22840788\n[6] < 人工 : ㄖㄣˊ ㄍㄨㄥ >辭典檢視 - 教育部《重編國語辭典 ...（dict.revised.moe.edu.tw，2021-07-22）\n    2021年7月22日 · 字詞:人工,注音:ㄖㄣˊ ㄍㄨㄥ,釋義:1.用人力做的，相對於自然力而言。 《二刻拍案驚奇》卷一九：「另結一枝開頭牡 … 阅读更多\n    链接：https://dict.revised.moe.edu.tw/dictView.jsp?ID=135704&amp;la=0&amp;powerMode=0\n[7] 人工 智能概述 - 清华大学出版社（www.tup.tsinghua.edu.cn，2025-02-14）\n    2025年2月14日 · 1.1.1 引言 人工智能(artificial intelligence, AI)是一门新兴学科,它的概念最早是在 1956 年的达特茅斯会议上正式提出的 … 阅读更多\n    链接：https://www.tup.tsinghua.edu.cn/upload/books/yz/107125-01.pdf\n[8] 人工 是什么意思_ 人工 的翻译_音标_读音_用法_例句_爱词霸 ...（www.iciba.com）\n    China was the first country in the world to synthesize crystalline insulin, a bioactive protein. 中国在世界上最早用人工方法合成一种有 … 阅读更多\n    链接：https://www.iciba.com/word?w=%E4%BA%BA%E5%B7%A5\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "tool_calls": null,
+      "tool_call_id": "call_01_3oIg1B8whAeHhLFEhU3R2584",
+      "name": "search_public_web",
+      "kind": "tool_result",
+      "memory": ""
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_00_fWiRVFjOQan83eGD4Bzu5386",
+          "type": "function",
+          "function": {
+            "name": "search_public_web",
+            "arguments": "{\"query\": \"大模型 发布 新闻 2026年12月\", \"top_k\": 8}"
+          }
+        },
+        {
+          "id": "call_01_HKnDg6iBVxiy9v3TFMZZ9161",
+          "type": "function",
+          "function": {
+            "name": "search_public_web",
+            "arguments": "{\"query\": \"AI news December 2026 model release\", \"top_k\": 8}"
+          }
+        }
+      ],
+      "tool_call_id": null,
+      "name": null,
+      "kind": "assistant_tool_calls",
+      "memory": ""
+    },
+    {
+      "role": "tool",
+      "content": "【网页检索】「大模型 发布 新闻 2026年12月」找到 8 条（来源：bing，抓取时间：2026-12-23 21:50）\n[1] 大 （汉语文字）_百度百科（baike.baidu.com）\n    “大”可以用在很多方面，比如可以说“大苹果”“大西瓜”“大杯”等，《诗经》里面的“大兕”就是大犀牛的意思，这是从体积、重量、容量上 … 阅读更多\n    链接：https://baike.baidu.com/item/%E5%A4%A7/34128\n[2] 大 dà、dài、tài - 汉典（www.zdic.net）\n    大，读音dà、dài、tài，部首大，3画：指面积、体积、容量、数量、强度、力量超过一般或超过所比较的对象，与“ 小 ”相对：～厅。 … 阅读更多\n    链接：https://www.zdic.net/hans/%E5%A4%A7\n[3] 大 （dà、dài、tài）- 大 的意思与解释 | 汉语国学（www.hanyuguoxue.com）\n    “大”是多音字，读作 dà、dài、tài，部首为大，总笔画为3画。 读作 dà 时，字义：指面积、体积、容量、数量、强度、力量超过一般或 … 阅读更多\n    链接：https://www.hanyuguoxue.com/zidian/zi-22823\n[4] 大 - 維基詞典，自由的多語言詞典（zh.wiktionary.org）\n    4 天之前 · 大 （大部 +0畫，共3畫， 倉頡碼：大（K）， 四角號碼： 4003 0 或 4080 0， 部件組合： ⿻ 一 人 或 ⿸ 𠂇 ㇏） 康熙部首 … 阅读更多\n    链接：https://zh.wiktionary.org/zh-hant/%E5%A4%A7\n[5] 大大（文化术语）_百度百科（baike.baidu.com）\n    “大大”指与父亲，“大”则是指父亲同辈且比父亲年龄大的兄长夫妇，“大”既是可称呼父亲的兄长（也有称作”男大”），也可称呼父亲兄长 … 阅读更多\n    链接：https://baike.baidu.com/item/%E5%A4%A7%E5%A4%A7/3484544\n[6] 大字笔画、笔顺、笔划 - 大字怎么写?（www.hanzipi.com，2026-08-04）\n    2026年8月4日 · 查询汉字《大》的笔画顺序和规范笔划，通过《大》的笔顺动画学习正确的写法。\n    链接：https://www.hanzipi.com/%E5%A4%A7.html\n[7] < 大 : ㄉㄚˋ >辭典檢視 - 教育部《重編國語辭典修訂本》2021（dict.revised.moe.edu.tw，2021-07-22）\n    2021年7月22日 · 字詞:大,注音:ㄉㄚˋ,大部+0畫 共3畫 (常用字),釋義: [形] 1.在體積、面積、容量、數量、強度、深度、力量等方面超過 … 阅读更多\n    链接：https://dict.revised.moe.edu.tw/dictView.jsp?ID=1919&amp;la=0&amp;powerMode=0\n[8] < 大 : ㄊㄞˋ >辭典檢視 - 教育部《重編國語辭典修訂本》2021（dict.revised.moe.edu.tw，2021-07-22）\n    2021年7月22日 · 字詞:大,注音:ㄊㄞˋ,大部+0畫 共3畫 (常用字),釋義: [形] 至高無上的。 通「太」、「泰」。 清．江沅《說文釋例．卷 … 阅读更多\n    链接：https://dict.revised.moe.edu.tw/dictView.jsp?ID=2485&amp;la=0&amp;powerMode=0\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "tool_calls": null,
+      "tool_call_id": "call_00_fWiRVFjOQan83eGD4Bzu5386",
+      "name": "search_public_web",
+      "kind": "tool_result",
+      "memory": ""
+    },
+    {
+      "role": "tool",
+      "content": "【网页检索】「AI news December 2026 model release」找到 8 条（来源：bing，抓取时间：2026-12-23 21:50）\n[1] AI 工具集官网 | 1000+ AI 工具集合，国内外 AI 工具集导航大全（ai-bot.cn）\n    13 小时之前 · AI工具集官网收录了国内外数百个AI工具，该导航网站包括AI写作工具、AI图像生成和背景移除、AI视频制作、AI音频转 …\n    链接：https://ai-bot.cn/\n[2] What is artificial intelligence ( AI )? - IBM（www.ibm.com，2026-11-23）\n    2026年11月23日 · Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, …\n    链接：https://www.ibm.com/think/topics/artificial-intelligence\n[3] Making AI helpful for everyone - Google AI - Google AI（developers.google.cn，2024-09-17）\n    2024年9月17日 · We approach AI boldly and responsibly, working together with experts, partners and other organizations so our …\n    链接：https://developers.google.cn/ai/\n[4] Kimi AI 官网：K3.2 Flash 上线，性价比更高（www.kimi.com）\n    体验 Kimi K3.2 Flash，一款更快、更具性价比的模型，适合日常任务。支持 100 万 Token 上下文窗口及原生图像和视频输入，在编程 …\n    链接：https://www.kimi.com/\n[5] 元宝-腾讯旗下全能 AI 助手（ai.tencent.com）\n    1 天前 · 元宝是腾讯推出的全能 AI 助手，已接入最新的混元 Hy4 模型。 新模型全面提升长程任务表现，首次引入视觉理解。 元宝可辅 …\n    链接：http://ai.tencent.com/\n[6] 目前有哪些主流的 AI ？ - 知乎（www.zhihu.com）\n    1、AI 写作类 ①ChatGPT： chat.openai.com 知名度最高的AI，最好用 ②Ntion AI： notion.ai 非常流畅好用的文档写作类工具 …\n    链接：https://www.zhihu.com/question/591009674\n[7] 千问-阿里 AI 助手（www.qianwen.com）\n    千问是阿里官方AI助手，提供最强Qwen大模型体验的第一入口，助力你的工作、学习、生活。 支持 AI 搜索、网页总结、AI PPT、AI …\n    链接：https://www.qianwen.com/\n[8] Official Google AI news and updates | Google Blog（blog.google）\n    The latest AI news we announced in November 2026 Here are Google’s latest AI updates from November 2026 By News from …\n    链接：https://blog.google/innovation-and-ai/technology/ai/\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "tool_calls": null,
+      "tool_call_id": "call_01_HKnDg6iBVxiy9v3TFMZZ9161",
+      "name": "search_public_web",
+      "kind": "tool_result",
+      "memory": ""
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_00_e971BlpFhRtJee3TrQoJ9456",
+          "type": "function",
+          "function": {
+            "name": "search_public_web",
+            "arguments": "{\"query\": \"OpenAI 谷歌 发布 新模型 公告 本周\", \"top_k\": 8}"
+          }
+        },
+        {
+          "id": "call_01_ILx3SdsF8AXr9UBSF5C96906",
+          "type": "function",
+          "function": {
+            "name": "search_public_web",
+            "arguments": "{\"query\": \"AI 芯片 算力 数据中心 投资 新闻\", \"top_k\": 8}"
+          }
+        }
+      ],
+      "tool_call_id": null,
+      "name": null,
+      "kind": "assistant_tool_calls",
+      "memory": ""
+    },
+    {
+      "role": "tool",
+      "content": "【网页检索】「OpenAI 谷歌 发布 新模型 公告 本周」找到 8 条（来源：bing，抓取时间：2026-12-23 21:50）\n[1] ChatGPT（chatgpt.com）\n    Continue with Google Continue with Apple Continue with phone OR\n    链接：https://chatgpt.com/\n[2] OpenAI（openai.smapply.org）\n    OpenAI’s mission is to ensure that artificial general intelligence (AGI) benefits all of humanity. In service of that mission, we …\n    链接：https://openai.smapply.org/\n[3] OpenAI _百度百科（baike.baidu.com，2015-12-11）\n    OpenAI是2015年12月11日由 萨姆·奥尔特曼 、 埃隆·马斯克 、 彼得·蒂尔 等科技领袖创立的一家研究和部署 人工智能 的公司 [474 …\n    链接：https://baike.baidu.com/item/OpenAI/19758408\n[4] Download ChatGPT（chatgpt.com）\n    OpenAI Research Safety API News Terms & Policies Terms of Use Privacy Policy Usage Policy Other policies OpenAI © 2015–2026 …\n    链接：https://chatgpt.com/download/\n[5] ChatGPT - Windows官方下载 | 微软应用商店 | Microsoft Store（apps.microsoft.com）\n    ChatGPT is your everyday AI assistant for Windows. Use Chat to ask questions, explore ideas, write, learn, and work through …\n    链接：https://apps.microsoft.com/detail/9plm9xgg6vks?hl=zh-CN&amp;gl=CN\n[6] OpenAI - GitHub（github.com）\n    OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: …\n    链接：https://github.com/openai/\n[7] ChatGPT | ChatGPT Learn（learn.chatgpt.com）\n    13 小时之前 · Get started Start with ChatGPT and bring your existing work with you. Foundations Learn the core patterns for …\n    链接：https://learn.chatgpt.com/docs\n[8] openai _ openai 最新动态_IT之家（www.ithome.com）\n    OpenAI 推出 Voyager 项目：向少数企业开放前沿 AI 能力，首款模型 GPT-Ada 覆盖芯片设计、机器人等方向 OpenAI 推出 Voyager …\n    链接：https://www.ithome.com/tags/openai/\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "tool_calls": null,
+      "tool_call_id": "call_00_e971BlpFhRtJee3TrQoJ9456",
+      "name": "search_public_web",
+      "kind": "tool_result",
+      "memory": ""
+    },
+    {
+      "role": "tool",
+      "content": "【网页检索】「AI 芯片 算力 数据中心 投资 新闻」找到 8 条（来源：bing，抓取时间：2026-12-23 21:50）\n[1] AI 工具集官网 | 1000+ AI 工具集合，国内外 AI 工具集导航大全（ai-bot.cn）\n    13 小时之前 · AI工具集官网收录了国内外数百个AI工具，该导航网站包括AI写作工具、AI图像生成和背景移除、AI视频制作、AI音频转 …\n    链接：https://ai-bot.cn/\n[2] What is artificial intelligence ( AI )? - IBM（www.ibm.com，2026-11-23）\n    2026年11月23日 · Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, …\n    链接：https://www.ibm.com/think/topics/artificial-intelligence\n[3] Making AI helpful for everyone - Google AI - Google AI（developers.google.cn，2024-09-17）\n    2024年9月17日 · We approach AI boldly and responsibly, working together with experts, partners and other organizations so our …\n    链接：https://developers.google.cn/ai/\n[4] Kimi AI 官网：K3.2 Flash 上线，性价比更高（www.kimi.com）\n    体验 Kimi K3.2 Flash，一款更快、更具性价比的模型，适合日常任务。支持 100 万 Token 上下文窗口及原生图像和视频输入，在编程 …\n    链接：https://www.kimi.com/\n[5] 元宝-腾讯旗下全能 AI 助手（ai.tencent.com）\n    1 天前 · 元宝是腾讯推出的全能 AI 助手，已接入最新的混元 Hy4 模型。 新模型全面提升长程任务表现，首次引入视觉理解。 元宝可辅 …\n    链接：http://ai.tencent.com/\n[6] 目前有哪些主流的 AI ？ - 知乎（www.zhihu.com）\n    1、AI 写作类 ①ChatGPT： chat.openai.com 知名度最高的AI，最好用 ②Ntion AI： notion.ai 非常流畅好用的文档写作类工具 …\n    链接：https://www.zhihu.com/question/591009674\n[7] 千问-阿里 AI 助手（www.qianwen.com）\n    千问是阿里官方AI助手，提供最强Qwen大模型体验的第一入口，助力你的工作、学习、生活。 支持 AI 搜索、网页总结、AI PPT、AI …\n    链接：https://www.qianwen.com/\n[8] Official Google AI news and updates | Google Blog（blog.google）\n    The latest AI news we announced in November 2026 Here are Google’s latest AI updates from November 2026 By News from …\n    链接：https://blog.google/innovation-and-ai/technology/ai/\n引用规则：必须写明「站点 + 日期 + 链接」；不要编造链接，也不要引用上面没出现过的网址。",
+      "tool_calls": null,
+      "tool_call_id": "call_01_ILx3SdsF8AXr9UBSF5C96906",
+      "name": "search_public_web",
+      "kind": "tool_result",
+      "memory": ""
+    },
+    {
+      "role": "assistant",
+      "content": "**结论：这次没有查到可靠的「AI 圈大新闻」汇总。** 我向公开网页检索发送了 6 组不同关键词（中英文都有），返回的结果大多是官网首页、百科词条和词典页面，缺少带日期、可核实的最新报道。因此，下面只能列出少数带时效线索的条目，而且**它们都来自厂商自家页面或标签聚合页，不是新闻报道，不能当作“大新闻”结论。**\n\n**工具依据（search_public_web；来源为 bing；抓取时间 2026-12-23 21:50）**\n\n带时效线索的少量条目：\n| 线索 | 站点 | 日期 | 链接 |\n|---|---|---|---|\n| 元宝已接入最新混元 Hy4 模型，长程任务表现提升、首次引入视觉理解 | 元宝（腾讯） | 页面显示“1 天前” | http://ai.tencent.com/ |\n| Kimi K3.2 Flash 上线，支持 100 万 Token 上下文、原生图像/视频输入 | Kimi 官网 | 未标注 | https://www.kimi.com/ |\n| 「OpenAI 推出 Voyager 项目，首款模型 GPT-Ada 覆盖芯片设计、机器人等方向」 | IT之家 OpenAI 标签页 | 未标注具体日期 | https://www.ithome.com/tags/openai/ |\n| 「Google 2026 年 11 月 AI 更新汇总」 | Google Blog | 2026-11（月级） | https://blog.google/innovation-and-ai/technology/ai/ |\n| 千问（阿里 Qwen 入口页） | 千问官网 | 未标注 | https://www.qianwen.com/ |\n\n噪音型结果（已剔除，不计入）：ai-bot.cn 的 AI 工具导航站、IBM 的「什么是 AI」、「百度百科/汉典/教育部辞典」中关于“人工”“大”的词条解释，以及 ChatGPT 下载页等。\n\n**不确定性 / 建议动作**\n- 上述条目来自厂商官网、标签聚合页和月级更新页，**没有新闻正文，也没有明确发布日期，我无法核实真伪、先后顺序和重要性**。如果要引用，请先打开原链接阅读原文。\n- 检索工具对“最新/大新闻”这类宽泛时效查询的召回质量很差。建议收窄范围后再查，例如具体公司或方向，如“OpenAI 本周发布”“英伟达财报 AI 业务”“国产大模型 牌照/备案”“AI 芯片出口管制”。\n- 如果你需要，可以告诉我你关心的细分（模型发布 / 融资 / 监管 / 算力与芯片 / 应用落地），我可以再定向查一轮，或者你把看到的链接发给我，我用 extract_events 抽取事件类型和论元。",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "final",
+      "memory": ""
+    }
+  ]
+}

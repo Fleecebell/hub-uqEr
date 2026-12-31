@@ -1,0 +1,21 @@
+{
+  "word": "Miku",
+  "phonetic": "/ˈmiːkuː/",
+  "pos": "proper n.",
+  "definition": "（日语）女孩名，常写作「未来」「美空」；最广为人知的是虚拟歌手「初音未来」（Hatsune Miku）",
+  "examples": [
+    {
+      "en": "Hatsune Miku is a virtual singer who has headlined sold-out arena concerts.",
+      "zh": "初音未来是一位虚拟歌手，曾在座无虚席的大型场馆担任主唱。"
+    },
+    {
+      "en": "Fans around the world write and upload songs for Miku using vocal synthesizer software.",
+      "zh": "全世界的粉丝用歌声合成软件为初音未来创作并上传歌曲。"
+    },
+    {
+      "en": "In Japanese, Miku is a common girl's name that usually means \"future\".",
+      "zh": "在日语中，Miku 是一个常见的女孩名字，通常意为“未来”。"
+    }
+  ],
+  "synonyms": ["Hatsune Miku", "virtual singer", "virtual idol", "Vocaloid", "digital diva"]
+}

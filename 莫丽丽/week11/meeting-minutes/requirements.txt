@@ -1,0 +1,2 @@
+# 核心依赖：文档解析（python-docx 也用于 DOCX 导出）
+python-docx>=1.1.2

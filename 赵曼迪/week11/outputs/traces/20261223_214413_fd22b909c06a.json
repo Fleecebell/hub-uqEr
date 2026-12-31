@@ -1,0 +1,150 @@
+{
+  "question": "这条标题属于什么主题、是否值得进入研究池：贵州茅台：2023年年度业绩预告",
+  "mode": "function_call",
+  "final_answer": "**结论：属于「金融」主题（财经类），相关性为“是”，建议进入 research 研究池。**\n\n工具依据（classify_title，week6-bert-cls 标题分类器）：\n- 主题：金融（大类：财经）\n- 是否投研相关：是\n- 置信度：85.6%，达到 0.8 的阈值，因此队列为 **research**，未被降级到 review\n\n说明与不确定点：\n- 该模型是在教学数据上训练的短标题分类器，因此输出只是参考信号；这个标题结构清晰（公司名 + 年度 + 业绩预告），属于典型公告类，因此判定较可靠。\n- 这个“研究池”建议只表示标题层面值得立项跟踪。标题中没有给出业绩具体方向、幅度和公告全文，建议进一步获取公告原文后，再用 extract_events 抽取事件类型与论元（如业绩预增/预减、净利润区间等），以核实细节。\n- 我没有调用事件抽取或联网检索；如果需要，我可以继续。",
+  "steps": [
+    {
+      "step": 1,
+      "tool": "classify_title",
+      "args": {
+        "title": "贵州茅台：2023年年度业绩预告"
+      },
+      "observation": "标题分类：财经（主题：金融）\n是否投研相关：是；置信度：85.6%\n建议队列：research（置信度阈值 0.8）\n模型：week6-bert-cls",
+      "ok": true,
+      "error_type": null,
+      "latency_ms": 783,
+      "tokens": {
+        "prompt": 1824,
+        "completion": 86,
+        "cache_hit": 1664,
+        "calls": 1
+      }
+    }
+  ],
+  "step_count": 1,
+  "error_count": 0,
+  "total_ms": 3182,
+  "total_tokens": {
+    "prompt": 1966,
+    "completion": 230,
+    "cache_hit": 1792,
+    "calls": 1
+  },
+  "context_rounds": [
+    {
+      "budget": 64000,
+      "reserve": 4000,
+      "threshold": 0.8,
+      "strategy": "truncate",
+      "counter": "本地Tokenizer内容估算",
+      "trigger": 48000,
+      "input_budget": 60000,
+      "system_tokens": 332,
+      "tools_tokens": 1040,
+      "memory_tokens": 71,
+      "history_tokens": 66,
+      "total_tokens": 1509,
+      "total_before": 1509,
+      "history_before": 66,
+      "compacted": false,
+      "action": "none",
+      "removed_units": 0,
+      "summarized": false,
+      "summary_tokens": 0,
+      "over_budget": false,
+      "usage": {
+        "prompt": 1824,
+        "completion": 86,
+        "cache_hit": 1664,
+        "calls": 1
+      },
+      "blocks": {
+        "system": 332,
+        "tools": 1040,
+        "memory": 71,
+        "history": 66
+      }
+    },
+    {
+      "budget": 64000,
+      "reserve": 4000,
+      "threshold": 0.8,
+      "strategy": "truncate",
+      "counter": "本地Tokenizer内容估算",
+      "trigger": 48000,
+      "input_budget": 60000,
+      "system_tokens": 332,
+      "tools_tokens": 1040,
+      "memory_tokens": 71,
+      "history_tokens": 243,
+      "total_tokens": 1686,
+      "total_before": 1686,
+      "history_before": 243,
+      "compacted": false,
+      "action": "none",
+      "removed_units": 0,
+      "summarized": false,
+      "summary_tokens": 0,
+      "over_budget": false,
+      "usage": {
+        "prompt": 1966,
+        "completion": 230,
+        "cache_hit": 1792,
+        "calls": 1
+      },
+      "blocks": {
+        "system": 332,
+        "tools": 1040,
+        "memory": 71,
+        "history": 243
+      }
+    }
+  ],
+  "turns": [
+    {
+      "role": "user",
+      "content": "这条标题属于什么主题、是否值得进入研究池：贵州茅台：2023年年度业绩预告",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "user",
+      "memory": "【长期记忆｜本轮注入】\n以下是之前保存的偏好和结论；若与新的工具结果冲突，以新结果为准。\n- [preference] pref.report_style: 回答先给结论，再给工具依据，最后说明不确定性。  (来源 web:manual，2026-12-23)"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_00_y1gNDFo3qI3AfneAnYyS1246",
+          "type": "function",
+          "function": {
+            "name": "classify_title",
+            "arguments": "{\"title\": \"贵州茅台：2023年年度业绩预告\"}"
+          }
+        }
+      ],
+      "tool_call_id": null,
+      "name": null,
+      "kind": "assistant_tool_calls",
+      "memory": ""
+    },
+    {
+      "role": "tool",
+      "content": "标题分类：财经（主题：金融）\n是否投研相关：是；置信度：85.6%\n建议队列：research（置信度阈值 0.8）\n模型：week6-bert-cls",
+      "tool_calls": null,
+      "tool_call_id": "call_00_y1gNDFo3qI3AfneAnYyS1246",
+      "name": "classify_title",
+      "kind": "tool_result",
+      "memory": ""
+    },
+    {
+      "role": "assistant",
+      "content": "**结论：属于「金融」主题（财经类），相关性为“是”，建议进入 research 研究池。**\n\n工具依据（classify_title，week6-bert-cls 标题分类器）：\n- 主题：金融（大类：财经）\n- 是否投研相关：是\n- 置信度：85.6%，达到 0.8 的阈值，因此队列为 **research**，未被降级到 review\n\n说明与不确定点：\n- 该模型是在教学数据上训练的短标题分类器，因此输出只是参考信号；这个标题结构清晰（公司名 + 年度 + 业绩预告），属于典型公告类，因此判定较可靠。\n- 这个“研究池”建议只表示标题层面值得立项跟踪。标题中没有给出业绩具体方向、幅度和公告全文，建议进一步获取公告原文后，再用 extract_events 抽取事件类型与论元（如业绩预增/预减、净利润区间等），以核实细节。\n- 我没有调用事件抽取或联网检索；如果需要，我可以继续。",
+      "tool_calls": null,
+      "tool_call_id": null,
+      "name": null,
+      "kind": "final",
+      "memory": ""
+    }
+  ]
+}
